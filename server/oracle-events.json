@@ -12256,5 +12256,78 @@
   "alt": "Chef Showdown chefs and winners on stage at Curtis Hixon Waterfront Park in Tampa",
   "imageKey": "event-flyers/1200-chef-showdown-tampa-bay-wine-food-festival.jpg",
   "endDate": "2027-04-09"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "AfriKin Art Fair 2026",
+  "date": "NOVEMBER 30 TO DECEMBER 6, 11 AM TO 9 PM",
+  "headliners": "",
+  "venue": "Scott Galvin Community Center, North Miami",
+  "categories": [
+   "Arts",
+   "Festival",
+   "Community"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/miami-art-week-art-basel-afrikin-art-fair-2026-tickets-1979110936086",
+  "flyerUrl": "https://afrikin.org/afrikin-artfair.html",
+  "image": "/events/flyer/1201-afrikin-art-fair.jpg",
+  "alt": "AfriKin Art Fair 2026 artwork with two carved wooden figures at Scott Galvin Community Center in North Miami",
+  "imageKey": "event-flyers/1201-afrikin-art-fair.jpg",
+  "endDate": "2026-12-06"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "Palm Beach Food & Wine Festival",
+  "date": "DECEMBER 10 TO 13",
+  "headliners": "",
+  "venue": "Palm Beach County Convention Center, West Palm Beach",
+  "categories": [
+   "Food",
+   "Festival"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.pbfoodwinefest.com/",
+  "flyerUrl": "https://www.thepalmbeaches.com/top-event/palm-beach-food-wine-fest",
+  "image": "/events/flyer/1202-palm-beach-food-wine-festival.jpg",
+  "alt": "Palm Beach Food and Wine Festival Grand Tasting at Palm Beach County Convention Center in West Palm Beach",
+  "imageKey": "event-flyers/1202-palm-beach-food-wine-festival.jpg",
+  "endDate": "2026-12-13"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "15th Annual Smoke Under the Oaks Rib Fest",
+  "date": "JANUARY 16, 11 AM TO 4 PM",
+  "headliners": "",
+  "venue": "Barron Park, LaBelle",
+  "categories": [
+   "Food",
+   "Festival"
+  ],
+  "detailsLabel": "Event Details",
+  "detailsUrl": "https://koa.com/campgrounds/moore-haven/blog/smoke-under-the-oaks-bbq-weekend_bf766e8e-4b90-4313-8b0d-944b4efa3d26/",
+  "flyerUrl": "https://koa.com/campgrounds/moore-haven/blog/smoke-under-the-oaks-bbq-weekend_bf766e8e-4b90-4313-8b0d-944b4efa3d26/",
+  "image": "/events/flyer/1203-smoke-under-the-oaks-rib-fest.jpg",
+  "alt": "Smoke Under the Oaks Rib Fest trophies and cook off teams at Barron Park in LaBelle",
+  "imageKey": "event-flyers/1203-smoke-under-the-oaks-rib-fest.jpg",
+  "endDate": "2027-01-16"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "Coquina Beach Seafood and Music Festival",
+  "date": "JANUARY 22 TO 24",
+  "headliners": "",
+  "venue": "Coquina Beach, Bradenton Beach",
+  "categories": [
+   "Food",
+   "Music"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.paragonfestivals.com/festival/coquina-beach-seafood-music-festival-2027/",
+  "flyerUrl": "https://www.paragonfestivals.com/festival/coquina-beach-seafood-music-festival-2027/",
+  "image": "/events/flyer/1204-coquina-beach-seafood-music-festival.jpg",
+  "alt": "Coquina Beach Seafood and Music Festival key art at Coquina Beach in Bradenton Beach",
+  "imageKey": "event-flyers/1204-coquina-beach-seafood-music-festival.jpg",
+  "endDate": "2027-01-24"
  }
 ]
