@@ -12114,5 +12114,40 @@
   "alt": "Bebeshito El Comboy Tour USA poster for December 26 at Kaseya Center in Miami",
   "imageKey": "event-flyers/1192-bebeshito-miami.jpg",
   "endDate": "2026-12-26"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "The Gipsy Kings featuring Nicolas Reyes, Miami",
+  "date": "FEBRUARY 6, 8 PM",
+  "headliners": "The Gipsy Kings, Nicolas Reyes",
+  "venue": "James L Knight Center, Miami",
+  "categories": [
+   "Music"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.ticketmaster.com/gipsy-kings-featuring-nicolas-reyes-tickets/artist/2613937",
+  "flyerUrl": "https://www.ticketmaster.com/gipsy-kings-featuring-nicolas-reyes-tickets/artist/2613937",
+  "image": "/events/flyer/1193-the-gipsy-kings-nicolas-reyes-miami.jpg",
+  "alt": "The Gipsy Kings featuring Nicolas Reyes portrait for their Miami concert at James L Knight Center",
+  "imageKey": "event-flyers/1193-the-gipsy-kings-nicolas-reyes-miami.jpg",
+  "endDate": "2027-02-06"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Nelly at E11EVEN",
+  "date": "DECEMBER 30, 8 PM TO 10 AM",
+  "headliners": "Nelly",
+  "venue": "E11EVEN Miami, Miami",
+  "categories": [
+   "Music",
+   "Nightlife"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.11miami.com/events/nelly-2026-12-30",
+  "flyerUrl": "https://www.11miami.com/events/nelly-2026-12-30",
+  "image": "/events/flyer/1194-nelly-at-e11even.jpg",
+  "alt": "Nelly at E11EVEN Miami event flyer for Wednesday December 30",
+  "imageKey": "event-flyers/1194-nelly-at-e11even.jpg",
+  "endDate": "2026-12-31"
  }
 ]
