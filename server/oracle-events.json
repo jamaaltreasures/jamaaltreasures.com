@@ -12360,5 +12360,23 @@
   "alt": "Mudbugs and Music on the Bay crawfish cookoff poster for Saturday March 6 2027 at Woolley Park in Panacea Florida",
   "imageKey": "event-flyers/1222-mudbugs-music-on-the-bay-panacea.jpg",
   "endDate": "2027-03-06"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "The Countdown Miami 2027",
+  "date": "DECEMBER 31, 5 PM TO 2 AM",
+  "headliners": "Afrojack, Sean Paul, Mario, Oscar D'León, Wilfrido Vargas",
+  "venue": "Bayfront Park, Miami",
+  "categories": [
+   "Music",
+   "Nightlife"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-2026",
+  "flyerUrl": "https://www.bayfrontparkmiami.com/events",
+  "image": "/events/flyer/1223-the-countdown-miami-2027.jpg",
+  "alt": "The Countdown Miami 2027 flyer, Bayfront Park Miami",
+  "imageKey": "event-flyers/1223-the-countdown-miami-2027.jpg",
+  "endDate": "2027-01-01"
  }
 ]
