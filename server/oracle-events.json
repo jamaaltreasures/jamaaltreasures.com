@@ -12238,5 +12238,39 @@
   "alt": "AvMed Orange Bowl Beach Run poster for Sunday December 13 2026 at South Pointe Park in Miami Beach with a 5K and 10K race at 7:30 AM presented by Nicklaus Children's Health System",
   "imageKey": "event-flyers/1211-orange-bowl-beach-run-miami-beach.jpg",
   "endDate": "2026-12-13"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Tamar Braxton: An Intimate Evening With Tamar Part II, Miami Beach",
+  "date": "MARCH 12, 8 PM",
+  "headliners": "Tamar Braxton",
+  "venue": "The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
+  "categories": [
+   "Music"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.ticketmaster.com/tamar-braxton-tickets/artist/1897999",
+  "flyerUrl": "https://www.instagram.com/p/DgXkoiAjaxe/",
+  "image": "/events/flyer/1212-tamar-braxton-miami-beach.jpg",
+  "alt": "Tamar Braxton concert poster for An Intimate Evening With Tamar Part II on Friday March 12 2027 at The Fillmore in Miami Beach Florida",
+  "imageKey": "event-flyers/1212-tamar-braxton-miami-beach.jpg",
+  "endDate": "2027-03-12"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Tamar Braxton: An Intimate Evening With Tamar Part II, Orlando",
+  "date": "MARCH 14, 7:30 PM",
+  "headliners": "Tamar Braxton",
+  "venue": "House of Blues Orlando, Orlando",
+  "categories": [
+   "Music"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.ticketmaster.com/tamar-braxton-tickets/artist/1897999",
+  "flyerUrl": "https://www.instagram.com/p/DgXkp6lDUxf/",
+  "image": "/events/flyer/1213-tamar-braxton-orlando.jpg",
+  "alt": "Tamar Braxton concert poster for An Intimate Evening With Tamar Part II on Sunday March 14 2027 at House of Blues in Orlando Florida",
+  "imageKey": "event-flyers/1213-tamar-braxton-orlando.jpg",
+  "endDate": "2027-03-14"
  }
 ]
