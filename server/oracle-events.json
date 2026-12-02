@@ -12309,5 +12309,179 @@
     "alt": "The Countdown Miami 2027 flyer, Bayfront Park Miami",
     "imageKey": "event-flyers/1223-the-countdown-miami-2027.jpg",
     "endDate": "2027-01-01"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "T.I. at E11EVEN",
+    "date": "DECEMBER 3, 8 PM TO 10 AM",
+    "headliners": "T.I.",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/nine1nine-miami-art-week-thursday-2026-12-03",
+    "flyerUrl": "https://www.11miami.com/events/nine1nine-miami-art-week-thursday-2026-12-03",
+    "image": "/events/flyer/1224-ti-at-e11even.jpg",
+    "alt": "T.I. at E11EVEN Miami NINE1NINE flyer for Thursday December 3 2026",
+    "imageKey": "event-flyers/1224-ti-at-e11even.jpg",
+    "endDate": "2026-12-04"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Future at E11EVEN",
+    "date": "DECEMBER 4, 8 PM TO 10 AM",
+    "headliners": "Future",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/nine1nine-miami-art-week-friday-2026-12-04",
+    "flyerUrl": "https://www.11miami.com/events/nine1nine-miami-art-week-friday-2026-12-04",
+    "image": "/events/flyer/1225-future-at-e11even.jpg",
+    "alt": "Future at E11EVEN Miami NINE1NINE flyer for Friday December 4 2026",
+    "imageKey": "event-flyers/1225-future-at-e11even.jpg",
+    "endDate": "2026-12-05"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Young Thug at E11EVEN",
+    "date": "DECEMBER 5, 8 PM TO 10 AM",
+    "headliners": "Young Thug",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/nine1nine-miami-art-week-saturday-2026-12-05",
+    "flyerUrl": "https://www.11miami.com/events/nine1nine-miami-art-week-saturday-2026-12-05",
+    "image": "/events/flyer/1226-young-thug-at-e11even.jpg",
+    "alt": "Young Thug at E11EVEN Miami NINE1NINE flyer for Saturday December 5 2026",
+    "imageKey": "event-flyers/1226-young-thug-at-e11even.jpg",
+    "endDate": "2026-12-06"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Ryan Castro Official Concert Afterparty at E11EVEN",
+    "date": "DECEMBER 19, 8 PM TO 10 AM",
+    "headliners": "Ryan Castro",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/e11even-miami-saturday-night-2026-12-19",
+    "flyerUrl": "https://www.11miami.com/events/e11even-miami-saturday-night-2026-12-19",
+    "image": "/events/flyer/1227-ryan-castro-afterparty-at-e11even.jpg",
+    "alt": "Ryan Castro official concert afterparty flyer for E11EVEN Miami on Saturday December 19 2026",
+    "imageKey": "event-flyers/1227-ryan-castro-afterparty-at-e11even.jpg",
+    "endDate": "2026-12-20"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Dayseeker: The Creature In The Black Night Tour, Orlando",
+    "date": "MARCH 9, 7 PM",
+    "headliners": "Dayseeker, Fit For A King, Rain City Drive, Colorblind",
+    "venue": "Addition Financial Arena, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+    "flyerUrl": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+    "image": "/events/flyer/1228-dayseeker-orlando.jpg",
+    "alt": "Dayseeker The Creature In The Black Night Tour poster for Tuesday March 9 2027 at Addition Financial Arena in Orlando Florida with Fit For A King, Rain City Drive and Colorblind",
+    "imageKey": "event-flyers/1228-dayseeker-orlando.jpg",
+    "endDate": "2027-03-09"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Iron Maiden: Run For Your Lives Tour, Tampa",
+    "date": "MAY 1, 6:30 PM",
+    "headliners": "Iron Maiden, Bullet For My Valentine, The Raven Age",
+    "venue": "Benchmark International Arena, Tampa",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/iron-maiden-tickets/artist/735341",
+    "flyerUrl": "https://consequence.net/wp-content/uploads/2026/10/Iron-Maiden-2027-tour-poster.jpg",
+    "image": "/events/flyer/1229-iron-maiden-tampa.jpg",
+    "alt": "Iron Maiden Run For Your Lives Tour poster for Saturday May 1 2027 at Benchmark International Arena in Tampa Florida with Bullet For My Valentine and The Raven Age",
+    "imageKey": "event-flyers/1229-iron-maiden-tampa.jpg",
+    "endDate": "2027-05-01"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Iron Maiden: Run For Your Lives Tour, West Palm Beach",
+    "date": "MAY 2, 6:30 PM",
+    "headliners": "Iron Maiden, Bullet For My Valentine, The Raven Age",
+    "venue": "iTHINK Financial Amphitheatre, West Palm Beach",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/iron-maiden-tickets/artist/735341",
+    "flyerUrl": "https://consequence.net/wp-content/uploads/2026/10/Iron-Maiden-2027-tour-poster.jpg",
+    "image": "/events/flyer/1230-iron-maiden-west-palm-beach.jpg",
+    "alt": "Iron Maiden Run For Your Lives Tour poster for Sunday May 2 2027 at iTHINK Financial Amphitheatre in West Palm Beach Florida with Bullet For My Valentine and The Raven Age",
+    "imageKey": "event-flyers/1230-iron-maiden-west-palm-beach.jpg",
+    "endDate": "2027-05-02"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "ZZ Top: The Hot One Tour, Orlando",
+    "date": "MARCH 24, 8 PM",
+    "headliners": "ZZ Top",
+    "venue": "Hard Rock Live Orlando, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://ticketfront.com/venue/hard-rock-live---orlando-tickets",
+    "flyerUrl": "https://consequence.net/wp-content/uploads/2026/12/ZZ-Top-tour-poster.jpg",
+    "image": "/events/flyer/1231-zz-top-orlando.jpg",
+    "alt": "ZZ Top The Hot One Tour poster for Wednesday March 24 2027 at Hard Rock Live Orlando in Orlando Florida",
+    "imageKey": "event-flyers/1231-zz-top-orlando.jpg",
+    "endDate": "2027-03-24"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "ZZ Top: The Hot One Tour, St. Augustine",
+    "date": "MARCH 25, 7 PM",
+    "headliners": "ZZ Top, Blackberry Smoke",
+    "venue": "St. Augustine Amphitheatre, St. Augustine",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://sjcitizen.com/sharp-dressed-men-headed-to-st-augustine-as-zz-top-books-the-amp/",
+    "flyerUrl": "https://consequence.net/wp-content/uploads/2026/12/ZZ-Top-tour-poster.jpg",
+    "image": "/events/flyer/1232-zz-top-st-augustine.jpg",
+    "alt": "ZZ Top The Hot One Tour poster for Thursday March 25 2027 at St. Augustine Amphitheatre in St. Augustine Florida with Blackberry Smoke",
+    "imageKey": "event-flyers/1232-zz-top-st-augustine.jpg",
+    "endDate": "2027-03-25"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "ZZ Top: The Hot One Tour, Fort Myers",
+    "date": "MARCH 26, 8 PM",
+    "headliners": "ZZ Top",
+    "venue": "Barbara B. Mann Performing Arts Hall, Fort Myers",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketsales.com/zz-top-tickets",
+    "flyerUrl": "https://consequence.net/wp-content/uploads/2026/12/ZZ-Top-tour-poster.jpg",
+    "image": "/events/flyer/1233-zz-top-fort-myers.jpg",
+    "alt": "ZZ Top The Hot One Tour poster for Friday March 26 2027 at Barbara B. Mann Performing Arts Hall in Fort Myers Florida",
+    "imageKey": "event-flyers/1233-zz-top-fort-myers.jpg",
+    "endDate": "2027-03-26"
   }
 ]
