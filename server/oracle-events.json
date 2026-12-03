@@ -12498,5 +12498,41 @@
     "alt": "Los Tigres del Norte Los Tigres del Mundo Tour 2027 artwork for Saturday March 27 2027 at Walt Disney Theater in Orlando Florida",
     "imageKey": "event-flyers/1238-los-tigres-del-norte-orlando.jpg",
     "endDate": "2027-03-27"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Orange Blossom Revue",
+    "date": "DECEMBER 4 TO 5, 2026",
+    "headliners": "St. Paul & The Broken Bones, JJ Grey & Mofro, Trousdale, Hiss Golden Messenger, The Heavy Heavy, The 502s, The Travelin' McCourys",
+    "venue": "Lake Wailes Park, Lake Wales",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.orangeblossomrevue.com/",
+    "flyerUrl": "https://www.orangeblossomrevue.com/",
+    "image": "/events/flyer/1239-orange-blossom-revue.jpg",
+    "alt": "Orange Blossom Revue event flyer",
+    "imageKey": "event-flyers/1239-orange-blossom-revue.jpg",
+    "endDate": "2026-12-05"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Groove Cruise 2027",
+    "date": "JANUARY 21 TO 25, 2027",
+    "headliners": "Adam Beyer, BUNT., Disco Lines, Eli Brown, Kettama",
+    "venue": "Allure of the Seas, Miami",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.groovecruise.com/",
+    "flyerUrl": "https://www.groovecruise.com/blog/groove-cruise-2027-lineup-announcement",
+    "image": "/events/flyer/1240-groove-cruise-2027.jpg",
+    "alt": "Groove Cruise 2027 event flyer",
+    "imageKey": "event-flyers/1240-groove-cruise-2027.jpg",
+    "endDate": "2027-01-25"
   }
 ]
