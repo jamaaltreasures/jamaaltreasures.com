@@ -12535,5 +12535,39 @@
     "alt": "Peggy Gou In The Sand flyer for Saturday December 5 2026 at National Hotel in Miami Beach Florida with Kungs, Joezi, Gudfella and Andrea Quintero",
     "imageKey": "event-flyers/1236-peggy-gou-in-the-sand-miami-beach.jpg",
     "endDate": "2026-12-05"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Los Tigres del Norte: Los Tigres del Mundo, Miami",
+    "date": "MARCH 26, 8 PM",
+    "headliners": "Los Tigres del Norte",
+    "venue": "James L Knight Center, Miami",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/james-l-knight-center-tickets-miami/venue/106742",
+    "flyerUrl": "https://www.ticketmaster.com/james-l-knight-center-tickets-miami/venue/106742",
+    "image": "/events/flyer/1237-los-tigres-del-norte-miami.jpg",
+    "alt": "Los Tigres del Norte Los Tigres del Mundo Tour 2027 artwork for Friday March 26 2027 at James L Knight Center in Miami Florida",
+    "imageKey": "event-flyers/1237-los-tigres-del-norte-miami.jpg",
+    "endDate": "2027-03-26"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Los Tigres del Norte: Los Tigres del Mundo, Orlando",
+    "date": "MARCH 27, 8 PM",
+    "headliners": "Los Tigres del Norte",
+    "venue": "Walt Disney Theater at Dr. Phillips Center, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.drphillipscenter.org/show/los-tigres-del-norte-n5zf",
+    "flyerUrl": "https://www.drphillipscenter.org/show/los-tigres-del-norte-n5zf",
+    "image": "/events/flyer/1238-los-tigres-del-norte-orlando.jpg",
+    "alt": "Los Tigres del Norte Los Tigres del Mundo Tour 2027 artwork for Saturday March 27 2027 at Walt Disney Theater in Orlando Florida",
+    "imageKey": "event-flyers/1238-los-tigres-del-norte-orlando.jpg",
+    "endDate": "2027-03-27"
   }
 ]
