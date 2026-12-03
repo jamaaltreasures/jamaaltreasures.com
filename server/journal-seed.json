@@ -29098,5 +29098,400 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "bernie-sanders-ai-national-emergency-pause",
+  "title": "Bernie Sanders Declares AI a National Emergency and Wants a Pause",
+  "excerpt": "Senator Bernie Sanders used a Senate floor speech to call AI a national emergency, citing job, democracy, and survival risks, and plans to revive a pause on advanced AI and a ban on superintelligence.",
+  "seoDescription": "Bernie Sanders called AI a national emergency on the Senate floor and plans a pause bill in 2027. What the push means for creators who build with AI daily.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-03T13:10:00.000Z",
+  "updatedAt": "2026-12-03T13:10:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/bernie-sanders-ai-national-emergency-pause-hero.webp",
+   "alt": "Senator Bernie Sanders speaking at a lectern on the Senate floor during his AI emergency speech",
+   "subject": "Bernie Sanders speaking on the Senate floor, image shared by his Senate account on X",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/ef5b2dac-d390-407d-9409-d1e1c5ad2e66/rnie.png?t=1796238604",
+   "credit": "Image: Bernie Sanders Senate account on X via The Rundown AI. Story sources: The Rundown AI and The Neuron, December 3, 2026"
+  },
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 3, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 3, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "A floor speech built from the labs own warnings",
+    "paragraphs": [
+     "United States senator Bernie Sanders stood on the Senate floor and declared AI a national emergency. His case was not built from outside critics. He read warnings from more than a dozen AI lab leaders and researchers into the record, then argued for pausing advanced AI and banning superintelligence outright.",
+     "Sanders named threats to the economy, jobs, privacy, and democracy itself. His greatest concern, he said, is the future existence of the human race. He also said he is not a Luddite, and that AI with real oversight could help health care. His objection is to building technology that many of its own experts say cannot be controlled."
+    ]
+   },
+   {
+    "heading": "The voter numbers behind the speech",
+    "paragraphs": [
+     "The speech leaned on two public signals. Sanders said midterm voters in 46 of 47 communities backed halting or limiting data centers. He also cited polling that 81 percent of Americans want more AI regulation. Four in five voters asking for more rules is not a fringe sentiment, and both newsletters treated that number as the political fuel for what comes next.",
+     "Only the president can formally declare a national emergency, so the Sanders call is symbolic on its own. A pause is also not a new position for him. The Neuron noted critics have called him alarmist, and that he answered he would rather be safe than sorry."
+    ]
+   },
+   {
+    "heading": "What changes when the calendar flips",
+    "paragraphs": [
+     "What is new is the balance of power around the speech. Sanders intends to bring back his superintelligence ban and his advanced AI pause bill next year, when Democrats will hold both the House and the Senate. The Rundown put it plainly: progressives are pushing the agenda, control of Congress gives them leverage to pressure the president, and the midterms suggest voters may welcome limits on AI buildout.",
+     "That does not make a pause likely tomorrow. It does make regulation a live legislative fight in 2027 instead of a talking point, with data centers, jobs, and model releases all in scope at once."
+    ]
+   },
+   {
+    "heading": "What builders should take from this",
+    "paragraphs": [
+     "For creators and small teams, the practical lesson is not to stop building. It is to build so a policy shift cannot strand your work. Keep your footage, scripts, client lists, and finished files in places you control. Learn more than one model for any job that pays rent. A workflow that runs on a single tool from a single lab is a workflow one rule change can break.",
+     "The second lesson is about trust with your own audience. Voters telling pollsters they want more AI regulation are also your clients and viewers. Being open about where AI helped your work, and where a human made the calls, is quickly becoming part of the product. The creators who treat that honesty as a feature will be ready if the rules Sanders wants ever arrive, and better trusted even if they never do."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "google-gemini-4-live-voice-translate",
+  "title": "Google Gemini 4 Live Answers in 0.39 Seconds and Translates in 70 Languages",
+  "excerpt": "Google released Gemini 4 Live and Live Translate. The voice model starts talking in 0.39 seconds, Translate starts in 1.83 seconds across more than 70 languages, and both reach smart glasses on December 10.",
+  "seoDescription": "Gemini 4 Live replies in 0.39 seconds and Live Translate works in over 70 languages. Why voice speed and distribution matter for creators and small teams.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-03T13:14:00.000Z",
+  "updatedAt": "2026-12-03T13:14:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/google-gemini-4-live-voice-translate-hero.webp",
+   "alt": "A man wearing Google smart glasses at a breakfast table asking Gemini to add an item to his shopping list",
+   "subject": "Google smart glasses demo still showing a wearer asking Gemini to add an item to a shopping list, published by Google",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/488ce772-7f08-4f8c-9168-82744e5ac012/1-glasses-shopping-list.png?t=1796252291",
+   "credit": "Image: Google via The Rundown AI. Story sources: The Rundown AI and The Neuron, December 3, 2026"
+  },
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 3, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 3, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "Voice that finally keeps up with a conversation",
+    "paragraphs": [
+     "Google released Gemini 4 Live and Gemini 4 Live Translate, two real time voice models that answer and translate speech far faster than the versions before them. The new Live model starts talking in 0.39 seconds, down from over a second. Live Translate starts translating in 1.83 seconds, down from 3.2 seconds, and works across more than 70 languages in the Google Translate app through any headphones.",
+     "Both models are rolling out across Google apps, and both come to its smart glasses on December 10. Developers can also have the Live model watch a camera or a screen and speak up on its own when it sees something worth naming."
+    ]
+   },
+   {
+    "heading": "Speed is the feature, not a footnote",
+    "paragraphs": [
+     "A reply that arrives in under half a second changes what a voice assistant feels like. Past about a second, a person starts talking over the machine, repeating themselves, or giving up. Under half a second, the exchange starts to feel like a conversation instead of a transaction. The Neuron listed the same figures in its tools roundup, which tells you the speed numbers are the story Google wants told.",
+     "Translate tells the same story in a second language. Cutting the wait from 3.2 seconds to 1.83 seconds is the difference between a tool you use once to check a phrase and a tool two people can actually talk through at a job site, a venue, or a family dinner."
+    ]
+   },
+   {
+    "heading": "Honest about the scoreboard",
+    "paragraphs": [
+     "Google voice agents do not win every test. Gemini 4 Live ranked fourth at 79.6 percent on a test of AI agents handling customer service tasks, behind OpenAI GPT Live 1 and voice startup Phonic at 87.1 percent, according to the ranking The Rundown cited. The Rundown argued that Google wins on speed and price, and that few rivals can place a model inside apps people already open every day, like Search, Translate, and Meet.",
+     "The release also reaches the tools around the edges. Google Antigravity coding app gets a voice mode, where developers can talk to their AI agents mid task and approve routine steps without typing."
+    ]
+   },
+   {
+    "heading": "Where this lands for creators and small teams",
+    "paragraphs": [
+     "Voice speed matters anywhere a client first meets your business. A caller asking about event coverage, a website update, or a booking date will not wait through long pauses from a robot. A model that answers in 0.39 seconds and can translate the call in more than 70 languages widens who you can serve without hiring a call center.",
+     "The glasses date matters too. When the same assistant moves onto eyewear on December 10, hands free help stops being a phone trick and becomes part of a shoot day, a load in, or a site walk. Start small: test Live Translate on one real conversation you already have each week, and test Live voice on one routine question your clients ask again and again. Keep the jobs where it earns trust, and leave the rest to a human voice for now."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "eight-tech-giants-post-quantum-encryption-upgrade",
+  "title": "Eight Tech Giants Back a Faster Encryption Upgrade as AI Raises the Stakes",
+  "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly backed a United States call to upgrade encryption fast, as AI findings and quantum risk squeeze the timeline.",
+  "seoDescription": "Eight rival tech giants jointly backed faster post quantum encryption upgrades, and US agencies agreed. Why harvest now decrypt later makes waiting risky.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-03T13:18:00.000Z",
+  "updatedAt": "2026-12-03T13:18:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/eight-tech-giants-post-quantum-encryption-upgrade-hero.webp",
+   "alt": "Illustrated cover for The Neuron story about eight tech giants wanting new encryption, showing a cat holding padlocks over a safe",
+   "subject": "Cover illustration for The Neuron story Eight Tech Giants Want New Encryption, published by The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/4ead1b27-ca1a-4ce3-9e61-ef1a370b551f/Tech_Giants_and_the_Encryption_Vault.png?t=1796279563",
+   "credit": "Image: The Neuron. Story sources: The Neuron and The Rundown AI, December 3, 2026"
+  },
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 3, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 3, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "Eight rivals signed the same two sentences",
+    "paragraphs": [
+     "Cloudflare chief executive Matthew Prince posted a warning on Wednesday night and told readers to take it seriously. His company had been briefed on something big, he said, and could not share all the details yet. The post pointed to a short joint statement with an unusual list of names behind it.",
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle all backed a United States call to upgrade encryption as soon as possible. The Neuron noted that getting these eight competitors to agree on anything deserves a plaque. When rivals sign together, the signal is the agreement itself."
+    ]
+   },
+   {
+    "heading": "Why the locks need changing before they break",
+    "paragraphs": [
+     "Encryption is the math lock that scrambles data so only the right key can open it. A powerful enough quantum computer could crack some of the most common locks in use today. Some experts put that risk 10 to 20 years out. The fix is post quantum cryptography, new locks that run on ordinary computers and are built to resist quantum attacks. Prince suggested post AI might be the better name.",
+     "United States officials made the AI link explicit the same day. The White House cyber office, the National Security Agency, and the Cybersecurity and Infrastructure Security Agency said the newest AI models have solved previously unsolved math problems, that AI companies recently disclosed discoveries affecting the security of some encryption in use today, and that upgrades should move quickly even though no immediate widespread threat is visible. The Rundown added that the NSA urged operators of national security systems to speed up their switch, citing code breaking findings that frontier AI companies shared with the government."
+    ]
+   },
+   {
+    "heading": "Even the new locks need a backup plan",
+    "paragraphs": [
+     "The story has a wrinkle that keeps it honest. Days earlier, Anthropic said unreleased Claude models found a theoretical way to attack the math behind two of the new post quantum standards. The finding poses no practical threat, and outside cryptographers still say to upgrade, but Anthropic long term confidence in those two standards dropped.",
+     "The lesson the security field draws is crypto agility: build systems that can swap locks again later without a rebuild. Install the new lock, and keep the ability to change it when the math moves again."
+    ]
+   },
+   {
+    "heading": "The delayed leak problem for everyone else",
+    "paragraphs": [
+     "The reason to move early is a tactic the NSA has warned about for years. Adversaries are already collecting scrambled data today to unlock it later, when stronger machines arrive. A client contract, a medical result, or a private message that must stay private for 15 years needs a lock that survives 15 years, not just this one.",
+     "You do not need to panic, and neither newsletter advised panic. The practical steps are plain. Install security updates when your devices offer them. At work, ask your vendors when they will finish their encryption upgrades, and write the answer down. For creators holding client footage and contracts in cloud accounts, that one question, asked now while eight giants are saying hurry, is worth more than any single app setting."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "congress-baaja-permitting-data-centers-orange-county-pause",
+  "title": "Congress Speeds Up Building Permits While Orange County Pauses Data Centers",
+  "excerpt": "Congress passed the BAAJA Act to make infrastructure permits far faster, including for data centers. The same week, Orange County in Florida approved a 12 month data center moratorium to study impacts first.",
+  "seoDescription": "The BAAJA Act fast tracks US infrastructure permits while Orange County Florida pauses data centers for 12 months. Two opposite answers to the same AI buildout.",
+  "category": "florida-events",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-03T13:22:00.000Z",
+  "updatedAt": "2026-12-03T13:22:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/congress-baaja-permitting-data-centers-orange-county-pause-hero.webp",
+   "alt": "A large metal pipeline emerging from a snowy landscape under a pale sky",
+   "subject": "Pipeline in a snowy landscape, photograph by Lance King for Getty Images, published by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/width=1336,format=auto/https://storage.morningbrew.com/image/2026-12-02/image-7db9f9994c8db0537957d06ea5494486fe4d10d6-8031x5355-jpg/GettyImages-2216573825.jpg",
+   "credit": "Image: Lance King for Getty Images via Morning Brew. Story sources: Morning Brew, Orlando Weekly and The Rundown AI, December 3, 2026"
+  },
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 3, 2026",
+    "url": "https://www.morningbrew.com"
+   },
+   {
+    "id": "orlando-weekly",
+    "title": "Orlando Weekly newsletter, December 3, 2026",
+    "url": "https://www.orlandoweekly.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 3, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "Washington chose speed",
+    "paragraphs": [
+     "A bill headed to the president desk aims to make federal approval for permits much faster for a wide range of infrastructure projects, potentially saving companies years and millions of dollars. The House passed the Bipartisan American Affordability and Jobs Act, called BAAJA, late Tuesday, two weeks after it cleared the Senate. Morning Brew reported the law follows years of complaints from companies that building in the United States had become too difficult.",
+     "Projects that will no longer face the same level of scrutiny before construction include data centers, gas pipelines, wind turbines, solar panels, and power line expansions. The law also limits legal challenges against those buildouts. The Rundown summarized the same bill as clearing the way for faster data center and power plant construction."
+    ]
+   },
+   {
+    "heading": "The bill makes builders pay more of the grid bill",
+    "paragraphs": [
+     "Speed is not the only change. The new rules require tech companies to pay more for electricity and to cover the costs of power lines and grid upgrades for their projects. Morning Brew cited a New York Times estimate that this could generate 35 billion to 165 billion dollars over the next 10 years, offsetting costs for consumers. The White House Council of Economic Advisers said electric bills could fall by 178 to 251 dollars a year for the average household.",
+     "Support came from business groups, energy interests, and labor unions, plus some climate groups that want solar farms built faster. Other environmental organizations warned the law makes it harder for communities to reject polluting projects and puts ecosystems and Indigenous cultural areas at greater risk."
+    ]
+   },
+   {
+    "heading": "Orange County chose a pause the same week",
+    "paragraphs": [
+     "Florida answered the same question the opposite way. Orlando Weekly reported that Orange County commissioners overwhelmingly approved a 12 month moratorium on data centers this week, giving county staff time to study the facilities potential impacts and build a long term regulatory framework.",
+     "County chief planner Marcos Bastian said the goal is not to ban AI data centers, and that the whole rationale is to give the county time. Orlando Weekly cited Gallup polling that seven in 10 Americans oppose data centers. One level of government is removing review to build faster. One Florida county is adding a year of review before it decides anything at all."
+    ]
+   },
+   {
+    "heading": "Why both moves matter in Florida",
+    "paragraphs": [
+     "For Florida creators, venue owners, and event businesses, this split is not abstract. Data centers bring construction work, power demand, and land fights to the same counties where festivals, film shoots, and small venues compete for power, permits, and public patience. A faster federal lane means projects near you can move before a community has organized its questions. A county moratorium means a project can also wait a full year while staff study water, power, and noise.",
+     "The useful habit is to read your county agenda the way you read a booking calendar. The decisions that shape where building happens in Florida are being made right now, in Washington and in Orange County, in the same week, in opposite directions. Knowing which lane your own project sits in, before you sign anything, is the cheapest advantage a small business can buy."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "readwise-books-challenges-kindle-goodreads",
+  "title": "Readwise Books Takes On Kindle and Goodreads With Reading Stats",
+  "excerpt": "Bootstrapped startup Readwise launched Readwise Books to buy, read, and track books in one app, with visual stats the founders call Strava for reading, against Amazon control of ebooks and Goodreads.",
+  "seoDescription": "Readwise Books challenges Kindle and Goodreads with Big Five ebooks, print, audio, and reading stats. The bootstrapped play against Amazon 68 percent ebook share.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-03T13:26:00.000Z",
+  "updatedAt": "2026-12-03T13:26:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/readwise-books-challenges-kindle-goodreads-hero.webp",
+   "alt": "An open hardcover book with pages fanned upward against a pastel striped background",
+   "subject": "Open book illustration for The Hustle Big Idea story on Readwise Books, published by The Hustle",
+   "kind": "photo",
+   "sourceUrl": "https://thehustle.co/hs-fs/hubfs/Daily%20Templates%20-%202026%20Refresh%20(3)%20copy.png?width=1120&upscale=true&name=Daily%20Templates%20-%202026%20Refresh%20(3)%20copy.png",
+   "credit": "Image: The Hustle. Story source: The Hustle, December 3, 2026"
+  },
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 3, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "A bootstrapped startup walks into Amazon shelf space",
+    "paragraphs": [
+     "Readwise wants to be a one stop shop for book lovers, and it is aiming at the two names that own the shelf. Amazon controls about 68 percent of ebook sales, and 83 percent including Kindle Unlimited, according to the figures The Hustle cited from TechCrunch reporting. About 70 percent of ebook readers sold globally are Kindles. Amazon owned Goodreads counts an estimated 150 million readers reviewing and recommending books.",
+     "Against that, Readwise is bootstrapped, with no venture war chest named in the story. Co founders Daniel Doyon and Tristan Homsi built the company in stages, starting in 2017 with Readwise Highlights, which organizes saved passages across platforms, then Readwise Reader, a read it later app for articles and newsletters."
+    ]
+   },
+   {
+    "heading": "What Readwise Books actually offers",
+    "paragraphs": [
+     "The new Readwise Books app invites readers to buy, read, and track books in one place. Its offer, as The Hustle listed it, includes:"
+    ],
+    "bullets": [
+     "Detailed visual stats, including pace, depth, and immersion",
+     "Ebooks from the Big Five publishers, plus print books and audiobooks",
+     "Sharing reading progress with friends",
+     "AI powered features like session recaps and answered questions about the book"
+    ]
+   },
+   {
+    "heading": "Strava for reading, for better and for some readers worse",
+    "paragraphs": [
+     "The founders lean hard on the reading data, a pitch The Hustle summarized as Strava for reading. The comparison is deliberate. Fitness tracking turned solitary runs into shared, measured, streak driven habits, and Readwise wants the same energy for books. Not everyone is excited to make reading feel like a fitness tracker, The Hustle noted, and that split is the honest risk in the product.",
+     "The app is currently available by invite or to existing subscribers. It will remain free, though the AI features will be paywalled. The audience context helps the bet: 75 percent of United States adults read at least one book in the past 12 months, 31 percent read an ebook, and 41 percent of adults under 30 read ebooks, the highest share of any age group in the figures cited."
+    ]
+   },
+   {
+    "heading": "Readwise is not alone, and that is the point",
+    "paragraphs": [
+     "Other startups are crowding the same opening. Everand offers millions of ebooks to about 5 million users and now hosts about 200,000 book clubs. Fable combines book tracking with a social layer for about 5 million users. StoryGraph lets about 3.8 million readers track progress with stats and recommendations. Bookshelf, Pagebound, and Margins fill out the field.",
+     "For independent creators and authors, the pattern matters more than any single app. Readers are signaling they want their library, their highlights, and their community in places that are not one giant store. A small team that already owns a trusted reader relationship, the way Readwise owned highlights for years before selling a single book, can earn the right to expand. Build the daily habit first. The storefront comes second. That order of operations is available to any creator building an audience today, and it costs a lot less than challenging a giant head on."
+    ]
+   }
+  ]
  }
 ]
