@@ -12534,5 +12534,59 @@
     "alt": "Groove Cruise 2027 event flyer",
     "imageKey": "event-flyers/1240-groove-cruise-2027.jpg",
     "endDate": "2027-01-25"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Suwannee Spring Reunion",
+    "date": "MARCH 18 TO 21, 2027",
+    "headliners": "Greensky Bluegrass, Gillian Welch & David Rawlings, Peter Rowan Walls of Time Band, Sierra Hull, Donna the Buffalo, Dan Tyminski Band, Steep Canyon Rangers",
+    "venue": "Spirit of the Suwannee Music Park, Live Oak",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.suwanneespringreunion.com/Tickets/",
+    "flyerUrl": "https://www.suwanneespringreunion.com/",
+    "image": "/events/flyer/1241-suwannee-spring-reunion.jpg",
+    "alt": "Suwannee Spring Reunion 2027 lineup poster, March 18 to 21 at Spirit of the Suwannee Music Park in Live Oak with Greensky Bluegrass and Gillian Welch & David Rawlings",
+    "imageKey": "event-flyers/1241-suwannee-spring-reunion.jpg",
+    "endDate": "2027-03-21"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "2nd Annual Lechon en el Malecon",
+    "date": "APRIL 17, 12 PM TO 7 PM",
+    "headliners": "",
+    "venue": "National Shrine of Our Lady of Charity, Miami",
+    "categories": [
+      "Food",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://allevents.in/miami/lechon-en-el-malecon/100001731432564409?ref=faq",
+    "flyerUrl": "https://allevents.in/miami/lechon-en-el-malecon/100001731432564409?ref=faq",
+    "image": "/events/flyer/1242-lechon-en-el-malecon-miami.jpg",
+    "alt": "2nd Annual Lechon en el Malecon pig roast competition poster, April 17 2027 at the National Shrine of Our Lady of Charity in Miami, hosted by La Caja China",
+    "imageKey": "event-flyers/1242-lechon-en-el-malecon-miami.jpg",
+    "endDate": "2027-04-17"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "2027 Grassy Waters Preserve Photography Contest",
+    "date": "JANUARY 1 TO FEBRUARY 28, 2027",
+    "headliners": "",
+    "venue": "Grassy Waters Preserve, West Palm Beach",
+    "categories": [
+      "Arts",
+      "Community"
+    ],
+    "detailsLabel": "Details",
+    "detailsUrl": "https://grassywaters.org/2027-grassy-waters-preserve-photography-contest/",
+    "flyerUrl": "https://grassywaters.org/2027-grassy-waters-preserve-photography-contest/",
+    "image": "/events/flyer/1243-grassy-waters-photography-contest.jpg",
+    "alt": "2027 Grassy Waters Preserve Photography Contest banner with wildlife photos from the preserve in West Palm Beach, entries open January 1 to February 28 and public voting through March 5",
+    "imageKey": "event-flyers/1243-grassy-waters-photography-contest.jpg",
+    "endDate": "2027-03-05"
   }
 ]
