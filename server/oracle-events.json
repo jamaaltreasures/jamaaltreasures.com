@@ -12747,5 +12747,22 @@
     "alt": "Quavo at LIV Miami event flyer",
     "imageKey": "event-flyers/1263-quavo-at-liv-miami.jpg",
     "endDate": "2026-12-12"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Breakaway Tampa 2027",
+    "date": "APRIL 16 TO 17, 2027",
+    "headliners": "David Guetta, Chris Lake, Odd Mob, Sammy Virji",
+    "venue": "Raymond James Stadium North Grounds, Tampa",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://breakawayfestival.com/",
+    "flyerUrl": "https://edmidentity.com/2026/12/02/breakaway-tampa-2027-lineup/",
+    "image": "/events/flyer/1264-breakaway-tampa.jpg",
+    "alt": "Breakaway Tampa 2027 lineup poster for Raymond James Stadium North Grounds in Tampa",
+    "imageKey": "event-flyers/1264-breakaway-tampa.jpg",
+    "endDate": "2027-04-17"
   }
 ]
