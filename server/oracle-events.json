@@ -12729,5 +12729,23 @@
     "alt": "Grand Champion check presentation at the Backyard BBQ Cook Off and Family Fest at Eastern Florida State College in Melbourne Florida, returning Saturday February 27 2027",
     "imageKey": "event-flyers/1262-efsc-backyard-bbq-cookoff-melbourne.jpg",
     "endDate": "2027-02-27"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Quavo at LIV Miami",
+    "date": "DECEMBER 11, 11:30 PM",
+    "headliners": "Quavo",
+    "venue": "LIV Nightclub, Miami Beach",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261211/quavo/",
+    "flyerUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261211/quavo/",
+    "image": "/events/flyer/1263-quavo-at-liv-miami.jpg",
+    "alt": "Quavo at LIV Miami event flyer",
+    "imageKey": "event-flyers/1263-quavo-at-liv-miami.jpg",
+    "endDate": "2026-12-12"
   }
 ]
