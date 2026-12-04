@@ -12764,5 +12764,23 @@
     "alt": "Breakaway Tampa 2027 lineup poster for Raymond James Stadium North Grounds in Tampa",
     "imageKey": "event-flyers/1264-breakaway-tampa.jpg",
     "endDate": "2027-04-17"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Joel Corry at LIV Miami",
+    "date": "DECEMBER 19, 11:30 PM",
+    "headliners": "Joel Corry",
+    "venue": "LIV Nightclub, Miami Beach",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261219/joel-corry/",
+    "flyerUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261219/joel-corry/",
+    "image": "/events/flyer/1265-joel-corry-at-liv-miami.jpg",
+    "alt": "Joel Corry at LIV Miami event flyer",
+    "imageKey": "event-flyers/1265-joel-corry-at-liv-miami.jpg",
+    "endDate": "2026-12-20"
   }
 ]
