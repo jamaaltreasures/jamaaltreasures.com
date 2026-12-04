@@ -29493,5 +29493,382 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "google-medgemma-2-health-ai-runs-offline-phone",
+  "title": "Google MedGemma 2 Puts Health AI on a Phone With No Internet",
+  "excerpt": "Google released MedGemma 2, an open health AI model with a small version that runs on a phone with no internet, so clinics with patchy signal can keep patient data on the device.",
+  "seoDescription": "Google MedGemma 2 is an open health AI model whose small E4B version runs offline on phones. Why on device AI matters far beyond health care.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-04T13:12:00.000Z",
+  "updatedAt": "2026-12-04T13:12:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/google-medgemma-2-health-ai-runs-offline-phone-hero.webp",
+   "alt": "Illustrated cover for The Neuron story about Google health AI running offline, showing a cat holding a phone with a medical cross and a crossed out WiFi symbol",
+   "subject": "Cover illustration for The Neuron story on Google MedGemma 2 offline health AI, published by The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/8b682b02-f73c-4d26-bc47-3091282255bd/Offline_Health_AI_with_Ollie_the_Cat.png?t=1796371376",
+   "credit": "Image: The Neuron. Story source: The Neuron, December 4, 2026"
+  },
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 4, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "An AI model built to work where the signal gives up",
+    "paragraphs": [
+     "Google released MedGemma 2, a health AI model with a version that works on a phone with no internet at all. It is an open model, which means developers can download it, adapt it, and run it on their own machines. The Neuron was clear about what it is not: it is not a finished app. Think of it as an engine that developers build the car around.",
+     "Apps built on it can pull a patient history from health records they are authorized to see, search medical research or a hospital own rules and cite the passage so a clinician can check it, write code that works out clinical risk scores inside a secure setup, and flag when information is missing from the picture."
+    ]
+   },
+   {
+    "heading": "The small version is the interesting part",
+    "paragraphs": [
+     "The small version, called E4B, is made for phones, tablets, and laptops. A clinic with patchy internet can run it on the device itself, so patient data can stay on that device too. That one design choice answers the two questions that stall most health technology: what happens when the connection drops, and where does the sensitive data go.",
+     "The earlier MedGemma family shows where this could go. In Tanzania, Jacaranda Health adapted it for a text service where mothers report symptoms in local languages and get nurse approved guidance. Help showed up in the language people actually speak, on the phones they already own."
+    ]
+   },
+   {
+    "heading": "The limits are printed on the box",
+    "paragraphs": [
+     "Google says MedGemma 2 is not a medical device, and its model card says outputs are not intended to directly inform diagnosis or treatment. The Neuron kept its own take just as blunt: a health worker far from a good connection could someday have something useful right in their pocket, but nobody should ask it about a weird rash and skip the human.",
+     "That honesty is part of the story. The model is a builder tool, released with its limits stated up front, and the clinical judgment stays with clinicians."
+    ]
+   },
+   {
+    "heading": "Why offline AI matters for creators too",
+    "paragraphs": [
+     "The pattern here reaches well past health care. Every creator knows the dead zone problem: a venue with weak signal, a rural shoot location, a plane, a basement studio. Tools that only work in the cloud stop working exactly when the job gets interesting. A model that runs on the device in your hand keeps transcribing, organizing, and drafting while the bars on your phone say nothing.",
+     "Watch for more of your stack to offer a local mode, and test it before you need it. Download the model, load your project files, and switch your phone to airplane mode on a quiet afternoon. The tools that still help you in that moment are the ones you can trust on a paid shoot day, in a hospital corridor, or anywhere else the internet forgot to show up."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hershey-buys-built-protein-bars-2-8-billion",
+  "title": "Hershey Buys Built Protein Bars in a 2.8 Billion Dollar Bet on Protein",
+  "excerpt": "Hershey is buying protein bar maker Built Brands for 2.8 billion dollars, lifting its protein bar share from 2.3 percent to 11.7 percent as GLP 1 culture reshapes snacking.",
+  "seoDescription": "Hershey is buying Built Brands for 2.8 billion dollars. How a candy tasting protein bar built 500 million in sales and a billionaire founder.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-04T13:16:00.000Z",
+  "updatedAt": "2026-12-04T13:16:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/hershey-buys-built-protein-bars-2-8-billion-hero.webp",
+   "alt": "Illustration of a Hershey Kiss lifting a heavy barbell, drawn for the Morning Brew story on Hershey buying Built protein bars",
+   "subject": "Illustration by Nick Iluzada for Morning Brew story on Hershey acquiring Built Brands, published by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-12-03/image-4e20d604dd06cf1469c9a4348f63a74b06a29b03-3000x2000-png/MBD_20261203_HERSEY_02.png",
+   "credit": "Image: Nick Iluzada for Morning Brew. Story source: Morning Brew, December 4, 2026"
+  },
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 4, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "The candy company buys the bar people eat to be good",
+    "paragraphs": [
+     "Hershey announced it is buying protein bar maker Built Brands for 2.8 billion dollars. The deal would lift Hershey protein bar market share from 2.3 percent to 11.7 percent, the company claims, as it keeps straying from its sugar coated roots toward the better for you snack market.",
+     "Built was founded in 2018 in Utah and mimics candy on purpose: a marshmallowy center and flavors like cookie butter, except with more than 15 grams of protein and around 150 calories per bar. The product was never sold as a chore. It was sold as a treat that happens to carry protein."
+    ]
+   },
+   {
+    "heading": "The numbers that made Hershey write the check",
+    "paragraphs": [
+     "Hershey said Built is expected to see 500 million dollars in net sales this year, a 17 percent jump from last year. About 15 percent of Built sales are online through direct to consumer channels. More than 30 percent of Built consumers have taken or are actively taking GLP 1 medications, according to Hershey, which makes the brand a direct play on how appetite drugs are reshaping snacking.",
+     "The deal will also make Built founder and CEO Nick Greer a billionaire, Morning Brew reported, and he is expected to stay on as the top executive after the acquisition. Hershey is buying the brand and keeping the builder."
+    ]
+   },
+   {
+    "heading": "This is a pattern, not a one off purchase",
+    "paragraphs": [
+     "In the last few years Hershey has expanded dramatically into salty snacks and functional snacks, the latter driven by rapid GLP 1 adoption and wellness culture. It already owns two protein bars and acquired LesserEvil popcorn for about 750 million dollars last year. Built is the biggest step yet in the same direction.",
+     "The logic is simple to read. When customers change what their bodies want, the shelf changes with them, and the companies that own the old shelf either buy the new one or watch it shrink."
+    ]
+   },
+   {
+    "heading": "What a food brand exit teaches every small brand",
+    "paragraphs": [
+     "Built won by refusing the usual health food bargain. It kept the candy experience, the soft center and the dessert flavors, and changed the nutrition underneath. Founders in any category can steal that order of operations: keep the part customers love, fix the part they feel guilty about, and let the product stay fun to talk about.",
+     "The second lesson is timing. Built grew up alongside GLP 1 culture instead of fighting it, and Hershey paid a billionaire making price for that alignment. You do not need a drug trend to copy the move. You need to notice what is already changing how your customers eat, work, celebrate, or spend, and build the version of your offer that fits the new habit before a giant comes shopping for it."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tesla-spacex-merger-talks-biggest-deal-ever",
+  "title": "Tesla and SpaceX Merger Talks Could Create the Biggest Deal in History",
+  "excerpt": "Tesla and SpaceX could announce a merger by Christmas, according to CNBC reporting in Morning Brew. Each company is worth more than 1.6 trillion dollars, and shareholders vote first.",
+  "seoDescription": "CNBC reports Tesla and SpaceX are in heated merger negotiations that could be announced by Christmas. What a deal worth over 1.6 trillion each would face.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-04T13:20:00.000Z",
+  "updatedAt": "2026-12-04T13:20:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/tesla-spacex-merger-talks-biggest-deal-ever-hero.webp",
+   "alt": "A row of Tesla Cybertrucks parked in front of a SpaceX facility with a mural of rocket ships",
+   "subject": "Tesla Cybertrucks in front of a SpaceX facility, photo by Ronaldo Schemidt via Getty Images, published by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-10-21/image-a9bad9dc0afc656ff68cc577f62e523bd482b616-7396x4987-jpg/GettyImages-2276908688.jpg",
+   "credit": "Image: Ronaldo Schemidt via Getty Images for Morning Brew. Story source: Morning Brew, December 4, 2026"
+  },
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 4, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "Two giants, one possible Christmas announcement",
+    "paragraphs": [
+     "Tesla and SpaceX could announce a merger by Christmas. According to CNBC, Elon Musk two biggest companies are in heated negotiations, Morning Brew reported in its world headlines. If approved by regulators, the merger would be by far the largest in history, combining two tech giants each worth more than 1.6 trillion dollars.",
+     "Musk is the CEO of both companies, and he said he is not involved in the merger talks because he is a conflicted party. That single detail tells you how unusual the structure is: the person who leads both sides of the table has stepped back from the negotiation itself."
+    ]
+   },
+   {
+    "heading": "Shareholders decide before regulators get a say",
+    "paragraphs": [
+     "Before the deal even reaches regulators, a majority of shareholders would have to vote in favor of it. That order matters. The first fight is not in a government office. It is in the investor base of two companies whose owners bought very different stories: one sells cars, energy, and robots to the public market, and the other sells launches and satellite internet largely away from it.",
+     "A combined company would tie those stories together at a scale no merger has ever attempted. Morning Brew put the value plainly: each side is worth more than 1.6 trillion dollars on its own."
+    ]
+   },
+   {
+    "heading": "Why anyone would attempt something this large",
+    "paragraphs": [
+     "The strategic logic writes itself, even if the newsletters kept the item brief. SpaceX builds the rockets and the satellite network. Tesla builds vehicles, batteries, and humanoid robots, and both companies buy heavily from the same world of chips, autonomy software, and advanced manufacturing. One balance sheet could fund the most expensive ambitions of both.",
+     "The risks scale just as fast. A merger this size invites antitrust attention, national security review of the space business, and hard questions about how public shareholders value a private style space program. Heated negotiations, the phrase CNBC used, suggests those questions are being argued right now."
+    ]
+   },
+   {
+    "heading": "What smaller operators should watch",
+    "paragraphs": [
+     "You will probably never merge two trillion dollar companies. The useful lesson sits one level down. Deals get done when the combined story is worth more than the two separate stories, and they fall apart when the people who own the pieces cannot agree on what that story is worth. That is true for a two person production company joining a venue group, and it is true here.",
+     "Watch the shareholder vote, not the headlines. If owners of both companies say yes, regulators become the story. If they hesitate, Christmas passes quietly and the talks become a footnote. Either way, the next few weeks will show how much of the Musk empire its own investors want under one roof."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "runpee-app-movie-bathroom-breaks-business",
+  "title": "RunPee Built a 20 Year Business on Movie Bathroom Breaks",
+  "excerpt": "RunPee tells moviegoers when to pee without missing anything important. Founder Dan Gardner has run it for nearly 20 years, and 2026 income is 3.7 times that of 2025.",
+  "seoDescription": "RunPee, the app that times movie bathroom breaks, covers 2,393 movies in 44 languages. How a joke simple idea survived streaming and covid.",
+  "category": "ai-filmmaking",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-04T13:24:00.000Z",
+  "updatedAt": "2026-12-04T13:24:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/runpee-app-movie-bathroom-breaks-business-hero.webp",
+   "alt": "Moviegoers in red theater seats facing a giant clock face on the screen, with a hand holding a tub of popcorn in the foreground",
+   "subject": "Illustration for The Hustle Big Idea story on RunPee and movie bathroom breaks, published by The Hustle",
+   "kind": "photo",
+   "sourceUrl": "https://thehustle.co/hs-fs/hubfs/Daily%20Templates%20-%202026%20Refresh%20(3)%20copy%202.png?width=1120&upscale=true&name=Daily%20Templates%20-%202026%20Refresh%20(3)%20copy%202.png",
+   "credit": "Image: The Hustle. Story source: The Hustle, December 4, 2026"
+  },
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 4, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "The app that answers one question perfectly",
+    "paragraphs": [
+     "You have held your bladder so you do not miss the good parts. The free RunPee app exists for exactly that moment. It tells you when to pee during a movie without missing anything important, with a built in timer that vibrates 30 seconds before each Peetime so you can slip out on schedule.",
+     "Founder Dan Gardner has run RunPee for nearly 20 years. The idea came at the end of Peter Jackson King Kong, when Gardner was in agony and wanted to tell the next queue that when the bugs appear, they should run to the restroom and be grateful. Nature called first, and a business followed."
+    ]
+   },
+   {
+    "heading": "Slow growth, then the internet kept finding it",
+    "paragraphs": [
+     "RunPee.com launched in 2008 and appreciation was slow. By April 2009 the site had nine visitors. Then coverage stacked up: The Tech Guy, Dave Barry, and NPR all covered it, and on one day the site passed 32,000 visitors. The iPhone app launched, and by 2012 about 225,000 people had it. The app became Gardner full time job.",
+     "CNN put RunPee on its entertainment homepage right before Avengers: Endgame and absolutely hosed the server for two days, Gardner said. Stars like Rashida Jones, Anne Hathaway, and Hugh Jackman shouted it out. The product never needed explaining, and that was the marketing."
+    ]
+   },
+   {
+    "heading": "Covid hit theaters, and RunPee felt every bit of it",
+    "paragraphs": [
+     "Press and celebrity love could not stop what came next. Moviegoing paused sharply during covid, and United States box office revenue fell 80 percent in 2020, per the Motion Picture Association figures The Hustle cited. In the same period the streaming market value jumped from 20 billion dollars to 26.5 billion dollars. Gardner feels the company never fully recovered, and covid wiped out two years of RunPee profit.",
+     "His view of the fix is a filmmaker view: if movies stayed in theaters for six to nine months before streaming, people would go to the movies more. Hollywood keeps pushing theatrical releases, and the flow of RunPee users now looks steady again."
+    ]
+   },
+   {
+    "heading": "The numbers before a possible record weekend",
+    "paragraphs": [
+     "The current scoreboard, as The Hustle listed it:"
+    ],
+    "bullets": [
+     "2,393 movies covered, in 44 languages",
+     "250,000 users a year across 215 countries",
+     "20,000 installs a month and 540 monthly supporters",
+     "2026 income is 3.7 times that of 2025"
+    ]
+   },
+   {
+    "heading": "A lesson for anyone who makes things",
+    "paragraphs": [
+     "Barbenheimer weekend is still the biggest weekend RunPee ever had, and the Dune III and Avengers: Doomsday double feature, nicknamed Dunesday, is projected to chase a record breaking box office that could push RunPee to all time highs. A tiny utility rides the biggest weekends in cinema because it solved a problem every single moviegoer shares.",
+     "Gardner credits word of mouth over product polish: the secret to RunPee success is not that it is a great app or a great idea, he says, it is that people like to tell interesting news. Filmmakers should hear that clearly. The work that spreads is the work people can describe in one sentence at dinner. Build the thing, name the thing, and make the sentence easy to repeat."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "symphonic-distribution-tampa-20-years-independent-music",
+  "title": "Tampa Born Symphonic Distribution Turns 20 With 400 Million Dollars Paid to Artists",
+  "excerpt": "Symphonic Distribution started in a Tampa parents house in 2006 with no outside capital. Twenty years on it has paid over 400 million dollars to independent artists and labels.",
+  "seoDescription": "Tampa born Symphonic Distribution turns 20 with 15 million songs distributed and over 400 million paid to independents. The Jorge Brea story.",
+  "category": "music-videos",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-04T13:28:00.000Z",
+  "updatedAt": "2026-12-04T13:28:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/symphonic-distribution-tampa-20-years-independent-music-hero.webp",
+   "alt": "Symphonic Distribution founder and CEO Jorge Brea smiling in front of a wall of album artwork",
+   "subject": "Jorge Brea, founder and CEO of Symphonic Distribution, photo courtesy of Symphonic Distribution via Creative Loafing Tampa Bay",
+   "kind": "photo",
+   "sourceUrl": "https://www.cltampa.com/wp-content/uploads/2026/12/Jorge-Brea-crop-web.png",
+   "credit": "Image: Courtesy of Symphonic Distribution via Creative Loafing Tampa Bay. Story source: Creative Loafing Tampa Bay, December 3, 2026"
+  },
+  "sources": [
+   {
+    "id": "creative-loafing-tampa-bay",
+    "title": "Creative Loafing Tampa Bay, Symphonic Distribution at 20, December 2026",
+    "url": "https://www.cltampa.com/music-2/twenty-years-after-its-founding-tampas-symphonic-distribution-is-leading-its-own-global-movement/"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "A global music company that still throws its party in Tampa",
+    "paragraphs": [
+     "Throughout this week, the entirety of Symphonic Distribution has made Tampa home. That is about 225 employees globally, flying in from American cities like New York, Miami, and Nashville, plus countries like Japan, Nigeria, Brazil, and Colombia, Creative Loafing Tampa Bay reported. The company is staging its annual meeting at the Tampa Bay History Center, talking sales at the J.C. Newman cigar factory in Ybor City, and gathering at Armature Works for an invite only party that doubles as a toast to its 20th anniversary.",
+     "CEO and founder Jorge Brea told Creative Loafing that employees will walk away knowing Tampa, and not just for Busch Gardens. The headquarters literally shares walls with Tampa Theatre."
+    ]
+   },
+   {
+    "heading": "Started in his parents house, with no outside capital",
+    "paragraphs": [
+     "Brea, the son of Dominican immigrants, grew up in Tampa tagging along to a local record shop and teaching himself production. By 18 he had appeared on 45 vinyl releases of his own music. Pressing and distributing vinyl was expensive and frustrating, and in 2005 he found roughly 500 dollars in digital downloads waiting in his Beatport account, with no manufacturing costs and no boxes of unsold records.",
+     "He started distributing his own catalog digitally, then his friends catalogs, and in 2006, working out of his parents house and completely self funded, he founded Symphonic Distribution on one idea: independent artists should be able to build careers on their own terms."
+    ]
+   },
+   {
+    "heading": "Twenty years of receipts",
+    "paragraphs": [
+     "The anniversary numbers are hard to argue with. Symphonic has distributed more than 15 million songs, paid out more than 400 million dollars directly to independent artists and labels, and counts more than 30 Grammy nominations in its catalog. The company has disclosed 41 million dollars in outside funding over its life, including a big early investment from Tampa own Ballast Point Ventures, and it remains independent and Latino owned.",
+     "Florida artists have earned 29 million dollars of those payouts since 2015, including 7 million dollars in 2026 alone, and artists from Tampa and St. Petersburg have seen more than 1.76 million dollars of that. The company marked the anniversary with a new site, a new look, and a new line: Making Independents Unstoppable."
+    ]
+   },
+   {
+    "heading": "What Tampa artists should take from this",
+    "paragraphs": [
+     "Symphonic is proof that a global music business does not have to start in Los Angeles or New York. It started in a Tampa house, with a founder solving his own release problem first, then selling that solution to everyone standing in the same line. The team now works from nearly two dozen countries, and the money still flows back to artists here at home.",
+     "For independent artists reading this in Tampa Bay, the practical move is simple. Your distribution choice decides how your royalties, splits, and data move for years. A distributor headquartered a few miles away, paying out at this scale while staying independent, belongs on your short list to research before your next release. Ownership stayed the product at Symphonic for 20 years. Keep yours the same way."
+    ]
+   }
+  ]
  }
 ]
