@@ -12782,5 +12782,73 @@
     "alt": "Joel Corry at LIV Miami event flyer",
     "imageKey": "event-flyers/1265-joel-corry-at-liv-miami.jpg",
     "endDate": "2026-12-20"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "April Wine, Jacksonville",
+    "date": "FEBRUARY 10, 8 PM",
+    "headliners": "April Wine",
+    "venue": "Florida Theatre, Jacksonville",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/april-wine-tickets/artist/734454",
+    "flyerUrl": "https://ultimateclassicrock.com/april-wine-2027-tour/",
+    "image": "/events/flyer/1266-april-wine-jacksonville.jpg",
+    "alt": "April Wine Winter Tour 2027 poster, Florida Theatre, Jacksonville",
+    "imageKey": "event-flyers/1266-april-wine-jacksonville.jpg",
+    "endDate": "2027-02-10"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "April Wine, Fort Lauderdale",
+    "date": "FEBRUARY 11, 7:30 PM",
+    "headliners": "April Wine",
+    "venue": "Lillian S. Wells Hall at The Parker, Fort Lauderdale",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.browardcenter.org/events/detail/april-wine-2027",
+    "flyerUrl": "https://ultimateclassicrock.com/april-wine-2027-tour/",
+    "image": "/events/flyer/1267-april-wine-fort-lauderdale.jpg",
+    "alt": "April Wine Winter Tour 2027 poster, Lillian S. Wells Hall at The Parker, Fort Lauderdale",
+    "imageKey": "event-flyers/1267-april-wine-fort-lauderdale.jpg",
+    "endDate": "2027-02-11"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "April Wine, Orlando",
+    "date": "FEBRUARY 12, 8 PM",
+    "headliners": "April Wine",
+    "venue": "Plaza Live, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/april-wine-tickets/artist/734454",
+    "flyerUrl": "https://ultimateclassicrock.com/april-wine-2027-tour/",
+    "image": "/events/flyer/1268-april-wine-orlando.jpg",
+    "alt": "April Wine Winter Tour 2027 poster, Plaza Live, Orlando",
+    "imageKey": "event-flyers/1268-april-wine-orlando.jpg",
+    "endDate": "2027-02-12"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "April Wine, Clearwater",
+    "date": "FEBRUARY 13, 8 PM",
+    "headliners": "April Wine",
+    "venue": "Bilheimer Capitol Theatre, Clearwater",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/april-wine-tickets/artist/734454",
+    "flyerUrl": "https://ultimateclassicrock.com/april-wine-2027-tour/",
+    "image": "/events/flyer/1269-april-wine-clearwater.jpg",
+    "alt": "April Wine Winter Tour 2027 poster, Bilheimer Capitol Theatre, Clearwater",
+    "imageKey": "event-flyers/1269-april-wine-clearwater.jpg",
+    "endDate": "2027-02-13"
   }
 ]
