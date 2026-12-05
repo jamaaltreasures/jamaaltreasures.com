@@ -12850,5 +12850,25 @@
     "alt": "April Wine Winter Tour 2027 poster, Bilheimer Capitol Theatre, Clearwater",
     "imageKey": "event-flyers/1269-april-wine-clearwater.jpg",
     "endDate": "2027-02-13"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "17th Annual Pigz in Z'Hills BBQ & Blues",
+    "date": "FEBRUARY 6, 10 AM TO 5 PM",
+    "headliners": "Memphis Lightning, Frank Bang & The Secret Stash, All Star Band",
+    "venue": "Downtown 5th Avenue, Zephyrhills",
+    "categories": [
+      "Food",
+      "Festival",
+      "Competition",
+      "Music"
+    ],
+    "detailsLabel": "Details",
+    "detailsUrl": "https://www.eastpascochamber.org/17th-annual-pigz-in-zhills-bbq-blues/",
+    "flyerUrl": "https://www.eastpascochamber.org/17th-annual-pigz-in-zhills-bbq-blues/",
+    "image": "/events/flyer/1270-pigz-in-zhills-bbq-blues-zephyrhills.jpg",
+    "alt": "17th Annual Pigz in Z'Hills BBQ and Blues Festival flyer, Downtown Zephyrhills",
+    "imageKey": "event-flyers/1270-pigz-in-zhills-bbq-blues-zephyrhills.jpg",
+    "endDate": "2027-02-06"
   }
 ]
