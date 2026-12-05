@@ -29870,5 +29870,156 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "us-economy-loses-jobs-november-low-hire-low-fire",
+  "title": "The US Economy Lost Jobs in November and Almost Nobody Saw It Coming",
+  "excerpt": "The US economy lost about 6,000 jobs in November, a huge miss against forecasts of 50,000 to 210,000 new jobs, and leisure and hospitality led the losses.",
+  "seoDescription": "US nonfarm payrolls fell about 6,000 in November as leisure and hospitality lost 31,000 jobs. What the low hire low fire economy means for small business.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-05T13:12:00.000Z",
+  "updatedAt": "2026-12-05T13:12:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/us-economy-loses-jobs-november-low-hire-low-fire-hero.webp",
+   "alt": "A blue Now Hiring sign with a hand drawn letter T placed over it, turning the message into a comment on a hiring freeze",
+   "subject": "Illustration by Nick Iluzada for the Morning Brew story on the November jobs report, published by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-08-07/image-d58a63bcd182a17b67feb90b8c07f3c3f06f5ae1-3000x2000-jpg/MBD-JobsReport-0826.jpg",
+   "credit": "Image: Nick Iluzada for Morning Brew. Story source: Morning Brew, December 5, 2026"
+  },
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 5, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "A jobs report that missed in the wrong direction",
+    "paragraphs": [
+     "Surprise was the word Morning Brew used, and the numbers earn it. Nonfarm payrolls dropped by roughly 6,000 jobs in November, according to Labor Department data released on Friday. Economists had expected the opposite, with estimates ranging from 50,000 to 210,000 jobs added. Instead of a thawing labor market heading into 2027, the report showed the first month of job losses since July.",
+     "The softness was not in one corner. Hiring across almost every sector was down last month, and the September and October figures were revised lower in the same report. The recent story of this economy, a low hire and low fire standoff where nobody hires much and nobody fires much, just tilted toward the colder side."
+    ]
+   },
+   {
+    "heading": "Where the losses landed",
+    "paragraphs": [
+     "The numbers Morning Brew pulled from the report:"
+    ],
+    "bullets": [
+     "Leisure and hospitality lost 31,000 jobs, its second month of losses in a row",
+     "Healthcare added just 17,000 jobs, well under its average monthly gain of 30,000 over the last year",
+     "Manufacturing added 13,000 jobs, down from the prior two months but up nearly 230 percent from November 2025",
+     "The unemployment rate dipped to 4 percent, down from 4.1 percent in October"
+    ]
+   },
+   {
+    "heading": "Why unemployment fell while jobs disappeared",
+    "paragraphs": [
+     "That last number looks like good news until you read the fine print. A falling unemployment rate does not always mean more people found work. Some people have left the labor force entirely, aging out and retiring, or leaving under the pressure of the current immigration crackdown. When fewer people are counted as looking, the rate can improve while payrolls shrink.",
+     "On paper the wider economy still looks strong. Business investment and corporate profits are soaring, Morning Brew noted, but that money is not increasing head counts. And for people who do have jobs, average hourly earnings rose 3 percent from a year ago, shy of the 4 percent increase in consumer prices in October, according to the Wall Street Journal. The Federal Reserve, meanwhile, is expected to read the stable unemployment rate as a reason to press ahead with an expected rate hike this month."
+    ]
+   },
+   {
+    "heading": "What this means if you hire, or sell to people who do",
+    "paragraphs": [
+     "For Florida creators and event businesses, the sector detail is the story. Leisure and hospitality is the industry that staffs venues, festivals, hotels, and restaurants, and it has now shrunk two months in a row. When that industry pulls back, the work does not vanish. It shifts toward contract crews, project based help, and vendors who can be switched on for a weekend and off again on Monday.",
+     "That is exactly the shape of opportunity for small operators. Companies are spending, the profits and investment lines prove it, but they are avoiding permanent head count. So pitch the project, not the position. Price the outcome, staff it lean, and make it easy for a cautious manager to say yes without adding a salary. In a low hire economy, the freelancer with a clear offer is not the backup plan. You are the plan."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "stock-trading-23-hours-a-day-starts-sunday",
+  "title": "Stock Trading Goes 23 Hours a Day Starting Sunday Night",
+  "excerpt": "Five US exchanges start trading stocks 23 hours a day on Sunday night, following the crypto playbook, while most Wall Street firms say they want no part of it.",
+  "seoDescription": "US stock trading goes 23 hours a day on five exchanges starting Sunday night. Why Wall Street hates it, why Nasdaq wants it, and what investors should do.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-05T13:16:00.000Z",
+  "updatedAt": "2026-12-05T13:16:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/stock-trading-23-hours-a-day-starts-sunday-hero.webp",
+   "alt": "Blurred people walking past buildings beneath a large Nasdaq sign in New York",
+   "subject": "Photo by Spencer Platt via Getty Images of people passing a Nasdaq sign, published by Morning Brew for its story on 23 hour stock trading",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-12-04/image-5b9bd9657a86a4e7881a96ad0da35a3aa89f49ef-5429x3563-jpg/GettyImages-2307567781.jpg",
+   "credit": "Image: Spencer Platt via Getty Images for Morning Brew. Story source: Morning Brew, December 5, 2026"
+  },
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 5, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  },
+  "sections": [
+   {
+    "heading": "The market takes a page from crypto",
+    "paragraphs": [
+     "Probably nobody will cherish this weekend more than investment bankers, Morning Brew wrote, because on Sunday night part of the US stock market starts trading 23 hours a day. The new schedule runs from 9pm Eastern on Sundays to 8pm on Fridays, with a one hour break from 8pm to 9pm each day. Five US exchanges are making the change, including Nasdaq and NYSE Arca.",
+     "One boundary stays put. The main New York Stock Exchange keeps its traditional hours, 9:30 in the morning to 4 in the afternoon, Monday through Friday. So the market is not moving all at once. It is splitting into a daytime market that works the old shift and an overnight market that barely sleeps."
+    ]
+   },
+   {
+    "heading": "Wall Street mostly wants no part of it",
+    "paragraphs": [
+     "This is not a popular move inside the industry. Only 27 percent of firms on the sell side plan to participate in the new schedule, according to a survey by Crisil Coalition Greenwich, though Morgan Stanley is one of them. Most traders on the buy side are also against all night trading, Bloomberg reported, worrying about staffing, low trading interest, and potential volatility in thin overnight sessions.",
+     "Those worries are practical. A market that is open needs people watching it, and a market with few buyers and sellers can swing hard on small orders. The overnight shift is a cost for firms and a risk for anyone trading while volume is low."
+    ]
+   },
+   {
+    "heading": "The case for a market that never really closes",
+    "paragraphs": [
+     "Supporters like Nasdaq argue the change brings stocks up to speed with reality. Retail traders already expect to act when news breaks, and global demand for US stocks keeps growing. Billions of people in Asia will soon be able to trade US stocks during their normal waking hours, and US based investors will be able to react immediately to middle of the night news from overseas instead of waiting for the opening bell.",
+     "Crypto markets have traded around the clock for years, and the audience raised on those markets sees a closing bell as an old fashioned idea. The exchanges are following the customer. Whether the professionals like it or not, always on is becoming the default setting of money."
+    ]
+   },
+   {
+    "heading": "What a small investor should actually do with this",
+    "paragraphs": [
+     "Access is not the same as advantage. Overnight sessions will be thinner, spreads will be wider, and a headline at 3 in the morning can move a price far more than the same headline at noon. If you invest for your business or your retirement, the smart use of 23 hour trading is narrow: set alerts instead of watching charts, avoid chasing overnight spikes, and let the deep daytime market set the real price before you act.",
+     "There is a creator lesson in here too. Every industry is being pulled toward always on, from markets to media feeds, and the winners are rarely the ones who simply stay up longest. They are the ones who build systems that work while they sleep. A market that trades 23 hours a day rewards preparation over presence, and so does a business. Set your orders, schedule your posts, automate the routine parts, and keep your judgment for the hours when it counts."
+    ]
+   }
+  ]
  }
 ]
