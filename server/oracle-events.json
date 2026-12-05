@@ -12749,5 +12749,39 @@
     "alt": "35th Annual Fine Arts and Crafts Festival poster for January 16 to 17 2027 at Venice Airport Festival Grounds in Venice",
     "imageKey": "event-flyers/1276-venice-nokomis-rotary-art-festival.jpg",
     "endDate": "2027-01-17"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "William Shatner & The *uckers, Mount Dora Night 2",
+    "date": "FEBRUARY 25, 7 PM",
+    "headliners": "William Shatner & The *uckers, The Ludes",
+    "venue": "Mount Dora Music Hall, Mount Dora",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://WilliamShatnerandtheUckersLiveatMountDora2.eventbrite.com/",
+    "flyerUrl": "https://WilliamShatnerandtheUckersLiveatMountDora2.eventbrite.com/",
+    "image": "/events/flyer/1277-william-shatner-mount-dora-feb-25.jpg",
+    "alt": "William Shatner and The *uckers poster, Thursday February 25 2027 at Mount Dora Music Hall with special guest The Ludes",
+    "imageKey": "event-flyers/1277-william-shatner-mount-dora-feb-25.jpg",
+    "endDate": "2027-02-25"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "William Shatner & The *uckers, Mount Dora",
+    "date": "FEBRUARY 26, 8 PM",
+    "headliners": "William Shatner & The *uckers, The Ludes",
+    "venue": "Mount Dora Music Hall, Mount Dora",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://shatnermountdora.eventbrite.com/",
+    "flyerUrl": "https://shatnermountdora.eventbrite.com/",
+    "image": "/events/flyer/1278-william-shatner-mount-dora-feb-26.jpg",
+    "alt": "William Shatner and The *uckers poster, Friday February 26 2027 at Mount Dora Music Hall with special guest The Ludes",
+    "imageKey": "event-flyers/1278-william-shatner-mount-dora-feb-26.jpg",
+    "endDate": "2027-02-26"
   }
 ]
