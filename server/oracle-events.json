@@ -12870,5 +12870,57 @@
     "alt": "17th Annual Pigz in Z'Hills BBQ and Blues Festival flyer, Downtown Zephyrhills",
     "imageKey": "event-flyers/1270-pigz-in-zhills-bbq-blues-zephyrhills.jpg",
     "endDate": "2027-02-06"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "32nd Annual Palm Beaches Student Showcase of Films",
+    "date": "APRIL 30, 9:30 AM TO 12:30 PM",
+    "headliners": "",
+    "venue": "Maltz Jupiter Theatre, Jupiter",
+    "categories": [
+      "Arts",
+      "Competition"
+    ],
+    "detailsLabel": "Details",
+    "detailsUrl": "https://www.pbfilm.com/news/floridas-largest-student-film-competition-official-call-for-entries",
+    "flyerUrl": "https://www.pbfilm.com/news/floridas-largest-student-film-competition-official-call-for-entries",
+    "image": "/events/flyer/1271-palm-beaches-student-showcase-of-films-jupiter.jpg",
+    "alt": "32nd Annual Palm Beaches Student Showcase of Films poster, Florida's largest student film competition, red carpet award show April 30 2027 at Maltz Jupiter Theatre in Jupiter",
+    "imageKey": "event-flyers/1271-palm-beaches-student-showcase-of-films-jupiter.jpg",
+    "endDate": "2027-04-30"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "The Starting Line: Direction Like You Mean It Tour, Jacksonville",
+    "date": "MARCH 20, 7 PM",
+    "headliners": "The Starting Line, Cartel, Weatherbox",
+    "venue": "FIVE, Jacksonville",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Details",
+    "detailsUrl": "https://www.top8scene.com/feature/the-starting-line-announce-direction-like-you-mean-it-anniversary-tour-with-weatherbox-and-cartel",
+    "flyerUrl": "https://www.top8scene.com/feature/the-starting-line-announce-direction-like-you-mean-it-anniversary-tour-with-weatherbox-and-cartel",
+    "image": "/events/flyer/1272-the-starting-line-jacksonville.jpg",
+    "alt": "The Starting Line Direction Like You Mean It tour poster, celebrating two albums in one night with Cartel and Weatherbox, March 20 2027 at FIVE in Jacksonville",
+    "imageKey": "event-flyers/1272-the-starting-line-jacksonville.jpg",
+    "endDate": "2027-03-20"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "The Starting Line: Direction Like You Mean It Tour, Orlando",
+    "date": "MARCH 21, 6 PM",
+    "headliners": "The Starting Line, Weatherbox",
+    "venue": "House of Blues Orlando, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Details",
+    "detailsUrl": "https://www.top8scene.com/feature/the-starting-line-announce-direction-like-you-mean-it-anniversary-tour-with-weatherbox-and-cartel",
+    "flyerUrl": "https://www.top8scene.com/feature/the-starting-line-announce-direction-like-you-mean-it-anniversary-tour-with-weatherbox-and-cartel",
+    "image": "/events/flyer/1273-the-starting-line-orlando.jpg",
+    "alt": "The Starting Line Direction Like You Mean It tour poster, celebrating two albums in one night with Weatherbox, March 21 2027 at House of Blues Orlando",
+    "imageKey": "event-flyers/1273-the-starting-line-orlando.jpg",
+    "endDate": "2027-03-21"
   }
 ]
