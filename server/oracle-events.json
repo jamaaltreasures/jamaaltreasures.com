@@ -12981,5 +12981,59 @@
     "alt": "20th Annual DONNA Marathon Weekend flyer, Jacksonville Beach Seawalk Pavilion, Jacksonville Beach",
     "imageKey": "event-flyers/1289-20th-annual-donna-marathon-weekend.jpg",
     "endDate": "2027-02-07"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Chris Young at Busch Gardens Tampa Bay",
+    "date": "MAY 1, 7 PM",
+    "headliners": "Chris Young",
+    "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://buschgardens.com/tampa/events/concert-series",
+    "flyerUrl": "https://www.instagram.com/p/Df7rPVaF1Zu/",
+    "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "alt": "Chris Young on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
+    "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "endDate": "2027-05-01"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Finger Eleven + Alien Ant Farm at Busch Gardens Tampa Bay",
+    "date": "MAY 2, 4:30 PM",
+    "headliners": "Finger Eleven, Alien Ant Farm",
+    "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://buschgardens.com/tampa/events/concert-series",
+    "flyerUrl": "https://www.instagram.com/p/Df7rPVaF1Zu/",
+    "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "alt": "Finger Eleven + Alien Ant Farm on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
+    "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "endDate": "2027-05-02"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Scotty McCreery at SeaWorld Orlando",
+    "date": "MAY 2, 7 PM",
+    "headliners": "Scotty McCreery",
+    "venue": "Bayside Stadium at SeaWorld Orlando, Orlando",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://seaworld.com/orlando/events/concert-series/",
+    "flyerUrl": "https://www.instagram.com/p/Df7nBQ5FxwJ/",
+    "image": "/events/flyer/1077-seaworld-orlando-seven-seas-lineup.jpg",
+    "alt": "Scotty McCreery on the SeaWorld Orlando Seven Seas Food Festival concert series lineup poster",
+    "imageKey": "event-flyers/1077-seaworld-orlando-seven-seas-lineup.jpg",
+    "endDate": "2027-05-02"
   }
 ]
