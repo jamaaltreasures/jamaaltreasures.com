@@ -1,5 +1,242 @@
 [
  {
+  "slug": "drake-fortnite-virtual-concert-record-19-million",
+  "title": "Drake Drew 19 Million Fans to a Fortnite Concert and Virtual Shows Are Real Business",
+  "excerpt": "Drake performed inside Fortnite on Saturday and drew a record crowd of 19 million, according to Morning Brew. The money behind virtual concerts, from performance fees to digital merchandise, shows why artists keep showing up inside games.",
+  "seoDescription": "Drake set a Fortnite record with 19 million fans at a virtual concert. Morning Brew breaks down the fees and merchandise money that make metaverse shows real business.",
+  "category": "events",
+  "serviceId": "event-coverage",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-07T13:14:00.000Z",
+  "updatedAt": "2026-12-07T13:14:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/drake-fortnite-virtual-concert-record-19-million-hero.webp",
+   "alt": "Three Drake character skins from Fortnite against a blue stage backdrop",
+   "subject": "Promotional image by Epic Games of the three Drake skins added to the Fortnite in game shop, published by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-12-07/image-fdc9c5aeda258134234ab66187af61180dba0b87-1920x1080-jpg/FortniteDrake.jpeg",
+   "credit": "Image: Epic Games via Morning Brew. Story source: Morning Brew, December 7, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A concert with no venue and 19 million guests",
+    "paragraphs": [
+     "Drake performed a virtual concert inside Fortnite on Saturday, and the metahuman version of the artist drew a record crowd of 19 million, Morning Brew reported. No arena. No tour buses. No tickets scanned at a door. One performance, staged inside a video game, reached more people in a single show than most stadium tours reach in a year.",
+     "Morning Brew called metaverse gigs a powerful channel for music discovery, and the crowd size explains why. A fan who might never buy a ticket in a new city will absolutely log in to watch a favorite artist appear inside a game they already play every day. The stage is wherever the audience already gathers."
+    ]
+   },
+   {
+    "heading": "Where the money comes from",
+    "paragraphs": [
+     "The show itself is only part of the business. Morning Brew laid out how these performances pay:"
+    ],
+    "bullets": [
+     "Travis Scott reportedly took home $20 million from his 2020 Fortnite event, similar to what he generated from roughly 20 in person tour stops",
+     "Money comes from performance fees paid to the artist, plus ongoing royalties from digital merchandise sales",
+     "Three Drake skins went live in the Fortnite in game shop on Saturday, turning concert viewers into customers the same day"
+    ]
+   },
+   {
+    "heading": "A career year, capped inside a game",
+    "paragraphs": [
+     "The timing was not an accident. Drake was the most streamed artist in the United States on Spotify this year, and Billboard named him the Hot 100 top songwriter. He also turned 40 this year. An artist at that level does not treat a game appearance as a novelty slot. He treats it as a headline show with a merchandise drop attached.",
+     "That is the shift worth noticing. Virtual concerts used to read as experiments that publicists booked for a headline. At 19 million viewers with skins selling in the shop, the format now reads as a tour stop, a store and a streaming event rolled into one appearance."
+    ]
+   },
+   {
+    "heading": "What Florida artists and event brands should take from this",
+    "paragraphs": [
+     "Most local artists will never headline Fortnite, but the underlying play is available at every level. Build a visual world around the music, give fans something from the performance they can own, and put the show where attention already lives instead of begging attention to travel to you. A filmed set, a limited digital drop and a premiere inside a platform your audience already opens can do the same work at a local scale.",
+     "The second lesson is about what keeps earning after the show ends. A tour stop pays once. A performance that lives on as purchasable digital goods keeps paying while the artist sleeps. Creators who plan the merchandise and the replay value before the performance, not after it, are the ones turning one night of attention into a business."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 7, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "event-coverage",
+   "brand-spot",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Cover my event",
+   "price": 2000,
+   "serviceId": "event-coverage"
+  },
+  "nextClick": {
+   "label": "See what is on the Event Radar",
+   "url": "https://jamaaltreasures.com/events"
+  }
+ },
+ {
+  "slug": "deepmind-formal-papers-27939-math-papers-ai-checked",
+  "title": "DeepMind Turned 27,939 Math Papers Into Code a Computer Can Check",
+  "excerpt": "Google DeepMind quietly posted Formal Papers, AI written versions of 27,939 math and computer science papers rewritten so a computer can verify every step. The Neuron explains why the 1,109 papers it flagged are leads to investigate, not verdicts.",
+  "seoDescription": "DeepMind Formal Papers rewrote 27,939 research papers in Lean so a computer can check every proof step, flagging 1,109. Why the flags are leads, not findings.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-07T13:10:00.000Z",
+  "updatedAt": "2026-12-07T13:10:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/deepmind-formal-papers-27939-math-papers-ai-checked-hero.webp",
+   "alt": "The Neuron illustration of a cat checking a math paper with a magnifying glass beside a laptop showing verified code",
+   "subject": "Illustration by The Neuron for its story on Google DeepMind Formal Papers, published by The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6f067ca7-b632-473b-badc-89688a756e37/DeepMind_s_Mathcode_Revolution.png?t=1796626537",
+   "credit": "Illustration: The Neuron, December 7, 2026. Story source: The Neuron, December 7, 2026"
+  },
+  "sections": [
+   {
+    "heading": "28,000 papers, rewritten so a machine can grade them",
+    "paragraphs": [
+     "Google DeepMind put something on GitHub last week with no launch post, and readers on X found it on Saturday. It is called Formal Papers: AI written versions of 27,939 published math and computer science papers, rewritten in a programming language called Lean so a computer can check every step of the reasoning, The Neuron reported.",
+     "A normal math proof is a chain of steps that a few human referees read and decide whether to believe. Lean works like a checker with zero common sense. Every definition and step must be spelled out so precisely that the machine can follow without guessing, and if it reaches the end, the logic holds. DeepMind pointed its Gemini 4 model at the papers, and no file contains the Lean word that means trust me, this step works."
+    ]
+   },
+   {
+    "heading": "The 1,109 flags are leads, not findings",
+    "paragraphs": [
+     "The number that went viral was the flag count. The Neuron slowed that claim down, and the details matter:"
+    ],
+    "bullets": [
+     "The collection holds 27,939 papers across 42 repositories, all released as open source under the Apache 2.0 license",
+     "1,109 papers, or 4.0 percent, carry a section marking key results as refuted: 2.1 percent of math papers and 5.9 percent of computer science papers",
+     "94 percent of the papers date from 2020 or later, so this is mostly a check on current research, not ancient history",
+     "219 of the 920 flagged papers with comparable version data already had a newer version posted than the one DeepMind formalized"
+    ]
+   },
+   {
+    "heading": "Why a refuted paper might be innocent",
+    "paragraphs": [
+     "A refutation means Lean proved that the Lean version of a claim is false. It does not prove the original paper was wrong. If a paper claims something holds for every positive number and the AI translation drops the word positive, Lean tests zero, watches the claim fail, and flags a claim the author never made. The checker can verify the logic. It cannot verify that the translation matched the paper.",
+     "DeepMind says as much in its own documentation: the flags often reflect omitted conventions, hidden assumptions or translation mistakes, not errors in the source papers. The fair reading of the 1,109 is an exceptions list for humans to work through, the same way an auditor who once sampled a few invoices now runs every transaction through automated controls and chases a short list of questions."
+    ]
+   },
+   {
+    "heading": "The working lesson for anyone who ships AI output",
+    "paragraphs": [
+     "This is a template for trusting AI work you cannot read line by line. A strict checker handles the logic, and a human confirms the AI understood the assignment. Expect that split anywhere AI drafts something you are accountable for: captions, contracts, grant answers, client reports. The draft can be machine checked for consistency while a person still owns the meaning.",
+     "The number to watch is not 1,109. It is the share of flags that authors confirm as real errors versus the share where they reply that the AI misread a definition. The first share tells us how much published math needed this audit. The second tells us how often the translation step itself breaks, and that second number is the one every creator relying on AI summaries should keep in mind."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 7, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 7, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "openai-foundation-100-million-nonprofit-ai-engineers",
+  "title": "The OpenAI Foundation Is Putting $100 Million Behind AI Engineers on Nonprofit Payrolls",
+  "excerpt": "The OpenAI Foundation committed $100 million to Frontier for All, a program funding two year AI engineering jobs at nonprofits, with applications closing January 6, according to The Neuron. The model puts an engineer beside the people doing the work.",
+  "seoDescription": "The OpenAI Foundation committed $100 million to fund two year AI engineering jobs at nonprofits through Frontier for All. How the program works and who it helps.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-07T13:06:00.000Z",
+  "updatedAt": "2026-12-07T13:06:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/openai-foundation-100-million-nonprofit-ai-engineers-hero.webp",
+   "alt": "The Neuron illustration of a cat at a laptop beside an envelope marked $100M and a clipboard with a heart",
+   "subject": "Illustration by The Neuron for its story on the OpenAI Foundation Frontier for All program, published by The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/45db6b95-6a91-42d9-a9d8-4d3e06a72808/OpenAI_Funds_Nonprofit_AI_Engineers.png?t=1796420384",
+   "credit": "Illustration: The Neuron, December 6, 2026. Story source: The Neuron, December 6, 2026"
+  },
+  "sections": [
+   {
+    "heading": "$100 million for engineers inside nonprofits",
+    "paragraphs": [
+     "The OpenAI Foundation just committed $100 million to a program called Frontier for All, The Neuron reported. The program funds two year AI engineering jobs at nonprofits, with the goal of helping those teams build and maintain AI tools that solve real problems for the people they serve.",
+     "The structure matters as much as the money. The Foundation screens candidates and pairs them with OpenAI mentors, but the nonprofits make the hires, decide what the engineers work on, and can use AI models from any company. Thirty organizations were invited to host the first cohort, the program also offers grants to strengthen technical teams and hands on help with specific projects, and applications close January 6."
+    ]
+   },
+   {
+    "heading": "What the work looks like on the ground",
+    "paragraphs": [
+     "The Neuron shared examples of this kind of embedded engineering already in the field:"
+    ],
+    "bullets": [
+     "Digital Green and its FarmerChat tool use local weather and soil data to answer farmer questions, and the tool has reached 3 million farmers across six countries",
+     "Recidiviz uses AI to draft case notes for corrections staff, with reviewers checking for mistakes that could affect a person and their housing or supervision",
+     "Rocket Learning uses a multilingual WhatsApp assistant to give parents and preschool teachers in India activities that build early language and math skills"
+    ]
+   },
+   {
+    "heading": "An engineer beside the work, not above it",
+    "paragraphs": [
+     "The pattern has a name: forward deployed engineering. You put an engineer alongside the people doing the work. Together they figure out where software could help, connect it to the systems staff already use, and test it on the messy cases that show up on a normal workday. A farmer sends a photo of a yellow leaf, and someone who knows crops helps the engineer turn that judgment call into a rule the software can follow.",
+     "Palantir has worked this way for years, and versions of it are spreading. Google.org lends its own employees to civic and nonprofit teams for up to six months. ServiceNow and Accenture launched a joint engineering program in May. Anthropic wants to train 10,000 engineers by the end of 2027 and send them back to their own organizations to lead real projects."
+    ]
+   },
+   {
+    "heading": "The lesson for small teams and local organizations",
+    "paragraphs": [
+     "If AI makes the first version of software faster to build, more of the job moves toward figuring out what is worth building and what it takes for people to trust it. That gives the person who knows the work, a case manager, a teacher, an event organizer, a bigger role in how the software gets made. The tool is the smaller half of the hire. The judgment is the bigger half.",
+     "For a Florida nonprofit or a small business watching this program, the practical takeaway is direct. The test of any AI help comes after the setup ends, when the rules change or the tool makes a new kind of mistake. Knowing your own work well enough to spot what went wrong is the value that stays. Borrow the engineer if you can. Become the person who can check the work either way."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 6, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "florida-holiday-travel-searches-punta-gorda-sarasota",
   "title": "Florida Tops Holiday Travel Searches With Punta Gorda and Sarasota Leading",
   "excerpt": "Half of the ten United States cities with the biggest spikes in holiday flight searches are in Florida, led by Punta Gorda with 44 percent growth, according to Kayak data shared by Morning Brew.",
