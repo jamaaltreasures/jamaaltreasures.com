@@ -11972,5 +11972,40 @@
     "alt": "Welcome to Rockville 2027 lineup poster with the full day by day lineup for Daytona International Speedway in Daytona Beach",
     "imageKey": "event-flyers/1292-welcome-to-rockville-2027.jpg",
     "endDate": "2027-05-09"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Pensacola Double Bridge Run",
+    "date": "FEBRUARY 13, 7 AM",
+    "headliners": "",
+    "venue": "Maritime Park, Pensacola",
+    "categories": [
+      "Wellness"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.pensacolasports.org/events/double-bridge-run/",
+    "flyerUrl": "https://www.pensacolasports.org/events/double-bridge-run/",
+    "image": "/events/flyer/1293-pensacola-double-bridge-run.jpg",
+    "alt": "Circle K Pensacola Double Bridge Run event logo, Maritime Park, Pensacola",
+    "imageKey": "event-flyers/1293-pensacola-double-bridge-run.jpg",
+    "endDate": "2027-02-13"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "33rd Annual Flora-Bama Super Chili Bowl Cook-Off",
+    "date": "FEBRUARY 13, 12 PM TO 2 PM",
+    "headliners": "",
+    "venue": "Flora-Bama Lounge, Perdido Key",
+    "categories": [
+      "Food",
+      "Competition"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.florabama.com/chili-cook-off",
+    "flyerUrl": "https://coast360.com/events/flora-bama-super-chili-bowl-%EF%BB%BFcook-off/?occ_dtstart=2027-02-13t00:00",
+    "image": "/events/flyer/1294-flora-bama-super-chili-bowl-cook-off.jpg",
+    "alt": "Decorated booth with chili samples at the Flora-Bama Super Chili Bowl Cook-Off, Flora-Bama Tent, Perdido Key",
+    "imageKey": "event-flyers/1294-flora-bama-super-chili-bowl-cook-off.jpg",
+    "endDate": "2027-02-13"
   }
 ]
