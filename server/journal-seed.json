@@ -1,5 +1,238 @@
 [
  {
+  "slug": "gods-dont-give-gifts-first-ai-film-us-theaters",
+  "title": "Gods Don't Give Gifts Brings the First AI Feature Film to US Theaters",
+  "excerpt": "AI filmmaker Gossip Goblin and AI studio Fable premiered Gods Don't Give Gifts, billed as the first AI feature to reach US theaters, with a wide release set for January 22, according to The Rundown AI. Humans kept the script, voices, and music.",
+  "seoDescription": "Gods Don't Give Gifts, from Gossip Goblin and Fable, is billed as the first AI feature film to reach US theaters. What its January 22 release will test.",
+  "category": "ai-filmmaking",
+  "serviceId": "brand-film",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-08T13:14:00.000Z",
+  "updatedAt": "2026-12-08T13:14:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/gods-dont-give-gifts-first-ai-film-us-theaters-hero.webp",
+   "alt": "A still from Gods Don't Give Gifts beside the film poster asking when we stop being human",
+   "subject": "Film still and poster for Gods Don't Give Gifts by Zack London, published by Gossip Goblin and Fable via The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/edafd062-1dea-4575-b1e8-33de2040b9cf/E-chair-panels.jpg?t=1796678711",
+   "credit": "Image: Gossip Goblin and Fable via The Rundown AI. Story source: The Rundown AI, December 8, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A feature film made with AI is heading to real theaters",
+    "paragraphs": [
+     "AI filmmaker Gossip Goblin and AI studio Fable premiered Gods Don't Give Gifts, a science fiction anthology film billed as the first AI feature to reach US theaters, The Rundown AI reported. AI generated all of the visuals. Humans wrote the script, performed the voices, and made the music.",
+     "The film comes from Zack London, who built an audience of more than 1.5 million Instagram followers as Gossip Goblin with AI short films. A wide US release is set for January 22, which turns a Los Angeles premiere into a real box office test in front of paying audiences everywhere.",
+     "The Hustle covered the premiere as well, and noted the irony at the center of it: the director said the film itself is fairly critical of technology and AI."
+    ]
+   },
+   {
+    "heading": "Thirty one people, one year, sixty hour weeks",
+    "paragraphs": [
+     "London called AI a new form of CGI and told CBS News that about 31 people spent a year making the film, working 60 hour weeks. That detail matters for anyone who thinks AI filmmaking means typing one prompt and collecting a finished movie. The team was far smaller than a studio crew, but the work was still work.",
+     "Microsoft AI CEO Mustafa Suleyman saw the film over the weekend and called it visually spectacular and a landmark moment in a post on X. Praise from that level of the industry puts more attention on the release, and more pressure on how audiences respond."
+    ]
+   },
+   {
+    "heading": "The Academy said no, and China showed the risk",
+    "paragraphs": [
+     "Two facts frame the risk around the release:"
+    ],
+    "bullets": [
+     "The Academy left the film out of the 38 animated features it ruled eligible for the Oscars, and the filmmakers plan to appeal the decision",
+     "China's first all AI feature debuted in October and has grossed only around $250,000 despite a budget of about $1.5 million",
+     "The Rundown AI noted that the average viewer still resists AI in creative work, even as the tools keep getting better"
+    ]
+   },
+   {
+    "heading": "What this means for filmmakers working today",
+    "paragraphs": [
+     "The honest read is that the craft question and the audience question are now separate. A skilled team can clearly finish a feature length AI film that looks strong on a big screen. Whether ticket buyers will pay for it is the part nobody knows until January 22.",
+     "For independent filmmakers, the practical lesson is to watch the division of labor. Humans kept the script, the voices, and the music. AI carried the visuals. That split is a working model you can borrow at any budget: let the tools carry the expensive pictures, and keep the parts audiences connect with in human hands."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 8, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 8, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-film",
+   "signature-film",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a brand film",
+   "price": 750,
+   "serviceId": "brand-film"
+  },
+  "nextClick": {
+   "label": "See the films and ads we produce",
+   "url": "https://jamaaltreasures.com/ai-films-ads"
+  }
+ },
+ {
+  "slug": "nyt-buys-letterboxd-330-million-film-platform",
+  "title": "The New York Times Is Buying Letterboxd for $330 Million and Film Fans Are Watching Closely",
+  "excerpt": "The New York Times is acquiring Letterboxd, the film discovery platform used by 35 million people, for $330 million in cash, according to Morning Brew. The deal values the app at 22 times its 2026 earnings.",
+  "seoDescription": "The New York Times is buying Letterboxd for $330 million. Why a film diary app with 35 million users fits the Times bundle, and what users should watch.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-08T13:10:00.000Z",
+  "updatedAt": "2026-12-08T13:10:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/nyt-buys-letterboxd-330-million-film-platform-hero.webp",
+   "alt": "The New York Times letter T logo beside the Letterboxd three dot logo on a blue background",
+   "subject": "Illustration by Morning Brew showing the New York Times and Letterboxd logos for its story on the acquisition, published by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-12-07/image-83a860c848f6d24282990d5b2cd0acaefffe6bcb-1500x1000-jpg/MBD-NYTLetterboxd-1226.jpg",
+   "credit": "Image: Morning Brew, December 8, 2026. Story source: Morning Brew, December 8, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A film diary app just became a $330 million acquisition",
+    "paragraphs": [
+     "The New York Times is acquiring Letterboxd, the film discovery and review platform, for $330 million in cash, Morning Brew reported. The Hustle carried the same deal in its morning roundup. Letterboxd is where 35 million people log the films they watch, build watch lists, and post short reviews that often travel further than the films themselves.",
+     "The price makes this the biggest Times purchase since it bought The Athletic for $550 million in 2022. Morning Brew noted the deal values Letterboxd at 22 times its 2026 earnings, a steep price that says the Times is buying an audience habit, not just an app. The seller is a Canadian private equity firm, and the all cash structure underlines how confident the Times is about the platform and its growth."
+    ]
+   },
+   {
+    "heading": "Why the Times wants a movie community",
+    "paragraphs": [
+     "The Times has been buying beloved niche products and folding them into one subscription bundle. Wordle is the model: a small daily habit that keeps subscribers close and gives advertisers a loyal audience. Letterboxd fits that pattern for film lovers, from Marvel fans to Martin Scorsese devotees, and Scorsese himself uses the platform.",
+     "The Times laid out what stays the same:"
+    ],
+    "bullets": [
+     "Letterboxd keeps its freemium model, with a subscription that could be offered inside a bundle with other Times products like Games and Cooking",
+     "The current leaders, based in New Zealand, will keep running the platform",
+     "Letterboxd editorial content, including its viral videos asking directors to name four favorite films, will not replace Times film coverage"
+    ]
+   },
+   {
+    "heading": "What users are worried about, and what to watch",
+    "paragraphs": [
+     "Some users worry that a corporate owner means more ads or more features moving behind a paywall. That worry is reasonable, and the pledges above are the scorecard to judge the new owners by. If the free tier shrinks or the community voice gets polished into marketing, film fans will notice fast.",
+     "If you make films, your Letterboxd presence is now part of a much bigger media machine. Claim your work there, keep your lists current, and treat the ratings and reviews around your films as part of your public record as an artist.",
+     "For creators, the bigger lesson is what a focused community is worth. Letterboxd never tried to be a general social network. It did one thing for one passionate audience, and that focus is now worth $330 million. Build for a specific crowd, serve them for years, and the value compounds in ways follower counts alone never show."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 8, 2026",
+    "url": "https://www.morningbrew.com"
+   },
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 8, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "nuance-emma-ai-avatar-shaq-viral-video-chat",
+  "title": "Emma the Real Time AI Avatar Went Viral With Shaq and Kai Cenat",
+  "excerpt": "Emma, a face to face AI from Seattle startup Nuance Labs that people video chat with, is going viral a month after launch, according to The Rundown AI. Shaquille O'Neal posted a two minute conversation with her on Instagram.",
+  "seoDescription": "Nuance Labs built Emma, a real time AI avatar people video chat with. Shaq and top streamers took her viral. Why timing and a licensed face matter.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-08T13:06:00.000Z",
+  "updatedAt": "2026-12-08T13:06:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/nuance-emma-ai-avatar-shaq-viral-video-chat-hero.webp",
+   "alt": "Video chat panels showing the AI avatar Emma talking with Shaquille O'Neal and streamer Kai Cenat",
+   "subject": "Collage by Nuance Labs of Emma video chats with Shaquille O'Neal and Kai Cenat, published by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b9c37d8b-175f-499f-a479-e9c76beb3534/header-collage-nolabels.png?t=1796685838",
+   "credit": "Image: Nuance Labs via The Rundown AI, with frames from @Shaq on Instagram and Kai Cenat on YouTube. Story source: The Rundown AI, December 8, 2026"
+  },
+  "sections": [
+   {
+    "heading": "An AI you video chat with just had a celebrity moment",
+    "paragraphs": [
+     "Emma, a face to face AI from Seattle startup Nuance Labs that people video chat with, is finding a much bigger audience a month after its research preview debut, The Rundown AI reported. Shaquille O'Neal posted a two minute conversation with Emma on Instagram, and several popular streamers have been talking with her live in front of their audiences.",
+     "Nuance was started in early 2025 by former Apple researchers and raised $50 million in September. Emma went live on November 9 after a year and a half of research, which makes the speed of this breakout worth paying attention to."
+    ]
+   },
+   {
+    "heading": "Why Emma feels different from a chatbot",
+    "paragraphs": [
+     "The model underneath Emma is called Nuplex 1.0. Instead of chaining separate tools for listening, thinking, and speaking, it listens and talks at once. Nuance says 89 percent of its replies matched a person's timing in testing, and timing is the whole game in a live conversation. A pause that runs a beat too long is what makes most voice AI feel like a machine.",
+     "Actress Courtney Goffney licensed her face and voice for Emma, and the limits on race and religion topics were her own request, The Rundown AI reported. That licensing detail matters: the face belongs to a real performer who set terms for how her likeness gets used."
+    ]
+   },
+   {
+    "heading": "Viral moments, including a very public glitch",
+    "paragraphs": [
+     "Emma's breakout has included the kind of clip that travels on its own: the avatar glitching when asked to recite the letter A 100 times in a row. Paired with the celebrity conversations, the glitch did what polished demos rarely do. It made millions of people curious enough to try a video chat with an AI themselves.",
+     "The Rundown AI compared Emma with Tavus, another face to face AI it covered in October, and noted that both show the technology moving close to the mainstream. The difference is the audience. Streamers and athletes are bringing this to people who never read AI news at all."
+    ]
+   },
+   {
+    "heading": "What creators should take from Emma",
+    "paragraphs": [
+     "A licensed face, a natural sense of timing, and live appearances with trusted personalities are doing the marketing here. None of that is a model benchmark. It is casting, consent, and distribution, the same ingredients behind any good on camera work.",
+     "If you create content for a living, start thinking about your own terms now. Your face and voice can already be licensed, imitated, and scaled. The performers who set clear terms early, the way Goffney did, will be in a far stronger position than the ones who find out after a clip goes viral."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 8, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "drake-fortnite-virtual-concert-record-19-million",
   "title": "Drake Drew 19 Million Fans to a Fortnite Concert and Virtual Shows Are Real Business",
   "excerpt": "Drake performed inside Fortnite on Saturday and drew a record crowd of 19 million, according to Morning Brew. The money behind virtual concerts, from performance fees to digital merchandise, shows why artists keep showing up inside games.",
