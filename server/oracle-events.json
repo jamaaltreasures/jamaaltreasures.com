@@ -12092,5 +12092,75 @@
     "alt": "SRQ 5K On The Runway race graphic for Saturday January 23, 2027 in Sarasota, Florida",
     "imageKey": "event-flyers/1300-srq-5k-on-the-runway.jpg",
     "endDate": "2027-01-23"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "DAYTONA 500",
+    "date": "FEBRUARY 21",
+    "headliners": "",
+    "venue": "Daytona International Speedway, Daytona Beach",
+    "categories": [
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/daytona-500-tickets/artist/1220930",
+    "flyerUrl": "https://www.daytonainternationalspeedway.com/2026/06/10/tickets-now-on-sale-for-the-2027-daytona-500/",
+    "image": "/events/flyer/1301-daytona-500.jpg",
+    "alt": "NASCAR Cup Series pack racing at Daytona International Speedway in Daytona Beach",
+    "imageKey": "event-flyers/1301-daytona-500.jpg",
+    "endDate": "2027-02-21"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Clay Walker: Doin' What I Love Tour, Cocoa",
+    "date": "JANUARY 29, 6:30 PM TO 10 PM",
+    "headliners": "Clay Walker",
+    "venue": "Cocoa Riverfront Park, Cocoa",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/clay-walker-cocoa-tickets-2003458901506",
+    "flyerUrl": "https://www.eventbrite.com/e/clay-walker-cocoa-tickets-2003458901506",
+    "image": "/events/flyer/1302-clay-walker-cocoa.jpg",
+    "alt": "Clay Walker Doin' What I Love Tour flyer for Friday January 29, 2027 at Cocoa Riverfront Park in Cocoa",
+    "imageKey": "event-flyers/1302-clay-walker-cocoa.jpg",
+    "endDate": "2027-01-29"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Jesse Royal, DeLand",
+    "date": "MARCH 11, 6 PM TO 10 PM",
+    "headliners": "Jesse Royal, Zion Marley",
+    "venue": "Cafe DaVinci, DeLand",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/jesse-royal-deland-tickets-2004054435765",
+    "flyerUrl": "https://www.eventbrite.com/e/jesse-royal-deland-tickets-2004054435765",
+    "image": "/events/flyer/1303-jesse-royal-deland.jpg",
+    "alt": "Jesse Royal flyer for March 11th at Cafe DaVinci in DeLand, Florida",
+    "imageKey": "event-flyers/1303-jesse-royal-deland.jpg",
+    "endDate": "2027-03-11"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Jesse Royal, Stuart",
+    "date": "MARCH 12, 6 PM TO 10 PM",
+    "headliners": "Jesse Royal, Zion Marley",
+    "venue": "Terra Fermata, Stuart",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/jesse-royal-stuart-tickets-2004054436768",
+    "flyerUrl": "https://www.eventbrite.com/e/jesse-royal-stuart-tickets-2004054436768",
+    "image": "/events/flyer/1304-jesse-royal-stuart.jpg",
+    "alt": "Jesse Royal flyer for March 12th at Terra Fermata in Stuart, Florida",
+    "imageKey": "event-flyers/1304-jesse-royal-stuart.jpg",
+    "endDate": "2027-03-12"
   }
 ]
