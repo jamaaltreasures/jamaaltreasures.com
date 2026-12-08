@@ -12025,5 +12025,93 @@
     "alt": "Jesse Royal event flyer",
     "imageKey": "event-flyers/1295-jesse-royal-st-augustine.jpg",
     "endDate": "2027-03-10"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "The O'Jays, Fort Lauderdale",
+    "date": "JANUARY 15, 8 PM",
+    "headliners": "The O'Jays",
+    "venue": "Au Rene Theater at the Broward Center, Fort Lauderdale",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/the-ojays-tickets/artist/741653",
+    "flyerUrl": "https://www.ticketmaster.com/the-ojays-tickets/artist/741653",
+    "image": "/events/flyer/1296-the-ojays-fort-lauderdale.jpg",
+    "alt": "The O'Jays photo, Au Rene Theater at the Broward Center, Fort Lauderdale",
+    "imageKey": "event-flyers/1296-the-ojays-fort-lauderdale.jpg",
+    "endDate": "2027-01-15"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Sullivan King at DAER Nightclub",
+    "date": "DECEMBER 12, 10 PM",
+    "headliners": "Sullivan King",
+    "venue": "DAER Nightclub, Hollywood",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "flyerUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "image": "/events/flyer/1297-sullivan-king.jpg",
+    "alt": "Sullivan King photo, DAER Nightclub, Hollywood",
+    "imageKey": "event-flyers/1297-sullivan-king.jpg",
+    "endDate": "2026-12-13"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Sullivan King at Decca Live",
+    "date": "JANUARY 2, 10 PM",
+    "headliners": "Sullivan King",
+    "venue": "Decca Live, Jacksonville",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "flyerUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "image": "/events/flyer/1297-sullivan-king.jpg",
+    "alt": "Sullivan King photo, Decca Live, Jacksonville",
+    "imageKey": "event-flyers/1297-sullivan-king.jpg",
+    "endDate": "2027-01-03"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Sullivan King at Vivid Music Hall",
+    "date": "JANUARY 23, 7 PM",
+    "headliners": "Sullivan King",
+    "venue": "Vivid Music Hall, Gainesville",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "flyerUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "image": "/events/flyer/1297-sullivan-king.jpg",
+    "alt": "Sullivan King photo, Vivid Music Hall, Gainesville",
+    "imageKey": "event-flyers/1297-sullivan-king.jpg",
+    "endDate": "2027-01-23"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Sullivan King at The Ritz Ybor",
+    "date": "JANUARY 29 AND 30, 10 PM",
+    "headliners": "Sullivan King",
+    "venue": "The Ritz Ybor, Tampa",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "flyerUrl": "https://www.axs.com/events/1611525/sullivan-king-tickets",
+    "image": "/events/flyer/1297-sullivan-king.jpg",
+    "alt": "Sullivan King photo, The Ritz Ybor, Tampa",
+    "imageKey": "event-flyers/1297-sullivan-king.jpg",
+    "endDate": "2027-01-31"
   }
 ]
