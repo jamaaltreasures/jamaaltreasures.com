@@ -5,6 +5,10 @@ import {eventPath,eventRecords,detailSchema} from './event-details.mjs';
 import events from './oracle-events.json' with {type:'json'};
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Site traffic figures from Cloudflare analytics for jamaaltreasures.com,
+// shown by the small counter at the foot of the Event Radar hero. Refreshed
+// on the same cadence as the board updates.
+const trafficStats={pageViews:'66,688',typicalDay:'About 1,900 unique visitors on a typical day.',peakDay:'Biggest day in the window: 4,217 page views and about 3,000 unique visitors.',eventViews:'Event pages pulled about 12,600 views in the last 8 days.',source:'Source: Cloudflare traffic data for jamaaltreasures.com, pulled December 8, 2026.'};
 const sections=['FEATURED EVENT','THIS WEEK','NEXT WEEK','LATER IN OCTOBER','HALLOWEEN','NOVEMBER','MAJOR ANNUALS'];
 const categories=['All','Music','Nightlife','Festivals','Latin','Hip-Hop','Arts','Business','Halloween','R&B','EDM','Wellness','Community','Culture'];
 function topicsFor(event){
@@ -69,7 +73,17 @@ export async function eventsPage(){
       <p class="install-step"><svg class="install-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14.5V3.6"/><path d="M7.6 6.4L12 2l4.4 4.4"/><path d="M5.5 11.5v7a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-7"/></svg><span id="install-step-1">Tap the Share button</span></p>
       <p class="install-step"><svg class="install-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 10.4L12 13.8l3.4-3.4"/></svg><span id="install-step-2">Tap View More</span></p>
       <p class="install-step"><svg class="install-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg><span id="install-step-3">Then tap Add to Home Screen</span></p>
-    </div><div class="searchwrap" id="search-menu"><div class="searchrow"><input id="eventsearch" type="search" placeholder="Search events, artists, venues..." aria-label="Search events" autocomplete="off"></div><p class="searchhint">Organizer? Type your event name to find your flyer instantly.</p><button class="btn primary bookbtn" type="button" id="book-toggle" aria-expanded="false" aria-controls="book-coverage">Book for event coverage</button></div><div class="carousel" role="region" aria-label="Browse event topics"><div class="carviewport" id="carviewport">${chipSet(false)}${chipSet(true)}</div><div class="carfade left"></div><div class="carfade right"></div></div>${areaRow}</section>
+    </div>
+    <div class="traffic-card" id="traffic-card" hidden role="dialog" aria-label="Site traffic details">
+      <button class="install-x" id="traffic-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <p class="traffic-kicker">SITE TRAFFIC</p>
+      <p class="traffic-big">${trafficStats.pageViews}</p>
+      <p class="traffic-biglabel">page views in the last 30 days</p>
+      <p class="traffic-line">${trafficStats.typicalDay}</p>
+      <p class="traffic-line">${trafficStats.peakDay}</p>
+      <p class="traffic-line">${trafficStats.eventViews}</p>
+      <p class="traffic-source">${trafficStats.source}</p>
+    </div><div class="searchwrap" id="search-menu"><div class="searchrow"><input id="eventsearch" type="search" placeholder="Search events, artists, venues..." aria-label="Search events" autocomplete="off"></div><p class="searchhint">Organizer? Type your event name to find your flyer instantly.</p><button class="btn primary bookbtn" type="button" id="book-toggle" aria-expanded="false" aria-controls="book-coverage">Book for event coverage</button></div><div class="carousel" role="region" aria-label="Browse event topics"><div class="carviewport" id="carviewport">${chipSet(false)}${chipSet(true)}</div><div class="carfade left"></div><div class="carfade right"></div></div>${areaRow}<div class="trafficrow"><button class="traffic-chip" id="traffic-chip" type="button" aria-expanded="false" aria-controls="traffic-card"><span class="dot" aria-hidden="true"></span><span><b>${trafficStats.pageViews}</b> page views in the last 30 days</span></button></div></section>
  <section class="bookcard" id="book-coverage" aria-labelledby="book-title" hidden><div class="kicker">BOOKING</div><h2 id="book-title">Book event coverage</h2><p class="bookemail">Email <a href="mailto:media@jamaaltreasures.com">media@jamaaltreasures.com</a></p><form id="booking-form" action="https://formsubmit.co/jamaaltreasures@gmail.com" method="post"><input type="hidden" name="_template" value="table"><input type="hidden" name="_url" value="https://jamaaltreasures.com/events"><input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="bookgrid"><label>Your email<span class="bookfield"><input name="email" type="email" autocomplete="email" required maxlength="254"></span></label><label>Subject<span class="bookfield"><select name="_subject" required><option selected>Book event coverage</option><option>Media pass inquiry</option><option>List my event</option><option>Other</option></select></span></label><label class="bookdesc">Description<span class="bookfield"><textarea name="description" rows="4" maxlength="2000" placeholder="What is the event, when is it, and where?"></textarea></span></label></div><p class="form-privacy">Your details are sent through FormSubmit to Jamaal Treasures. <a href="/privacy">Privacy</a></p><button class="btn primary" type="submit">Send booking request</button><p id="booking-form-status" role="status" aria-live="polite"></p></form><p class="bookbuy">Ready to lock in your date? <a href="https://square.link/u/6gybp049">Buy the Event Package, $2,000</a>, <a href="https://square.link/u/jfh3fGsU">add Expedited Delivery, $1,000</a> for the recap the same night or the next day, or <a href="/event-coverage">see coverage details</a>.</p></section><noscript><style>#book-coverage{display:block!important}</style></noscript>
 <section class="bookcard featured-article"><a href="/dessert-wars-orlando"><img class="featured-article-img" src="/assets/dessert-wars/dessert-wars-orlando-judges-winners.webp" width="1600" height="1067" alt="The Dessert Wars Orlando judges and the top three winners" decoding="async"></a><div class="kicker">FEATURED ARTICLE</div><h2><a href="/dessert-wars-orlando">Sweet Victory: Inside Dessert Wars Orlando</a></h2><p>A home baker who almost talked herself out of entering walked away with $5,000 and the title of Dessert Wars champion in Orlando.</p><a class="btn primary" href="/dessert-wars-orlando">Read the story</a></section> <h2 class="sec"><span class="dot"></span>FEATURED EVENT</h2><div class="grid featured-grid">${featured.map((event,index)=>card(event,index)).join('')}</div>${groups}
  <div id="noresults" hidden><p>No events match your search. Try a different event name, artist, or venue.</p></div>
@@ -243,6 +257,18 @@ if(bookCard&&(location.hash==='#book-coverage'||bookSubjectParam))setBook(true,t
  var x=document.getElementById('install-x');
  if(x)x.addEventListener('click',closeCard);
 })();
+(function(){
+ var chip=document.getElementById('traffic-chip');
+ var card=document.getElementById('traffic-card');
+ if(!chip||!card)return;
+ chip.addEventListener('click',function(){
+  var open=card.hidden;
+  card.hidden=!open;
+  chip.setAttribute('aria-expanded',String(open));
+ });
+ var x=document.getElementById('traffic-x');
+ if(x)x.addEventListener('click',function(){card.hidden=true;chip.setAttribute('aria-expanded','false');});
+})();
 </script>
  <style>
  :root{color-scheme:light;--black:#FAF7F2;--panel:#ffffff;--panel2:#F1EDE6;--red:#A7192F;--silver:#111114;--muted:#6E6A63;--line:rgba(17,17,20,.09);--radius:18px}html{overflow-x:clip}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:var(--black);color:var(--silver);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5}a{color:inherit;text-decoration:none}.site-header{position:sticky;top:0;z-index:50;background:rgba(244,240,232,.9);backdrop-filter:blur(18px) saturate(1.06);-webkit-backdrop-filter:blur(18px) saturate(1.06);border-bottom:1px solid rgba(17,17,20,.18);box-shadow:inset 0 -1px 0 rgba(255,255,255,.35),0 8px 30px rgba(17,17,20,.06)}
@@ -410,6 +436,20 @@ body{overflow-x:clip}
 .install-card-title{font-size:16.5px;font-weight:700;line-height:1.3;margin:10px 0 12px}
 .install-step{display:flex;align-items:center;gap:10px;text-align:left;font-size:15px;font-weight:550;margin:9px 0;color:#111114}
 .install-glyph{width:22px;height:22px;flex:none;color:#A7192F}
+.trafficrow{display:flex;justify-content:center;margin:14px 0 2px}
+.traffic-chip{display:inline-flex;align-items:center;gap:8px;appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1);border:1px solid rgba(17,17,20,.22);border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--muted);font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:.06em;line-height:1.3;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 8px rgba(60,58,52,.10);transition:background .18s,transform .18s,border-color .18s}
+.traffic-chip b{color:var(--silver);font-weight:800}
+.traffic-chip:active{transform:scale(.97)}
+.traffic-chip:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.traffic-chip{transition:none}}
+@media(prefers-reduced-transparency:reduce){.traffic-chip{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}}
+.traffic-card{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(342px,calc(100vw - 28px));z-index:95;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.7);border-radius:22px;padding:20px 20px 16px;text-align:center;color:#111114;box-shadow:0 18px 44px rgba(17,17,20,.22)}
+.traffic-card[hidden]{display:none}
+.traffic-kicker{font-size:11px;letter-spacing:.18em;color:var(--red);font-weight:800;margin:2px 0 6px}
+.traffic-big{font-family:BarlowCondensed,Impact,sans-serif;font-size:46px;font-weight:600;line-height:1;margin:0}
+.traffic-biglabel{font-size:14px;color:var(--muted);font-weight:600;margin:5px 0 12px}
+.traffic-line{font-size:14.5px;line-height:1.45;margin:9px 0;color:#111114;text-align:left}
+.traffic-source{font-size:12px;color:var(--muted);line-height:1.45;margin:14px 0 2px;text-align:left}
 </style>`;
  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FAF7F2"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Jamaal Treasures"><title>Florida Events, Concerts &amp; Nightlife | Event Radar</title><meta name="description" content="Find your next night out. Concerts, festivals, mixers and cultural events across Florida, curated by Jamaal Treasures."><link rel="canonical" href="https://jamaaltreasures.com/events"><meta property="og:title" content="Florida Events, Concerts &amp; Nightlife | Event Radar"><meta name="twitter:title" content="Florida Events, Concerts &amp; Nightlife | Event Radar"><meta property="og:description" content="Find your next night out. Florida concerts, festivals, nightlife and cultural events."><link rel="icon" href="/assets/jamaal-key.svg">${schemaTag(activeEvents.map(detailSchema).filter(Boolean))}<link rel="stylesheet" href="/brand.css?v=20261009key"></head><body>${glassDefs}${body}</body></html>`,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=60'}});
 
