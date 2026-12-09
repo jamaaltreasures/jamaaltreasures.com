@@ -1,5 +1,253 @@
 [
  {
+  "slug": "google-nano-banana-3-layers-image-editing",
+  "title": "Google Nano Banana 3 Turns Image Editing Into Layers You Can Pull Apart",
+  "excerpt": "Google released Nano Banana 3, an image model that can pull a finished picture apart into layers, give subjects transparent backgrounds and change one object at a time, The Rundown AI reported. It is live in the Gemini app and Flow.",
+  "seoDescription": "Google Nano Banana 3 adds layers, transparency and single object edits to AI image work. What the new top editor means for creators and designers.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-09T13:14:00.000Z",
+  "updatedAt": "2026-12-09T13:14:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/google-nano-banana-3-layers-image-editing-hero.webp",
+   "alt": "A ceramic frog wearing a crown beside a mirror and a vase of orchids with editing labels for moving an object and changing a material",
+   "subject": "Google demo image for Nano Banana 3 showing object editing on a still life with a ceramic frog, published by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/20815db8-92b8-472a-b02d-ecae78cea083/Screenshot_2026-12-08_at_2.30.13_PM.png?t=1796761823",
+   "credit": "Image: Google via The Rundown AI. Story source: The Rundown AI, December 9, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The new Banana is built for editing, not just generating",
+    "paragraphs": [
+     "Google released Nano Banana 3, an image model with editing upgrades that can pull a finished picture apart into layers and change one object at a time, The Rundown AI reported. Google is pitching it as a full editing tool that sits on top of an image generator, and that pitch is aimed straight at working designers and creators.",
+     "In Google tests, the model finished ahead of OpenAI GPT Image 2.5 Sunburst across most categories for making images from text and in every editing category tested. Treat vendor tests as a starting claim rather than a final verdict, but the feature list underneath the claim is concrete and easy to check in your own work."
+    ]
+   },
+   {
+    "heading": "Layers, transparency and one object at a time",
+    "paragraphs": [
+     "The model can split a picture into background, objects and text, and it fills in whatever each piece was hiding so every layer is complete and editable. That is the step that used to send people back into a traditional design app with masks and patience.",
+     "For a creator, that means a client who asks for the blue vase in red no longer triggers a reshoot or a long masking session. You change the vase, keep the light, keep the composition, and send the proof."
+    ],
+    "bullets": [
+     "Transparent backgrounds for subjects you want to place into a new scene",
+     "Direct changes to a single object while the rest of the picture stays put",
+     "Color and font choices made by typing a hex code or naming a font"
+    ]
+   },
+   {
+    "heading": "Where you can use it and what it costs",
+    "paragraphs": [
+     "Nano Banana 3 is live in the Gemini app, Google Search, Gemini Notebook and Flow. Developers pay the same price as the prior version, $0.034 for one image at 1K resolution, The Rundown AI reported. The Neuron listed the same release in its tools roundup and gave the simple example of recoloring a couch in a room photo while leaving everything else alone.",
+     "That pricing and placement matter. The tool lives inside apps people already open, and the cost of testing an idea drops to a few cents. The expensive part of image work was never the first draft. It was the tenth revision, and that is exactly the part this release attacks."
+    ]
+   },
+   {
+    "heading": "What creators should test first",
+    "paragraphs": [
+     "Run it on a real job, not a toy prompt. Take a product photo or an event flyer you already shipped, pull it into layers, change one object, and see whether text, edges and skin tones survive the edit. If the layers hold up, your revision workflow gets shorter this week, not someday.",
+     "Keep your judgment in charge. A model that can change one object cleanly can also change the truth of a photo cleanly, so disclose edits where honesty matters and keep your originals. The creators who win with tools like this are the ones with taste and a point of view. Banana 3 speeds up the hands. It does not replace the eye."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 9, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 9, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "leaven-instant-sourdough-starter-time-best-inventions",
+  "title": "Leaven Made the First Instant Sourdough Starter and Bakers Are Split on What It Means",
+  "excerpt": "Leaven, a powder developed by two microbiologists over three years, is the first instant sourdough starter, The Hustle reported. Time named it one of its Best New Inventions of 2026, and traditional bakers are split on it.",
+  "seoDescription": "Leaven is the first instant sourdough starter, a powder named among Time Best New Inventions of 2026. Why bakers are split and what craft brands can learn.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-09T13:10:00.000Z",
+  "updatedAt": "2026-12-09T13:10:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/leaven-instant-sourdough-starter-time-best-inventions-hero.webp",
+   "alt": "Sourdough starter bubbling over the top of a tall glass jar against a blue background",
+   "subject": "Photo of active sourdough starter overflowing a jar for The Hustle story on Leaven instant sourdough, published by The Hustle",
+   "kind": "photo",
+   "sourceUrl": "https://thehustle.co/hs-fs/hubfs/Copy%20of%20Daily%20Templates%20-%202026%20Refresh%20(1).png?width=1120&upscale=true&name=Copy%20of%20Daily%20Templates%20-%202026%20Refresh%20(1).png",
+   "credit": "Image: The Hustle, December 9, 2026. Story source: The Hustle, December 9, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A starter you buy as a powder, not a pet you feed",
+    "paragraphs": [
+     "Leaven is the first instant sourdough starter, a powder that sits dormant on a shelf until you mix it with water and flour, The Hustle reported. Two microbiologists spent three years developing it, it reached store shelves in June, and Time magazine recently named it one of its Best New Inventions of 2026.",
+     "Anyone who kept a starter alive during the pandemic years knows why this lands. A living starter asks for regular feeding and real care, and committed bakers have been known to travel with theirs. Leaven removes that upkeep while keeping the wild yeast and bacteria that give sourdough its character."
+    ]
+   },
+   {
+    "heading": "How it stacks up against the old ways",
+    "paragraphs": [
+     "The Hustle laid out the comparison plainly:"
+    ],
+    "bullets": [
+     "Against dry yeast, it offers more complex and natural flavor",
+     "Against live starter, it bakes a loaf that is less tangy but keeps the chewy texture, the deep flavor and the health benefits",
+     "There is no pressure to use it up, because the powder waits until you are ready"
+    ]
+   },
+   {
+    "heading": "Tradition is the brand, and that is the fight",
+    "paragraphs": [
+     "Noam Grossman, a New York pizzaiolo quoted by The Hustle, said the instant version could faithfully copy the crust from the starter he has tended for a decade. He still will not switch. The word sourdough is not regulated, so a loaf raised slowly from a starter begun generations ago can share a shelf label with a loaf made from a lab built powder. San Francisco bakery Boudin works from a starter that dates back 177 years, and traditionalists worry the shortcut blurs what the craft means.",
+     "Grossman compared Leaven to an AI agent, and the comparison travels well beyond bread. A tool that captures years of quiet expertise and hands it to anyone overnight will thrill new users and unsettle the people who spent those years learning. Photography, music and design are having the same argument right now."
+    ]
+   },
+   {
+    "heading": "Where the money logic points",
+    "paragraphs": [
+     "For bakeries with several locations, the appeal is direct. Starter care is the most time consuming and labor intensive part of a complicated process, and a consistent powder makes quality easier to repeat from kitchen to kitchen. Home bakers who gave up after killing a third starter get a way back in, and Leaven is back in stock in time for holiday baking, The Hustle reported.",
+     "The lesson for any craft business is to decide what you are really selling. If the value is only the finished loaf, a faster input wins. If the value is the story, the ritual and the hands behind it, say so clearly and charge for that. Leaven did not end the sourdough tradition. It forced everyone in it to name what makes their loaf worth more."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 9, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "microsoft-anthropic-ai-code-breaking-limits-law",
+  "title": "Microsoft Wants a Law With a Stop Button for AI and Anthropic Just Banned Claude From Breaking Encryption",
+  "excerpt": "Microsoft President Brad Smith urged Congress to pass a federal AI safety law by the first half of 2027, and Anthropic banned Claude from finding new ways to break encryption, The Neuron reported. Two different lines, one shared worry.",
+  "seoDescription": "Microsoft wants AI limits in law and Anthropic banned Claude from breaking encryption. Why the two moves matter for builders who rely on AI tools.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-09T13:06:00.000Z",
+  "updatedAt": "2026-12-09T13:06:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/microsoft-anthropic-ai-code-breaking-limits-law-hero.webp",
+   "alt": "Illustration of a cat officer stopping a small robot at a locked fence with a clipboard reading AI rules",
+   "subject": "Illustration by The Neuron showing Microsoft and Anthropic fencing off code breaking AI, published by The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/9237ac90-2c2a-4ad4-815a-c7f36739bb09/Microsoft_and_Anthropic_Fence_Off_AI_Code.png?t=1796794015",
+   "credit": "Image: The Neuron, December 9, 2026. Story sources: The Neuron, The Rundown AI and Morning Brew, December 9, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Two heavyweights drew two different lines on the same day",
+    "paragraphs": [
+     "Microsoft asked Congress to put limits on powerful AI into law, and Anthropic wrote a ban on breaking encryption into its own rules for Claude, The Neuron reported. Morning Brew and The Rundown AI carried the Microsoft half of the story on the same morning, which tells you how central this argument has become.",
+     "Encryption is the math that keeps bank logins, medical results and private messages scrambled for anyone who intercepts them. On Saturday, Anthropic and OpenAI said their models had found weaknesses in some of that math, though they saw no immediate threat to the public, The Neuron reported."
+    ]
+   },
+   {
+    "heading": "What Anthropic banned, and what it still allows",
+    "paragraphs": [
+     "The new rule is already live. Claude cannot be used to find new or better ways to break widely used encryption, including newer kinds built to resist quantum computers. Vetted security researchers get no exception, and Anthropic admits its filters may block some legitimate work along the way."
+    ],
+    "bullets": [
+     "Studying published research on encryption is still allowed",
+     "Adding encryption to an app is still allowed",
+     "Fixing bugs in cryptography code is still allowed"
+    ]
+   },
+   {
+    "heading": "Microsoft wants the government holding the stop button",
+    "paragraphs": [
+     "Microsoft President Brad Smith wants a federal law passed in the first half of 2027, The Rundown AI reported. His 65 page plan would have the government test top models before release, with clear legal power to delay or halt the ones judged too dangerous.",
+     "Smith also proposed identity checks by cloud companies for people using the most powerful systems, limits on the riskiest abilities, and even the idea that the most advanced work could one day run inside government labs, the way nuclear technology does. In his telling, AI agents can now give a lone attacker a level of hacking ability that recently belonged only to nation states.",
+     "Independent researcher Lukasz Olejnik argued the Anthropic ban buys a mostly symbolic delay, since government hackers, rival labs and downloadable models remain outside Anthropic control. That criticism frames the real question: who else will adopt limits, and who will simply route around them?"
+    ]
+   },
+   {
+    "heading": "Why this matters if you build with AI",
+    "paragraphs": [
+     "None of this is law yet, and Microsoft sells both AI and the cloud it runs on, so it has a stake in whatever rules emerge. Rules written around the biggest labs tend to fit the biggest labs best. Small studios and independent builders should read proposals like this one closely, because compliance costs land on everyone.",
+     "The practical move today is unglamorous. Install security updates, ask your software vendors when their encryption upgrades will be done, and keep your own house in order. The Neuron noted that eight companies joined a push last week to upgrade encryption faster, and the National Security Agency warns that adversaries are collecting scrambled data now in hopes of unlocking it later."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 9, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 9, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 9, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "gods-dont-give-gifts-first-ai-film-us-theaters",
   "title": "Gods Don't Give Gifts Brings the First AI Feature Film to US Theaters",
   "excerpt": "AI filmmaker Gossip Goblin and AI studio Fable premiered Gods Don't Give Gifts, billed as the first AI feature to reach US theaters, with a wide release set for January 22, according to The Rundown AI. Humans kept the script, voices, and music.",
