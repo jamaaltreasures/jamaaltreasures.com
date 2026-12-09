@@ -12305,5 +12305,24 @@
   "alt": "Clarke Ice Cream Run 2027 event art for April 3 at St. Johns Town Center in Jacksonville",
   "imageKey": "event-flyers/1313-clarke-ice-cream-run-jacksonville.jpg",
   "endDate": "2027-04-03"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Rum Veranda: Miami Soca Weekend Kickoff",
+  "date": "MARCH 17, 9 PM TO 2 AM",
+  "headliners": "Sinistar, Dutty Dex, Tony X",
+  "venue": "2801 Greene Street, Hollywood",
+  "categories": [
+   "Culture",
+   "Music",
+   "Nightlife"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/rum-veranda-miami-soca-weekend-kick-off-tickets-2004816026704",
+  "flyerUrl": "https://www.eventbrite.com/e/rum-veranda-miami-soca-weekend-kick-off-tickets-2004816026704",
+  "image": "/events/flyer/1314-rum-veranda-hollywood.jpg",
+  "alt": "Rum Veranda flyer for March 17 at 2801 Greene Street in Hollywood, the Miami Soca Weekend kickoff with Sinistar and Dutty Dex",
+  "imageKey": "event-flyers/1314-rum-veranda-hollywood.jpg",
+  "endDate": "2027-03-18"
  }
 ]
