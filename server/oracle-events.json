@@ -12324,5 +12324,23 @@
   "alt": "Rum Veranda flyer for March 17 at 2801 Greene Street in Hollywood, the Miami Soca Weekend kickoff with Sinistar and Dutty Dex",
   "imageKey": "event-flyers/1314-rum-veranda-hollywood.jpg",
   "endDate": "2027-03-18"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Battle of the Brushes: Round 6",
+  "date": "MARCH 20, 2:30 PM TO 9:30 PM",
+  "headliners": "",
+  "venue": "8th Ave. Gallery, Ocala",
+  "categories": [
+   "Arts",
+   "Competition"
+  ],
+  "detailsLabel": "Event Details",
+  "detailsUrl": "https://battleofthebrushes6.artcall.org/",
+  "flyerUrl": "https://battleofthebrushes6.artcall.org/",
+  "image": "/events/flyer/1315-battle-of-the-brushes-ocala.jpg",
+  "alt": "Battle of the Brushes Round 6 poster for March 20 at 8th Ave. Gallery in Ocala, a live painting competition with a 2500 dollar top prize",
+  "imageKey": "event-flyers/1315-battle-of-the-brushes-ocala.jpg",
+  "endDate": "2027-03-20"
  }
 ]
