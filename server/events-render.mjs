@@ -83,6 +83,62 @@ export async function eventsPage(){
       <p class="traffic-line">${trafficStats.peakDay}</p>
       <p class="traffic-line">${trafficStats.eventViews}</p>
       <p class="traffic-source">${trafficStats.source}</p>
+    </div>
+    <div class="popwrap" id="radar-pop" hidden>
+      <div class="popcard" role="dialog" aria-modal="true" aria-label="Event Radar welcome">
+        <button class="install-x" id="pop-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div class="popstep" id="pop-step-start">
+          <p class="traffic-kicker">EVENT RADAR</p>
+          <p class="pop-title">Quick question before you dive in</p>
+          <p class="pop-copy">Are you here to find events, or do you promote or organize them?</p>
+          <button class="btn primary pop-btn" id="pop-visitor" type="button">I am here to find events</button>
+          <button class="btn pop-btn pop-alt" id="pop-organizer" type="button">I promote or organize events</button>
+          <button class="pop-dismiss" id="pop-dismiss" type="button">Not now</button>
+        </div>
+        <div class="popstep" id="pop-step-visitor" hidden>
+          <p class="traffic-kicker">STAY IN THE LOOP</p>
+          <p class="pop-title">Get the latest events in your area</p>
+          <p class="pop-copy">Pick your area and we will email you the newest events near you.</p>
+          <form id="pop-signup-form" method="post" action="https://app.loops.so/api/newsletter-form/cmuzcnskv0huu0j4ftw81nab4">
+            <label class="pop-label">Email address<input class="pop-input" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="320"></label>
+            <label class="pop-label">Your area<select class="pop-input" name="userGroup" required><option value="" selected>Choose your area</option><option>Tampa</option><option>Orlando</option><option>Miami</option><option>Fort Lauderdale</option><option>Jacksonville</option><option>West Palm Beach</option><option>St. Petersburg</option><option>Sarasota</option><option>Clearwater</option><option>More Florida</option></select></label>
+            <input type="hidden" name="mailingLists" value="">
+            <button class="btn primary pop-btn" type="submit" id="pop-signup-submit">Subscribe</button>
+            <p class="pop-status" id="pop-signup-status" role="status" aria-live="polite"></p>
+          </form>
+          <button class="pop-dismiss" data-pop-back type="button">Back</button>
+        </div>
+        <div class="popstep" id="pop-step-organizer" hidden>
+          <p class="traffic-kicker">FOR ORGANIZERS</p>
+          <p class="pop-title">Two ways to grow your event</p>
+          <div class="pop-offer">
+            <p class="pop-offer-title">Get featured on the Radar</p>
+            <p class="pop-copy">Put your event in the featured spot above the board, in front of everyone browsing the Radar.</p>
+            <button class="btn primary pop-btn" id="pop-featured" type="button">Ask about the featured spot</button>
+          </div>
+          <div class="pop-offer">
+            <p class="pop-offer-title">Book coverage for your event</p>
+            <p class="pop-copy">Jamaal Treasures shoots photo and video coverage of your event. Event Coverage is $2,000.</p>
+            <button class="btn pop-btn pop-alt" id="pop-coverage" type="button">Book event coverage</button>
+          </div>
+          <button class="pop-dismiss" data-pop-back type="button">Back</button>
+        </div>
+        <div class="popstep" id="pop-step-featured" hidden>
+          <p class="traffic-kicker">FEATURED SPOT</p>
+          <p class="pop-title">Tell us about your event</p>
+          <p class="pop-copy">Send a few details and we will reach out about featuring your event on the Radar.</p>
+          <form id="pop-featured-form" method="post" action="https://formsubmit.co/ajax/jamaaltreasures@gmail.com">
+            <input type="hidden" name="_subject" value="Featured spot inquiry from the Event Radar">
+            <input type="hidden" name="_template" value="table">
+            <label class="pop-label">Your name<input class="pop-input" name="name" type="text" autocomplete="name" required maxlength="120"></label>
+            <label class="pop-label">Event name<input class="pop-input" name="event" type="text" required maxlength="160"></label>
+            <label class="pop-label">Email or phone<input class="pop-input" name="contact" type="text" required maxlength="160"></label>
+            <button class="btn primary pop-btn" type="submit" id="pop-featured-submit">Send inquiry</button>
+            <p class="pop-status" id="pop-featured-status" role="status" aria-live="polite"></p>
+          </form>
+          <button class="pop-dismiss" data-pop-back-organizer type="button">Back</button>
+        </div>
+      </div>
     </div><div class="searchwrap" id="search-menu"><div class="searchrow"><input id="eventsearch" type="search" placeholder="Search events, artists, venues..." aria-label="Search events" autocomplete="off"></div><p class="searchhint">Organizer? Type your event name to find your flyer instantly.</p><button class="btn primary bookbtn" type="button" id="book-toggle" aria-expanded="false" aria-controls="book-coverage">Book for event coverage</button></div><div class="carousel" role="region" aria-label="Browse event topics"><div class="carviewport" id="carviewport">${chipSet(false)}${chipSet(true)}</div><div class="carfade left"></div><div class="carfade right"></div></div>${areaRow}<div class="trafficrow"><button class="traffic-chip" id="traffic-chip" type="button" aria-expanded="false" aria-controls="traffic-card"><span class="dot" aria-hidden="true"></span><span><b>${trafficStats.pageViews}</b> page views in the last 30 days</span></button></div></section>
  <section class="bookcard" id="book-coverage" aria-labelledby="book-title" hidden><div class="kicker">BOOKING</div><h2 id="book-title">Book event coverage</h2><p class="bookemail">Email <a href="mailto:media@jamaaltreasures.com">media@jamaaltreasures.com</a></p><form id="booking-form" action="https://formsubmit.co/jamaaltreasures@gmail.com" method="post"><input type="hidden" name="_template" value="table"><input type="hidden" name="_url" value="https://jamaaltreasures.com/events"><input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="bookgrid"><label>Your email<span class="bookfield"><input name="email" type="email" autocomplete="email" required maxlength="254"></span></label><label>Subject<span class="bookfield"><select name="_subject" required><option selected>Book event coverage</option><option>Media pass inquiry</option><option>List my event</option><option>Other</option></select></span></label><label class="bookdesc">Description<span class="bookfield"><textarea name="description" rows="4" maxlength="2000" placeholder="What is the event, when is it, and where?"></textarea></span></label></div><p class="form-privacy">Your details are sent through FormSubmit to Jamaal Treasures. <a href="/privacy">Privacy</a></p><button class="btn primary" type="submit">Send booking request</button><p id="booking-form-status" role="status" aria-live="polite"></p></form><p class="bookbuy">Ready to lock in your date? <a href="https://square.link/u/6gybp049">Buy the Event Package, $2,000</a>, <a href="https://square.link/u/jfh3fGsU">add Expedited Delivery, $1,000</a> for the recap the same night or the next day, or <a href="/event-coverage">see coverage details</a>.</p></section><noscript><style>#book-coverage{display:block!important}</style></noscript>
 <section class="bookcard featured-article"><a href="/dessert-wars-orlando"><img class="featured-article-img" src="/assets/dessert-wars/dessert-wars-orlando-judges-winners.webp" width="1600" height="1067" alt="The Dessert Wars Orlando judges and the top three winners" decoding="async"></a><div class="kicker">FEATURED ARTICLE</div><h2><a href="/dessert-wars-orlando">Sweet Victory: Inside Dessert Wars Orlando</a></h2><p>A home baker who almost talked herself out of entering walked away with $5,000 and the title of Dessert Wars champion in Orlando.</p><a class="btn primary" href="/dessert-wars-orlando">Read the story</a></section> <h2 class="sec"><span class="dot"></span>FEATURED EVENT</h2><div class="grid featured-grid">${featured.map((event,index)=>card(event,index)).join('')}</div>${groups}
@@ -269,6 +325,76 @@ if(bookCard&&(location.hash==='#book-coverage'||bookSubjectParam))setBook(true,t
  var x=document.getElementById('traffic-x');
  if(x)x.addEventListener('click',function(){card.hidden=true;chip.setAttribute('aria-expanded','false');});
 })();
+(function(){
+ var wrap=document.getElementById('radar-pop');
+ if(!wrap)return;
+ var seen=false;
+ try{seen=sessionStorage.getItem('jtRadarPopupV1')==='1';}catch(e){}
+ if(seen)return;
+ var shown=false;
+ function show(){
+  if(shown)return;
+  shown=true;
+  try{sessionStorage.setItem('jtRadarPopupV1','1');}catch(e){}
+  wrap.hidden=false;
+ }
+ function hide(){wrap.hidden=true;}
+ window.setTimeout(show,30000);
+ var steps={
+  start:document.getElementById('pop-step-start'),
+  visitor:document.getElementById('pop-step-visitor'),
+  organizer:document.getElementById('pop-step-organizer'),
+  featured:document.getElementById('pop-step-featured')
+ };
+ function go(name){Object.keys(steps).forEach(function(key){if(steps[key])steps[key].hidden=key!==name;});}
+ document.getElementById('pop-x').addEventListener('click',hide);
+ document.getElementById('pop-dismiss').addEventListener('click',hide);
+ wrap.addEventListener('click',function(event){if(event.target===wrap)hide();});
+ document.addEventListener('keydown',function(event){if(event.key==='Escape'&&!wrap.hidden)hide();});
+ document.getElementById('pop-visitor').addEventListener('click',function(){go('visitor');});
+ document.getElementById('pop-organizer').addEventListener('click',function(){go('organizer');});
+ document.getElementById('pop-featured').addEventListener('click',function(){go('featured');});
+ document.getElementById('pop-coverage').addEventListener('click',function(){
+  hide();
+  var toggle=document.getElementById('book-toggle');
+  if(toggle)toggle.click();
+ });
+ wrap.querySelectorAll('[data-pop-back]').forEach(function(button){button.addEventListener('click',function(){go('start');});});
+ wrap.querySelectorAll('[data-pop-back-organizer]').forEach(function(button){button.addEventListener('click',function(){go('organizer');});});
+ async function submitForm(form,statusId,buttonId,successText){
+  var status=document.getElementById(statusId);
+  var button=document.getElementById(buttonId);
+  var label=button.textContent;
+  button.disabled=true;
+  button.textContent='Sending...';
+  status.textContent='';
+  try{
+   const response=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form))});
+   let result={};
+   try{result=await response.json();}catch(e){}
+   if(!response.ok||result.success===false||String(result.success)==='false')throw Error(result.message||'Something went wrong. Please try again.');
+   status.textContent=successText;
+   form.reset();
+   window.setTimeout(hide,2600);
+  }catch(error){
+   status.textContent=error.message==='Failed to fetch'?'Unable to connect. Please try again later.':error.message;
+  }finally{
+   button.disabled=false;
+   button.textContent=label;
+  }
+ }
+ var signupForm=document.getElementById('pop-signup-form');
+ signupForm.addEventListener('submit',function(event){
+  event.preventDefault();
+  var area=signupForm.querySelector('[name="userGroup"]').value;
+  submitForm(signupForm,'pop-signup-status','pop-signup-submit','Thank you. You are on the list for '+area+'.');
+ });
+ var featuredForm=document.getElementById('pop-featured-form');
+ featuredForm.addEventListener('submit',function(event){
+  event.preventDefault();
+  submitForm(featuredForm,'pop-featured-status','pop-featured-submit','Thank you. We will reach out about the featured spot.');
+ });
+})();
 </script>
  <style>
  :root{color-scheme:light;--black:#FAF7F2;--panel:#ffffff;--panel2:#F1EDE6;--red:#A7192F;--silver:#111114;--muted:#6E6A63;--line:rgba(17,17,20,.09);--radius:18px}html{overflow-x:clip}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:var(--black);color:var(--silver);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5}a{color:inherit;text-decoration:none}.site-header{position:sticky;top:0;z-index:50;background:rgba(244,240,232,.9);backdrop-filter:blur(18px) saturate(1.06);-webkit-backdrop-filter:blur(18px) saturate(1.06);border-bottom:1px solid rgba(17,17,20,.18);box-shadow:inset 0 -1px 0 rgba(255,255,255,.35),0 8px 30px rgba(17,17,20,.06)}
@@ -450,6 +576,23 @@ body{overflow-x:clip}
 .traffic-biglabel{font-size:14px;color:var(--muted);font-weight:600;margin:5px 0 12px}
 .traffic-line{font-size:14.5px;line-height:1.45;margin:9px 0;color:#111114;text-align:left}
 .traffic-source{font-size:12px;color:var(--muted);line-height:1.45;margin:14px 0 2px;text-align:left}
+.popwrap{position:fixed;inset:0;z-index:120;background:rgba(17,17,20,.38);display:flex;align-items:center;justify-content:center;padding:16px}
+.popwrap[hidden]{display:none}
+.popcard{position:relative;width:min(380px,100%);max-height:calc(100vh - 40px);overflow-y:auto;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.7);border-radius:22px;padding:24px 22px 18px;color:#111114;box-shadow:0 18px 44px rgba(17,17,20,.25);text-align:center}
+@media(prefers-reduced-transparency:reduce){.popcard{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}}
+.popstep[hidden]{display:none}
+.pop-title{font-size:21px;font-weight:800;line-height:1.25;margin:0 0 8px}
+.pop-copy{font-size:14.5px;color:var(--muted);line-height:1.5;margin:0 0 14px}
+.pop-btn{width:100%;margin:6px 0;border:none;cursor:pointer;font-family:inherit}
+.pop-alt{background:var(--panel2);border:1px solid var(--line);color:var(--silver)}
+.pop-dismiss{display:block;margin:12px auto 2px;background:none;border:none;color:var(--muted);font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:underline;padding:4px 8px}
+.pop-label{display:block;text-align:left;font-size:13.5px;font-weight:700;margin:10px 0 0}
+.pop-input{display:block;width:100%;margin-top:6px;min-height:50px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--silver);font-size:16px;font-weight:600;padding:12px 14px;outline:none;font-family:inherit}
+.pop-input:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(167,25,47,.18)}
+.pop-status{font-size:14px;color:var(--muted);margin:10px 0 0;min-height:20px}
+.pop-status:empty{min-height:0;margin:0}
+.pop-offer{border-top:1px solid var(--line);padding:14px 0 4px;margin-top:8px}
+.pop-offer-title{font-size:16.5px;font-weight:800;margin:0 0 4px}
 </style>`;
  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FAF7F2"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Jamaal Treasures"><title>Florida Events, Concerts &amp; Nightlife | Event Radar</title><meta name="description" content="Find your next night out. Concerts, festivals, mixers and cultural events across Florida, curated by Jamaal Treasures."><link rel="canonical" href="https://jamaaltreasures.com/events"><meta property="og:title" content="Florida Events, Concerts &amp; Nightlife | Event Radar"><meta name="twitter:title" content="Florida Events, Concerts &amp; Nightlife | Event Radar"><meta property="og:description" content="Find your next night out. Florida concerts, festivals, nightlife and cultural events."><link rel="icon" href="/assets/jamaal-key.svg">${schemaTag(activeEvents.map(detailSchema).filter(Boolean))}<link rel="stylesheet" href="/brand.css?v=20261009key"></head><body>${glassDefs}${body}</body></html>`,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=60'}});
 
