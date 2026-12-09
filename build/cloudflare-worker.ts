@@ -4,6 +4,28 @@ import { policy } from '../server/journal-store.mjs';
 
 declare const __SITE_REVISION__: string;
 
+// Meta Pixel for the existing "Jamaal Treasures - Pixel" dataset. Injected
+// here, at the one point every HTML response passes through, so the snapshot
+// pages, event details, service pages, journal and events board all carry the
+// same base code without editing their shells or renderers.
+const META_PIXEL_ID = '1506175481268916';
+const META_PIXEL_SNIPPET = `<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '${META_PIXEL_ID}');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+`;
+
 export default {
   async fetch(request: Request, env: Cloudflare.Env, ctx: ExecutionContext) {
     const path = new URL(request.url).pathname;
@@ -14,7 +36,25 @@ export default {
     }
     const response = await site.fetch(cloudflareRequest(request, env, policy.ownerEmail), env, ctx);
     if (!response.headers.get('Content-Type')?.includes('text/html')) return response;
-    const result = new Response(response.body, response);
+    let result: Response;
+    if (request.method === 'GET' && response.status === 200) {
+      const html = await response.text();
+      if (html.includes('</head>') && !html.includes(META_PIXEL_ID)) {
+        const headers = new Headers(response.headers);
+        headers.delete('Content-Length');
+        headers.delete('Content-Encoding');
+        headers.delete('ETag');
+        result = new Response(html.replace('</head>', META_PIXEL_SNIPPET + '</head>'), {
+          status: response.status,
+          statusText: response.statusText,
+          headers,
+        });
+      } else {
+        result = new Response(html, response);
+      }
+    } else {
+      result = new Response(response.body, response);
+    }
     result.headers.set('X-JT-Deployment', __SITE_REVISION__);
     const ray = request.headers.get('cf-ray');
     if (ray) result.headers.set('X-JT-Request-ID', ray);
