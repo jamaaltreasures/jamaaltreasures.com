@@ -439,24 +439,6 @@
  },
  {
   "section": "NOVEMBER",
-  "title": "WAX and DJ Hoppa, Highway Hotel Tour, St. Augustine",
-  "date": "DECEMBER 9, 6 PM TO 10 PM",
-  "headliners": "WAX, DJ Hoppa, Joey Harkum",
-  "venue": "Colonial Oak Music Park, St. Augustine",
-  "categories": [
-   "Music",
-   "Nightlife"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://www.eventbrite.com/e/wax-dj-hoppa-st-augustine-tickets-1991511291884",
-  "flyerUrl": "https://www.eventbrite.com/e/wax-dj-hoppa-st-augustine-tickets-1991511291884",
-  "image": "/events/flyer/339-wax-dj-hoppa-st-augustine.jpg",
-  "alt": "WAX and DJ Hoppa, Highway Hotel Tour, St. Augustine event flyer",
-  "imageKey": "event-flyers/339-wax-dj-hoppa-st-augustine.jpg",
-  "endDate": "2026-12-09"
- },
- {
-  "section": "NOVEMBER",
   "title": "I LOVE R&B PARTY, Miami",
   "date": "DECEMBER 18, 9 PM TO 2 AM",
   "headliners": "I LOVE R&B Party, presented by Concert Crave",
@@ -2155,23 +2137,6 @@
   "endDate": "2027-01-30"
  },
  {
-  "section": "NOVEMBER",
-  "title": "Pouya: The Foreverglades Tour, Jacksonville",
-  "date": "DECEMBER 9, 8 PM",
-  "headliners": "Pouya, Ramirez, Fat Nick, Black Smurf, ComeHelpGlo",
-  "venue": "FIVE, Jacksonville",
-  "categories": [
-   "Music"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://www.ticketmaster.com/pouya-tickets/artist/1509178",
-  "flyerUrl": "https://www.instagram.com/p/Ddot6UXT5or/",
-  "image": "/events/flyer/593-pouya-foreverglades-tour-jacksonville.jpg",
-  "alt": "Pouya Foreverglades Tour 2026 poster",
-  "imageKey": "event-flyers/593-pouya-foreverglades-tour-jacksonville.jpg",
-  "endDate": "2026-12-09"
- },
- {
   "section": "MAJOR ANNUALS",
   "title": "3rd Annual Treasure Coast BBQ Pig Jam Battle and Showdown",
   "date": "JANUARY 16 TO 17, 2027",
@@ -3231,23 +3196,6 @@
   "alt": "Little River Band photo, Florida Theatre Jacksonville, Jacksonville",
   "imageKey": "event-flyers/704-little-river-band-with-david-pack-jacksonville.jpg",
   "endDate": "2027-03-05"
- },
- {
-  "section": "NOVEMBER",
-  "title": "Kenny G, Fort Myers",
-  "date": "DECEMBER 9, 7:30 PM",
-  "headliners": "Kenny G",
-  "venue": "Barbara B. Mann Performing Arts Hall, Fort Myers",
-  "categories": [
-   "Music"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://www.ticketmaster.com/artist/736524",
-  "flyerUrl": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_PORTRAIT_3_2.jpg",
-  "image": "/events/flyer/706-kenny-g-fort-myers.jpg",
-  "alt": "Kenny G portrait for his Fort Myers concert",
-  "imageKey": "event-flyers/706-kenny-g-fort-myers.jpg",
-  "endDate": "2026-12-09"
  },
  {
   "section": "NOVEMBER",
@@ -12342,5 +12290,23 @@
   "alt": "Battle of the Brushes Round 6 poster for March 20 at 8th Ave. Gallery in Ocala, a live painting competition with a 2500 dollar top prize",
   "imageKey": "event-flyers/1315-battle-of-the-brushes-ocala.jpg",
   "endDate": "2027-03-20"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "SWFL DJ Battle, Bonita Springs",
+  "date": "JANUARY 3, 6 PM TO 10 PM",
+  "headliners": "",
+  "venue": "Rooftop at Riverside, Bonita Springs",
+  "categories": [
+   "Music",
+   "Competition"
+  ],
+  "detailsLabel": "Event Details",
+  "detailsUrl": "https://swfldjbattle.com/",
+  "flyerUrl": "https://swfldjbattle.com/",
+  "image": "/events/flyer/1316-swfl-dj-battle-bonita-springs.jpg",
+  "alt": "SWFL DJ Battle poster for January 3 at Rooftop at Riverside in Bonita Springs, sixteen DJs competing for a 2000 dollar cash prize purse",
+  "imageKey": "event-flyers/1316-swfl-dj-battle-bonita-springs.jpg",
+  "endDate": "2027-01-03"
  }
 ]
