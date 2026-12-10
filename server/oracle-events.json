@@ -12435,5 +12435,79 @@
   "alt": "2027 Black Chamber Day and Legislative Summit flyer for March 8 to 9, 2027 in Tallahassee presented by the Florida Association of Black Chambers of Commerce",
   "imageKey": "event-flyers/1323-black-chamber-day-legislative-summit-tallahassee.jpg",
   "endDate": "2027-03-09"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Mya Retrospect Tour Jacksonville",
+  "date": "MARCH 5, 7 PM TO 12 AM",
+  "headliners": "Mya",
+  "venue": "Decca Live, Jacksonville",
+  "categories": [
+   "Music",
+   "Nightlife"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/mya-decca-live-tickets-2005053031592",
+  "flyerUrl": "https://www.eventbrite.com/e/mya-decca-live-tickets-2005053031592",
+  "image": "/events/flyer/1324-mya-retrospect-tour-jacksonville.jpg",
+  "alt": "Mya Retrospect Tour flyer for March 5, 2027 at Decca Live in Jacksonville",
+  "imageKey": "event-flyers/1324-mya-retrospect-tour-jacksonville.jpg",
+  "endDate": "2027-03-06"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "First City Chili Bowl",
+  "date": "MARCH 19, 5 PM TO 8 PM",
+  "headliners": "",
+  "venue": "Museum Plaza, Pensacola",
+  "categories": [
+   "Food",
+   "Competition"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.zeffy.com/en-US/ticketing/first-city-chili-bowl",
+  "flyerUrl": "https://www.zeffy.com/en-US/ticketing/first-city-chili-bowl",
+  "image": "/events/flyer/1325-first-city-chili-bowl-pensacola.jpg",
+  "alt": "First City Chili Bowl flyer for March 19, 2027 at Museum Plaza in Pensacola presented by the Rotary Club of Pensacola Cordova",
+  "imageKey": "event-flyers/1325-first-city-chili-bowl-pensacola.jpg",
+  "endDate": "2027-03-19"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "Sharing Center 12th Annual BBQ Contest",
+  "date": "APRIL 3, 11 AM TO 5 PM",
+  "headliners": "Classic Jurassic",
+  "venue": "F. Burton Smith Regional Park, Cocoa",
+  "categories": [
+   "Food",
+   "Competition",
+   "Festival"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/12th-annual-bbq-competition-tickets-2002561041984",
+  "flyerUrl": "https://www.eventbrite.com/e/12th-annual-bbq-competition-tickets-2002561041984",
+  "image": "/events/flyer/1326-sharing-center-bbq-contest-cocoa.jpg",
+  "alt": "Sharing Center 12th Annual BBQ Contest flyer for April 3, 2027 at F. Burton Smith Regional Park in Cocoa",
+  "imageKey": "event-flyers/1326-sharing-center-bbq-contest-cocoa.jpg",
+  "endDate": "2027-04-03"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "50th Annual Dr. Martin Luther King Jr. Parade and Family Festival Miami",
+  "date": "JANUARY 18, 11 AM TO 5 PM",
+  "headliners": "",
+  "venue": "Martin Luther King Jr. Memorial Park, Miami",
+  "categories": [
+   "Community",
+   "Festival",
+   "Culture"
+  ],
+  "detailsLabel": "Event Details",
+  "detailsUrl": "https://mlkparadeandfestivities.org/event-faqs",
+  "flyerUrl": "https://mlkparadeandfestivities.org/parade-registration",
+  "image": "/events/flyer/1327-mlk-parade-family-festival-miami.jpg",
+  "alt": "50th Annual Dr. Martin Luther King Jr. Parade and Festivities Miami flyer for January 18, 2027",
+  "imageKey": "event-flyers/1327-mlk-parade-family-festival-miami.jpg",
+  "endDate": "2027-01-18"
  }
 ]
