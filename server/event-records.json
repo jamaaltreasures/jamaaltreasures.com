@@ -1122,5 +1122,43 @@
     "endDate": "2026-10-10",
     "slug": "bryson-tiller-the-neo-trapsoul-tour-west-palm-beach-2026",
     "verifiedDetails": {}
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "ARE N BEE Miami 90s Classics and 2000s Favorites",
+    "date": "DECEMBER 12, 9 PM TO 2 AM",
+    "headliners": "ARE N BEE",
+    "venue": "Uva Wynwood (Outdoors), 2244 NW 1st Ct, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/are-n-bee-miami-90s-classics-2000s-favorites-tickets-2004697601491",
+    "flyerUrl": "https://www.eventbrite.com/e/are-n-bee-miami-90s-classics-2000s-favorites-tickets-2004697601491",
+    "image": "/events/flyer/1328-are-n-bee-miami.jpg",
+    "alt": "ARE N BEE Miami flyer for 90s Classics and 2000s Favorites on December 12, 2026 at Uva Wynwood in Miami",
+    "imageKey": "event-flyers/1328-are-n-bee-miami.jpg",
+    "endDate": "2026-12-13",
+    "slug": "are-n-bee-miami-90s-classics-and-2000s-favorites-2026",
+    "verifiedDetails": {
+      "startDate": "2026-12-12T21:00:00-05:00",
+      "endDate": "2026-12-13T02:00:00-05:00",
+      "timeLabel": "December 12, 2026, 9 PM to 2 AM Eastern time.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2244 NW 1st Ct",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "postalCode": "33127",
+        "addressCountry": "US"
+      },
+      "venueName": "Uva Wynwood (Outdoors)",
+      "ticketUrl": "https://www.eventbrite.com/e/are-n-bee-miami-90s-classics-2000s-favorites-tickets-2004697601491",
+      "sources": [
+        "https://www.eventbrite.com/e/are-n-bee-miami-90s-classics-2000s-favorites-tickets-2004697601491"
+      ],
+      "checkedAt": "2026-12-10"
+    }
   }
 ]
