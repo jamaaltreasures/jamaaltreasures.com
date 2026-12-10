@@ -1,5 +1,249 @@
 [
  {
+  "slug": "google-gemini-agent-minis-workspace-coworkers",
+  "title": "Google Gemini Agent Goes Global and Its Minis Get Email Addresses of Their Own",
+  "excerpt": "Google opened its Gemini work agent to companies around the world and previewed Minis, smaller coworker agents that can carry a Workspace account of their own, The Rundown AI reported.",
+  "seoDescription": "Google Gemini agent is now global in Workspace and its Minis can hold their own accounts. What agent coworkers mean for small creative teams.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-10T13:08:00.000Z",
+  "updatedAt": "2026-12-10T13:08:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/google-gemini-agent-minis-workspace-coworkers-hero.webp",
+   "alt": "The word mini in black type surrounded by small colorful rounded characters with faces on a white background",
+   "subject": "Google artwork for its Gemini Minis coworker agents, published by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/911a5355-c063-45ce-88bd-6d42a4fac2b7/minis.png?t=1796848060",
+   "credit": "Image: Google via The Rundown AI. Story sources: The Rundown AI and The Neuron, December 10, 2026"
+  },
+  "sections": [
+   {
+    "heading": "One agent across the apps where work already lives",
+    "paragraphs": [
+     "Google opened its Gemini work agent to companies around the world, building it into Workspace apps like Gmail and Docs, The Rundown AI reported. The agent first reached select companies in October and it takes goals rather than detailed prompts, working across Gmail, Slack and other apps to carry a job forward.",
+     "Google called it the same agent everywhere, sharing one memory and one set of skills across Gmail, Docs, Chat and the standalone Gemini app. That detail matters more than the launch headline. An assistant that remembers the brief in one app and forgets it in the next is a novelty. An assistant with shared context starts to look like staff."
+    ]
+   },
+   {
+    "heading": "Minis are the part small teams should watch",
+    "paragraphs": [
+     "Google also previewed Minis, its take on specialized coworker agents. A Mini can stay private to one person or be shared by a team, and team versions can get a Workspace account of their own, The Rundown AI reported. The Neuron added that Minis come with their own identities and human approval checkpoints before sensitive actions.",
+     "Picture a small production company with a Mini that watches the inbox for client notes, drafts the call sheet update and waits for a human tap before anything sends. That is not a chatbot window you visit. That is a named seat on the team with a job description, and the approval checkpoint is what makes the seat safe to fill."
+    ],
+    "bullets": [
+     "Private Minis for one person and shared Minis for a whole team",
+     "Team Minis can hold a Workspace account with an email address",
+     "Human approval checkpoints sit in front of sensitive actions"
+    ]
+   },
+   {
+    "heading": "Google will even let rival models do the work",
+    "paragraphs": [
+     "The most telling line in the report is that the model behind a task may not be a Google model. Claude is already an admin option and OpenAI previews arrive next week, The Rundown AI reported. The Neuron put it plainly too, saying the agent picks a Google or Anthropic model for each task and keeps working after you close your laptop.",
+     "That is a confident move. Google is betting that memory, permissions and placement inside your daily apps matter more than which lab made the brain. For creators and small businesses, that bet is worth taking seriously, because the tool you actually open every morning usually beats the tool with the best benchmark chart."
+    ]
+   },
+   {
+    "heading": "How to test this without handing over the keys",
+    "paragraphs": [
+     "Start with one repeating job that eats your week, like sorting client email into a daily brief or turning meeting notes into a task list. Give the agent a clear goal, keep the approval checkpoint on, and judge it by the edits you still have to make after a week of real use.",
+     "Keep your judgment in charge of anything public, anything priced and anything promised to a client. Agents are getting coworkers, inboxes and memory. The businesses that win with them will be the ones that write clear job descriptions and review the work, the same way a good boss runs any new hire."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 10, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 10, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "openai-chatgpt-water-energy-sesame-seed-study",
+  "title": "OpenAI Says a Typical ChatGPT Query Uses a Sesame Seed of Water and Here Is the Fine Print",
+  "excerpt": "OpenAI published its own numbers on ChatGPT water and electricity use, putting a typical query at about a sesame seed of data center water, The Rundown AI and The Neuron reported.",
+  "seoDescription": "OpenAI measured ChatGPT water and energy use per query. The sesame seed headline, the power plant caveat and what creators should take from it.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-10T13:04:00.000Z",
+  "updatedAt": "2026-12-10T13:04:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/openai-chatgpt-water-energy-sesame-seed-study-hero.webp",
+   "alt": "Two OpenAI charts comparing ChatGPT water and energy use per query with a bottle of water, a shower and household appliances",
+   "subject": "OpenAI charts showing typical ChatGPT water and electricity use per query, published by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/44d0f276-86b2-4af5-b406-12934de18844/wateroai.png?t=1796857760",
+   "credit": "Image: OpenAI via The Rundown AI. Story sources: The Rundown AI and The Neuron, December 10, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The headline number is almost absurdly small",
+    "paragraphs": [
+     "OpenAI published a study estimating the electricity and water behind ChatGPT and Codex, The Rundown AI reported. A typical query uses about as much energy as a TV running for 15 seconds. The Neuron gave the exact figures from July queries, with a median of 0.002 milliliters of water at the data center and 0.33 watt hours of electricity.",
+     "OpenAI frames the water figure as a sesame seed. The Neuron did the kitchen math and found it takes roughly 250,000 typical queries to match one bottle of water and 30 million to match a 60 liter shower. Ask one question every second and you would need almost a year to burn through a single shower."
+    ]
+   },
+   {
+    "heading": "The bigger bill sits at the power plant",
+    "paragraphs": [
+     "Here is the fine print, and both newsletters flagged it. The electricity behind a typical query used 0.91 milliliters of water at United States power plants, hundreds of times more than the data center itself, The Neuron reported. The Rundown AI put that second figure at a fifth of a teaspoon and noted it sits below the five drops Google claims for a Gemini query on the data center side.",
+     "The study also covers only about a quarter of inference capacity, leaves out training entirely and reads as a snapshot of one month rather than full accounting. OpenAI said so itself. That honesty is welcome, and it also means the sesame seed is a slice of the story, not the whole meal."
+    ],
+    "bullets": [
+     "Median data center water came to 0.002 milliliters per query",
+     "Power plant water for the same query reached 0.91 milliliters",
+     "Training costs and most inference capacity sit outside the study"
+    ]
+   },
+   {
+    "heading": "Efficiency is moving fast and that part is real",
+    "paragraphs": [
+     "The average query needed about a quarter less electricity in July than in March and roughly half the data center water, mostly thanks to software gains, The Rundown AI reported. The Neuron cited Ethan Mollick noting the median query now uses about the energy of a model from two years ago while doing far more work.",
+     "That trend is the strongest part of the report. Models keep getting more capable while the cost of a single answer falls. The Rundown AI also noted that a popular book on AI water use was corrected last December after a unit error made one data center look 1,000 times worse than it was. Bad math has fueled this debate on both sides."
+    ]
+   },
+   {
+    "heading": "What this means for creators who use these tools daily",
+    "paragraphs": [
+     "If you run a small studio, the practical read is simple. A day of prompting for scripts, captions and client drafts is not where your footprint lives. Your flights, your gear, your building and your power bill dwarf it. Spend your worry there and use the tools without guilt, while still pushing vendors for full accounting that includes training.",
+     "The fight that remains is local. Data centers still land in real towns with real water tables and real utility bills, and that anger is not going away because one query looks tiny. OpenAI brought numbers to the argument at last. Now the rest of the industry should bring the rest of the numbers."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 10, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 10, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "australia-tiktok-fine-teen-social-media-ban",
+  "title": "Australia Fined TikTok Under Its Teen Social Media Ban and the Kids Are Still Scrolling",
+  "excerpt": "Australia hit TikTok with a $240,000 fine a year into its ban on social media accounts for kids under 16, while a survey found 91 percent of teens saw no change, Morning Brew reported.",
+  "seoDescription": "Australia fined TikTok $240,000 under its teen social media ban, yet most teens report no change. What creators should learn about age gates.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-10T13:00:00.000Z",
+  "updatedAt": "2026-12-10T13:00:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/australia-tiktok-fine-teen-social-media-ban-hero.webp",
+   "alt": "A group of teenagers standing together holding smartphones in colorful cases",
+   "subject": "Teenagers holding smartphones, photo published by Morning Brew with its Australia TikTok fine story",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/width=1336,format=auto/https://storage.morningbrew.com/image/2026-01-12/image-850c65d5e3bd7e53f909f0daf4e7e173a03e9e3e-1500x1000-jpg/MBD_Editorial_Instagram_teenagers_GettyImages_EP_091724.jpg",
+   "credit": "Image: Daniel de la Hoz, Getty Images via Morning Brew. Story source: Morning Brew, December 10, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The first fine lands one year into the ban",
+    "paragraphs": [
+     "Australia hit TikTok with a $240,000 fine, accusing the company of failing to provide documents on its compliance with the nationwide ban, Morning Brew reported. The law prohibits social media companies from allowing kids under age 16 to hold accounts, and the ban turns one year old today. A TikTok spokesperson said the company is working with regulators to satisfy the requirements.",
+     "Notice what the fine is actually about. It is not proof that a specific child held an account. It is about paperwork, about whether the platform handed over the documents the regulator asked for. That is how these laws usually bite first, through process, long before anyone proves the deeper claim."
+    ]
+   },
+   {
+    "heading": "The government says every platform is slow walking this",
+    "paragraphs": [
+     "Australian officials have accused all the big social media giants, including Google, Meta and Snapchat, of slow walking adoption of the ban to make the rule look less appealing to the dozens of other countries considering similar laws, Morning Brew reported. Meta says it has deactivated 1.5 million suspected underage accounts.",
+     "That number sounds huge until you set it against the survey in the same story. In a recent survey, 91 percent of teenagers in Australia reported no difference in their social media use since the ban took effect. Underage users are reportedly still getting online by lying about birthdates, using older accounts or holding the camera up to an older family member during photo based age checks."
+    ]
+   },
+   {
+    "heading": "Why creators should care about a law on the other side of the world",
+    "paragraphs": [
+     "Dozens of countries are watching Australia as the test case, and several United States states keep circling the same idea. If age gates spread, the audience math for youth culture content changes overnight. Brands that sell to teens, artists who break through on teen sharing and events that fill rooms through teen group chats would all feel it.",
+     "The deeper lesson is about enforcement. A rule that depends on platforms policing birthdates will leak, because the platform earns money when the kid stays. Creators who build an audience they actually own, through email lists, text lists and rooms they control, are the ones who survive whatever the platforms and the regulators decide next."
+    ],
+    "bullets": [
+     "The fine targets missing compliance documents, not one child account",
+     "Meta reports 1.5 million suspected underage accounts deactivated",
+     "Most surveyed teens say their daily use feels exactly the same"
+    ]
+   },
+   {
+    "heading": "Build for the audience you can reach without permission",
+    "paragraphs": [
+     "None of this means you stop posting. It means you treat every platform audience as rented land. Put the email signup in the bio, capture the phone number at the event, and give your best fans a place that no age gate or algorithm change can take away.",
+     "Australia just showed the world how hard it is to wall teenagers out of the internet. It also showed how fast governments will move when parents demand action. The creators who last are the ones who saw both truths early and built a direct line to their people while the platforms argued about paperwork."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 10, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "event-coverage"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "ten-free-repos-claude-ai-video-editor",
   "title": "Ten Free GitHub Repos That Turn Claude Into Your Video Editor",
   "excerpt": "A 71 second Short from creator Ben Kimball Ai claims ten free GitHub repos can turn Claude into a full video editor. I checked every repo on GitHub myself. The claim holds up, and the stack maps closely onto the editing desk I am building for my own event work.",
