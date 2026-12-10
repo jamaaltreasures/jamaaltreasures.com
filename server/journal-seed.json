@@ -1,5 +1,235 @@
 [
  {
+  "slug": "ten-free-repos-claude-ai-video-editor",
+  "title": "Ten Free GitHub Repos That Turn Claude Into Your Video Editor",
+  "excerpt": "A 71 second Short from creator Ben Kimball Ai claims ten free GitHub repos can turn Claude into a full video editor. I checked every repo on GitHub myself. The claim holds up, and the stack maps closely onto the editing desk I am building for my own event work.",
+  "seoDescription": "Ten free open source GitHub repos give Claude the tools to download, transcribe, cut, caption, animate and export video. Every repo checked on GitHub, what each one does, and how an editor can run the stack.",
+  "category": "ai-filmmaking",
+  "serviceId": "brand-film",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T06:15:00.000Z",
+  "updatedAt": "2026-12-10T06:15:00.000Z",
+  "readingMinutes": 7,
+  "image": {
+   "src": "/assets/editorial/ten-free-repos-claude-ai-video-editor-hero.webp",
+   "alt": "Editorial illustration of a film strip curling over a laptop video timeline, with scissors and a prompt window, one film frame and one timeline clip filled crimson",
+   "subject": "A film strip and laptop timeline showing Claude editing video with free open source tools, original editorial illustration for the ten repos breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://youtube.com/shorts/BLTCSzYZpNM",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: Ben Kimball Ai on YouTube, December 8, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: Claude gets an editing desk",
+    "paragraphs": [
+     "Creator Ben Kimball Ai runs a YouTube channel of 18,100 subscribers where he shares the AI systems behind his content brand. In a Short posted December 8, 2026, he makes a big claim in 71 seconds: ten free GitHub repos turn Claude into an AI video editor that can cut clips, add captions, animate, transcribe and export finished video, with no expensive editing subscriptions needed.",
+     "Here is the part the Short moves too fast to explain. Claude on its own cannot touch a video file. It can read, reason and write, but it has no hands. The repos are the hands. Each one gives the agent one editing job, and stacked together they cover the whole desk, from pulling footage down to shipping a vertical clip.",
+     "A Short that short is a pointer, not a lesson. So I did the slow part before writing this. I tracked down the repos behind the claim, opened every one of them on GitHub, and read what each one actually does. The star counts below come from my own check on December 10, 2026. They move daily, so read them as a snapshot, not a scoreboard."
+    ],
+    "sourceRefs": [
+     "ben-short",
+     "ben-channel"
+    ]
+   },
+   {
+    "bullets": [
+     "Every tool is free and open source, so the subscription stack shrinks to your Claude plan and your machine",
+     "Each repo does one job, so you install only the step you need",
+     "The work runs locally, so client footage stays on your own drive",
+     "The transcript turns editing into reading, which is the thing Claude does best"
+    ],
+    "heading": "Why it works",
+    "paragraphs": [
+     "The stack works because it follows the order a human editor already works in. Get the footage onto your machine. Learn what was said in it. Cut by meaning instead of scrubbing blind. Then dress the cut with captions, titles and motion, and export it in the shape each platform wants.",
+     "The transcript is the hinge. Once Claude can read the footage as text, it can find the one sentence worth keeping inside an hour of video, cut on the word instead of the waveform, and build captions from the same pass. That is the difference between an agent guessing at a timeline and an agent editing with a map."
+    ],
+    "sourceRefs": [
+     "whisper-github",
+     "ffmpeg-skill-github"
+    ]
+   },
+   {
+    "heading": "The ten repos, part one: get it, hear it, cut it",
+    "image": {
+     "alt": "Editorial illustration of a five step editing flow: download the footage, read the transcript, cut the film, add captions, finish as a vertical clip on a phone",
+     "caption": "The desk runs in one direction. Footage in, finished clips out.",
+     "src": "/assets/editorial/ten-free-repos-claude-ai-video-editor-inline-1.webp"
+    },
+    "paragraphs": [
+     "One. yt-dlp, at 214,306 stars, is the most trusted video downloader on GitHub. It pulls a video onto your machine so the rest of the desk can work on it. One rule rides with it: download your own footage, or footage you have the right to use. The tool is legal. The choice is yours.",
+     "Two. Whisper, from OpenAI, at 114,442 stars, turns speech into a transcript with timestamps, running on your own machine. This is the repo that lets Claude cut by meaning. The largest models are the most accurate and the slowest. The small ones run on a normal laptop and are plenty for cutting decisions.",
+     "Three. FFmpeg Skill, at 15,563 stars, wraps FFmpeg, the engine under almost every video tool ever made, into 41 tools written for coding agents, with an MCP server attached. Trim, reframe, caption, normalize volume, merge and export, all called by Claude in plain language instead of command line flags.",
+     "Four. Ghost Editor, at 1,248 stars, is built for one shape of work: a raw talking head take goes in, a finished reel comes out, in one of 19 styles. If you record yourself talking and never get around to editing it, this is your repo.",
+     "Five. HyperFrames, from HeyGen, at 98,068 stars, is the closest thing here to a full editor. You write HTML, it renders MP4, and Claude can edit your footage or remake a video with it driving. I covered HyperFrames on this journal when it first crossed my desk, and it is still the heavyweight of the list."
+    ],
+    "sourceRefs": [
+     "yt-dlp-github",
+     "whisper-github",
+     "ffmpeg-skill-github",
+     "ghost-editor-github",
+     "hyperframes-github",
+     "related-post"
+    ]
+   },
+   {
+    "heading": "The ten repos, part two: clip it, dress it, keep exploring",
+    "paragraphs": [
+     "Six. Claude Shorts, at 776 stars, takes long form video and finds the moments worth clipping. It scores segments with AI, cuts on the words, reframes to vertical and renders animated captions with Remotion. One long recording becomes a week of Shorts and Reels.",
+     "Seven. Motion Skills is the motion graphics layer, and it comes in two packs worth knowing. The motion graphics pack from Barty-Bart, at 1,762 stars, teaches Claude Code and Codex titles, transitions and animated graphics as code. The motion skills pack from iart-ai, at 2,862 stars, carries 56 skills covering kinetic type, data graphics, explainers and social formats. No After Effects in either case.",
+     "Eight. Three.js Skills, at 5,065 stars, gives Claude current, verified knowledge of three.js, the library behind browser 3D. That is how you get animated 3D intros, product shots and scenes out of an agent that would otherwise guess at the API and ship broken code.",
+     "Nine. MotionClone, at 718 stars, is the official code behind an ICLR 2025 research paper on training free motion cloning: take the movement from one clip and apply it to another subject. It works, and it is research code, so expect setup work instead of a one click install. Save this one for when the rest of your desk already runs.",
+     "Ten. Awesome Claude Video Skills, at 3,662 stars, is the catalog that keeps the other nine honest. It tracks 180 open source video skills and toolkits for Claude Code and Codex, each one security graded. Skill packs get renamed and forked constantly. When a link moves, this list is where you find the current version."
+    ],
+    "sourceRefs": [
+     "claude-shorts-github",
+     "motion-graphics-github",
+     "motion-skills-github",
+     "threejs-skills-github",
+     "motionclone-github",
+     "awesome-claude-video-skills-github"
+    ]
+   },
+   {
+    "bullets": [
+     "Put the footage in one clean folder and point Claude at that folder only",
+     "Transcribe first and read the transcript before you ask for a single cut",
+     "Ask for the first cut in plain words: the length, the shape, the lines to keep, captions on",
+     "Review every cut before export, because the agent cuts fast and confidently",
+     "Add one new repo at a time, only when a real job asks for it"
+    ],
+    "heading": "How to use it",
+    "paragraphs": [
+     "Start smaller than the Short makes it look. Install Claude Code first, because the Claude app cannot run local tools or read your folders. Then install one skill, not ten. The FFmpeg Skill plus Whisper covers the core of the desk: hear the footage, cut the footage.",
+     "Thirty honest minutes gets you a first test. One of your own videos, one transcript, one 30 second vertical clip with captions. If that clip is postable, the workflow is real for you. If it is not, you just learned exactly which step still needs a human, and that lesson was free."
+    ],
+    "sourceRefs": [
+     "ffmpeg-skill-github",
+     "whisper-github"
+    ]
+   },
+   {
+    "heading": "What this means for my own edit desk",
+    "image": {
+     "alt": "Editorial illustration of a video camera beside a laptop turning raw event footage into three short vertical clips, the middle clip filled crimson",
+     "caption": "Raw event footage in. Recap clips out. The eye that picks them is still mine.",
+     "src": "/assets/editorial/ten-free-repos-claude-ai-video-editor-inline-2.webp"
+    },
+    "paragraphs": [
+     "I shoot and edit event coverage for a living, and I am building Scarlett Key, my own AI video editor on my Mac, to take the repetitive half of that work off my plate. So I did not read this list like a tourist. I read it like a man comparing his own build list against the open source world.",
+     "The overlap is real. Event work ends with the same pile every time: hours of raw footage, a recap that is due in two days, and a stack of vertical clips the organizer wants for social. A transcript first workflow is exactly how a recap gets found fast. The clip scoring in Claude Shorts is the same job I do by hand after every event, hunting the ten seconds that carry the whole night.",
+     "Where I stay careful is taste. These tools remove clicking, not deciding. A repo cannot tell you which moment of a first dance matters, or when a crowd shot should breathe. Scarlett Key is being built with that line drawn hard: the machine drafts, the editor decides, and every change stays reversible until a human calls it done."
+    ],
+    "sourceRefs": [
+     "prices"
+    ]
+   },
+   {
+    "heading": "What it means for you",
+    "paragraphs": [
+     "If you edit anything for a living, or you run a business that lives on video, the economics here are the story. The repos are free. The compute is yours. The only bill left standing is your Claude plan, and the only subscription you cancel is the one you were renting to do jobs a skill can now do on your own machine.",
+     "The honest limits matter too. Claude does not have taste, and it will cut the wrong sentence with total confidence if your instruction is vague. Research code like MotionClone will cost you setup hours. And none of this runs from a chat window. You need a coding agent on your machine and the patience to review its work like an editor, because that is still your job title.",
+     "Start with one video you already own and one repo that solves your loudest problem. The desk builds itself from there."
+    ],
+    "sourceRefs": [
+     "awesome-claude-video-skills-github",
+     "ben-short"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ben-short",
+    "title": "Original Short: 10 FREE GitHub Repos Turn Claude Into a Video Editor, Ben Kimball Ai on YouTube",
+    "url": "https://youtube.com/shorts/BLTCSzYZpNM"
+   },
+   {
+    "id": "ben-channel",
+    "title": "Ben Kimball Ai on YouTube",
+    "url": "https://www.youtube.com/@benkimball_Ai"
+   },
+   {
+    "id": "yt-dlp-github",
+    "title": "yt-dlp on GitHub",
+    "url": "https://github.com/yt-dlp/yt-dlp"
+   },
+   {
+    "id": "whisper-github",
+    "title": "Whisper on GitHub, OpenAI",
+    "url": "https://github.com/openai/whisper"
+   },
+   {
+    "id": "ffmpeg-skill-github",
+    "title": "FFmpeg Skill on GitHub",
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+   },
+   {
+    "id": "ghost-editor-github",
+    "title": "Ghost Editor on GitHub",
+    "url": "https://github.com/kurbaitaev/ghost-editor"
+   },
+   {
+    "id": "hyperframes-github",
+    "title": "HyperFrames on GitHub, HeyGen",
+    "url": "https://github.com/heygen-com/hyperframes"
+   },
+   {
+    "id": "claude-shorts-github",
+    "title": "Claude Shorts on GitHub",
+    "url": "https://github.com/AgriciDaniel/claude-shorts"
+   },
+   {
+    "id": "motion-graphics-github",
+    "title": "Motion Graphics skills on GitHub, Barty-Bart",
+    "url": "https://github.com/Barty-Bart/motion-graphics"
+   },
+   {
+    "id": "motion-skills-github",
+    "title": "Motion Skills on GitHub, iart-ai",
+    "url": "https://github.com/iart-ai/motion-skills"
+   },
+   {
+    "id": "threejs-skills-github",
+    "title": "Three.js Skills on GitHub, CloudAI-X",
+    "url": "https://github.com/CloudAI-X/threejs-skills"
+   },
+   {
+    "id": "motionclone-github",
+    "title": "MotionClone on GitHub",
+    "url": "https://github.com/LPengYang/MotionClone"
+   },
+   {
+    "id": "awesome-claude-video-skills-github",
+    "title": "Awesome Claude Video Skills on GitHub",
+    "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
+   },
+   {
+    "id": "related-post",
+    "title": "Raw in, edit out: auto edit video with HyperFrames and Claude Code, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/hyperframes-ai-video-editing-claude-code"
+   },
+   {
+    "id": "prices",
+    "title": "Jamaal Treasures pricing",
+    "url": "https://jamaaltreasures.com/prices"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-film",
+   "ai-film-ad"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a brand film",
+   "price": 750,
+   "serviceId": "brand-film"
+  },
+  "nextClick": {
+   "label": "See film and video pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "silent-footage-suno-soundscape-matt-nikishin",
   "title": "His Footage Came Back Silent, So Matt Nikishin Built the Entire Soundtrack in Suno",
   "excerpt": "A fitness filmmaker lost the audio on a finished shoot and rebuilt every footstep, room tone, transition and score cue with an AI music tool. The rescue is impressive. The discipline behind it is the real lesson.",
