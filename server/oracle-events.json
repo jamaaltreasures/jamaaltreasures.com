@@ -12515,7 +12515,7 @@
     "title": "ARE N BEE Miami 90s Classics and 2000s Favorites",
     "date": "DECEMBER 12, 9 PM TO 2 AM",
     "headliners": "ARE N BEE",
-    "venue": "Uva Wynwood, Miami",
+    "venue": "Uva Wynwood (Outdoors), 2244 NW 1st Ct, Miami",
     "categories": [
       "Music",
       "Nightlife"
@@ -12526,7 +12526,18 @@
     "image": "/events/flyer/1328-are-n-bee-miami.jpg",
     "alt": "ARE N BEE Miami flyer for 90s Classics and 2000s Favorites on December 12, 2026 at Uva Wynwood in Miami",
     "imageKey": "event-flyers/1328-are-n-bee-miami.jpg",
-    "endDate": "2026-12-13"
+    "endDate": "2026-12-13",
+    "verifiedDetails": {
+      "venueName": "Uva Wynwood (Outdoors)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2244 NW 1st Ct",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "postalCode": "33127",
+        "addressCountry": "US"
+      }
+    }
   },
   {
     "section": "NOVEMBER",
