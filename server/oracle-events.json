@@ -12672,5 +12672,170 @@
     "alt": "Chayce Beckham live at Chasco Fiesta flyer for April 17, 2027 at Sims Park in New Port Richey",
     "imageKey": "event-flyers/1336-chayce-beckham-chasco-fiesta.jpg",
     "endDate": "2027-04-17"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Matisyahu: Festival of Lights, Miami Beach",
+    "date": "DECEMBER 19, 7:30 PM",
+    "headliners": "Matisyahu",
+    "venue": "Miami Beach Bandshell, Miami Beach",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.gmplive.net/events/matisyahu-festival-of-lights-2026",
+    "flyerUrl": "https://www.gmplive.net/events/matisyahu-festival-of-lights-2026",
+    "image": "/events/flyer/1337-matisyahu-festival-of-lights-miami-beach.jpg",
+    "alt": "Matisyahu Festival of Lights 2026 poster for December 19 at Miami Beach Bandshell in Miami Beach",
+    "imageKey": "event-flyers/1337-matisyahu-festival-of-lights-miami-beach.jpg",
+    "endDate": "2026-12-19"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Nights of Lights Miami",
+    "date": "THROUGH DECEMBER 31, 6 PM TO 11 PM",
+    "headliners": "",
+    "venue": "Miami Dade County Fair and Expo Center, Miami",
+    "categories": [
+      "Festival",
+      "Community",
+      "Culture"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.miamiandbeaches.com/event/nights-of-lights-miami/44219",
+    "flyerUrl": "https://www.instagram.com/p/DgGPfC6o7Ls/",
+    "image": "/events/flyer/1338-nights-of-lights-miami.jpg",
+    "alt": "Nights of Lights Miami poster with a lighted snowman through December 31 2026 in Miami",
+    "imageKey": "event-flyers/1338-nights-of-lights-miami.jpg",
+    "endDate": "2026-12-31"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Miami Rum Congress",
+    "date": "FEBRUARY 5 TO 7, 2027",
+    "headliners": "Cantinero Games Flair Competition",
+    "venue": "Miami Beach Convention Center, Miami Beach",
+    "categories": [
+      "Food",
+      "Festival",
+      "Competition"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.miamiandbeaches.com/event/miami-rum-congress/31501",
+    "flyerUrl": "https://therumlab.com/global-rum-festival/",
+    "image": "/events/flyer/1339-miami-rum-congress.jpg",
+    "alt": "Miami Rum Congress banner for February 5 6 and 7 2027 in Miami Beach Florida",
+    "imageKey": "event-flyers/1339-miami-rum-congress.jpg",
+    "endDate": "2027-02-07"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "St. Petersburg Distance Classic",
+    "date": "FEBRUARY 7, 2027",
+    "headliners": "",
+    "venue": "North Shore Park, St. Petersburg",
+    "categories": [
+      "Wellness",
+      "Community"
+    ],
+    "detailsLabel": "Register",
+    "detailsUrl": "https://runsignup.com/Race/FL/SaintPetersburg/StPetersburgDistanceClassic",
+    "flyerUrl": "https://runsignup.com/Race/FL/SaintPetersburg/StPetersburgDistanceClassic",
+    "image": "/events/flyer/1340-st-petersburg-distance-classic.jpg",
+    "alt": "St. Petersburg Distance Classic graphic for February 7 2027 with marathon half 10K and 5K races",
+    "imageKey": "event-flyers/1340-st-petersburg-distance-classic.jpg",
+    "endDate": "2027-02-07"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Publix Fort Lauderdale A1A Marathon and Half",
+    "date": "FEBRUARY 14, 2027",
+    "headliners": "",
+    "venue": "Esplanade Park, Fort Lauderdale",
+    "categories": [
+      "Wellness",
+      "Community"
+    ],
+    "detailsLabel": "Register",
+    "detailsUrl": "https://a1amarathon.com/",
+    "flyerUrl": "https://a1amarathon.com/",
+    "image": "/events/flyer/1341-publix-fort-lauderdale-a1a-marathon.jpg",
+    "alt": "Publix Fort Lauderdale A1A Marathon and Half graphic for Sunday February 14 2027 in Fort Lauderdale",
+    "imageKey": "event-flyers/1341-publix-fort-lauderdale-a1a-marathon.jpg",
+    "endDate": "2027-02-14"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Pepper: 20 Years of No Shame, Orlando",
+    "date": "FEBRUARY 17, 2027, 8 PM",
+    "headliners": "Pepper, Passafire",
+    "venue": "The Plaza Live, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/pepper-tickets/artist/708952",
+    "flyerUrl": "https://thepier.org/wp-content/uploads/2026/11/Pepper-20-Years-of-No-Shame.jpg",
+    "image": "/events/flyer/1342-pepper-orlando.jpg",
+    "alt": "Pepper 20 Years of No Shame tour poster with the February 17 Orlando date and Passafire",
+    "imageKey": "event-flyers/1342-pepper-orlando.jpg",
+    "endDate": "2027-02-17"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Pepper: 20 Years of No Shame, Fort Myers",
+    "date": "FEBRUARY 19, 2027, 7 PM",
+    "headliners": "Pepper, Passafire",
+    "venue": "The Ranch Concert Hall and Saloon, Fort Myers",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/pepper-fort-myers-tickets-2003921504163",
+    "flyerUrl": "https://thepier.org/wp-content/uploads/2026/11/Pepper-20-Years-of-No-Shame.jpg",
+    "image": "/events/flyer/1343-pepper-fort-myers.jpg",
+    "alt": "Pepper 20 Years of No Shame tour poster with the February 19 Fort Myers date and Passafire",
+    "imageKey": "event-flyers/1343-pepper-fort-myers.jpg",
+    "endDate": "2027-02-19"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "89th Annual Edison Festival of Light Grand Parade",
+    "date": "FEBRUARY 20, 2027, 7 PM TO 10 PM",
+    "headliners": "Grand Marshal OMGitswicks",
+    "venue": "Downtown River District, Fort Myers",
+    "categories": [
+      "Festival",
+      "Community",
+      "Culture"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.gulfshorebusiness.com/gb-daily/omgitswicks-named-edison-festival-parade-grand-marshal/article_48692da9-2447-4f88-8a13-e1f7c9a388ce.html",
+    "flyerUrl": "https://www.instagram.com/p/DgqWwRFhZ1m/",
+    "image": "/events/flyer/1344-edison-festival-of-light-grand-parade.jpg",
+    "alt": "Edison Festival of Light Grand Parade graphic naming OMGitswicks 2027 Grand Marshal for Saturday February 20 2027",
+    "imageKey": "event-flyers/1344-edison-festival-of-light-grand-parade.jpg",
+    "endDate": "2027-02-20"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "59th Annual Springtime Tallahassee Festival",
+    "date": "APRIL 2 TO 3, 2027",
+    "headliners": "",
+    "venue": "Kleman Plaza, Tallahassee",
+    "categories": [
+      "Arts",
+      "Festival",
+      "Community",
+      "Food",
+      "Music"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://springtimetallahassee.com/",
+    "flyerUrl": "https://www.instagram.com/p/DXaD6uVGNL3/",
+    "image": "/events/flyer/1345-springtime-tallahassee-festival.jpg",
+    "alt": "59th Annual Springtime Tallahassee Festival save the date poster for April 2 and 3 2027",
+    "imageKey": "event-flyers/1345-springtime-tallahassee-festival.jpg",
+    "endDate": "2027-04-03"
   }
 ]
