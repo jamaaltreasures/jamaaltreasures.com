@@ -1,5 +1,979 @@
 [
  {
+  "slug": "silent-footage-suno-soundscape-matt-nikishin",
+  "title": "His Footage Came Back Silent, So Matt Nikishin Built the Entire Soundtrack in Suno",
+  "excerpt": "A fitness filmmaker lost the audio on a finished shoot and rebuilt every footstep, room tone, transition and score cue with an AI music tool. The rescue is impressive. The discipline behind it is the real lesson.",
+  "seoDescription": "Filmmaker Matt Nikishin rebuilt the full soundscape of a silent shoot in Suno, layering footsteps, ambience, transitions and score. What event and brand filmmakers can learn from the rescue.",
+  "category": "ai-filmmaking",
+  "serviceId": "brand-film",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T05:40:00.000Z",
+  "updatedAt": "2026-12-10T05:40:00.000Z",
+  "readingMinutes": 5,
+  "image": {
+   "src": "/assets/editorial/silent-footage-suno-soundscape-matt-nikishin-hero.webp",
+   "alt": "Editorial illustration of a film editor alone in a dark edit room facing a timeline with flat empty audio tracks, headphones around his neck",
+   "subject": "Film editor facing silent footage in an edit room, original editorial illustration for the Matt Nikishin soundscape breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/p/DfhjPtFgwX2/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: Matt Nikishin on Instagram, November 9, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: a finished film with no voice",
+    "paragraphs": [
+     "Filmmaker and creative coach Matt Nikishin posted a quiet confession on November 9, 2026. His raw footage came back silent. The pictures were there. The performance was there. The sound, the half of filmmaking audiences feel before they think, was gone.",
+     "Most people would have called the client, apologized and booked a reshoot. Matt opened his timeline and rebuilt the entire soundscape himself. Footsteps. Ambience. Transitions. Even the score. He described what he needed in Suno, refined each piece until it fit the scene, and laid every layer into the timeline by hand."
+    ]
+   },
+   {
+    "heading": "Why it works",
+    "paragraphs": [
+     "The post works because it is a problem every working filmmaker has either lived or fears. Gear fails. Cards corrupt. A cable sits loose for one crucial take. Matt skips the panic and shows the recovery, and the recovery is more valuable than a perfect shoot day story because it teaches.",
+     "It also reframes what an AI audio tool is for. Suno did not direct his film. It handed him raw material at the exact moment he needed it, and his ears made every decision that mattered."
+    ],
+    "bullets": [
+     "A real failure as the hook, not a gear flex or a highlight reel",
+     "A named tool used for a specific job, sound, instead of a vague promise about AI",
+     "Craft on display in the process, layer by layer, not just in the final cut"
+    ]
+   },
+   {
+    "heading": "The layers are the lesson",
+    "image": {
+     "alt": "Editorial illustration of a soundscape shown as stacked layers, footsteps and room ambience below, transitions in the middle and a glowing score staff on top",
+     "src": "/assets/editorial/silent-footage-suno-soundscape-matt-nikishin-inline-1.webp"
+    },
+    "paragraphs": [
+     "Read his caption as a checklist and it becomes a short course in sound design. Footsteps ground a body in a room. Ambience tells the audience where they are before a single word is spoken. Transitions carry the eye from one shot to the next so cuts feel intentional. The score tells the heart what to do with all of it.",
+     "Any one of those layers missing is the difference between footage that feels filmed and footage that feels finished. Matt rebuilt all four, in order, and the post is him showing his work."
+    ]
+   },
+   {
+    "heading": "What event coverage taught me about sound",
+    "paragraphs": [
+     "I shoot events for a living, and event work is where sound earns its keep. A room has a tone. A crowd has a swell. A speaker has a breath before the line that matters. When I deliver coverage, clients remember the pictures, but they feel the sound, and they feel it most when it is missing."
+    ]
+   },
+   {
+    "heading": "The Realm taught me the same thing from the other side",
+    "paragraphs": [
+     "My own short film work runs on the same truth. On THE REALM, the sound conversation started long before the edit, because a world built on screen only convinces when the audience can hear its weight. Matt and I arrived at the same conclusion from opposite directions. He lost his audio and rebuilt it. I plan mine early so I never have to. Both roads end at the same rule. Sound is not a finishing touch. Sound is half the film."
+    ]
+   },
+   {
+    "heading": "How to run this rescue on your own footage",
+    "paragraphs": [
+     "Keep this playbook for the day your audio fails you, because in a long career that day is coming."
+    ],
+    "bullets": [
+     "Transcribe the scene from memory first and list every sound the audience expects to hear",
+     "Generate in layers, footsteps and ambience before transitions, and the score last",
+     "Refine each prompt against the picture, not against your imagination, and reject anything that fights the scene",
+     "Mix quietly. A rebuilt soundscape should be felt before it is noticed",
+     "Tell the client what happened and what you did. A rescue explained well builds more trust than a silent reshoot"
+    ]
+   },
+   {
+    "heading": "What it means for filmmakers",
+    "image": {
+     "alt": "Editorial illustration of a filmmaker in headphones placing sound wave blocks into a timeline one at a time at a desk at night",
+     "src": "/assets/editorial/silent-footage-suno-soundscape-matt-nikishin-inline-2.webp"
+    },
+    "paragraphs": [
+     "The honest numbers matter here. At the time we pulled it, the post had 7 likes and no comments, from a creator with 20,289 followers who coaches fitness creators on premium content. Small numbers, big lesson. The posts that teach a working skill age better than the posts that chase a trend, because every filmmaker who hits this problem will go looking for exactly this answer.",
+     "That is the standard I hold at Jamaal Treasures. Real rooms, real moments, and the craft to save a shoot when the day goes sideways. If you are planning a brand film or an event and you want a team that treats sound as half the film, start with the work page and let us talk."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "matt-post",
+    "title": "Original post by Matt Nikishin, @mattnikishin.mp4",
+    "url": "https://www.instagram.com/p/DfhjPtFgwX2/"
+   },
+   {
+    "id": "matt-profile",
+    "title": "Matt Nikishin on Instagram, @mattnikishin.mp4",
+    "url": "https://www.instagram.com/mattnikishin.mp4/"
+   },
+   {
+    "id": "suno",
+    "title": "Suno, the AI music and sound creation platform",
+    "url": "https://suno.com"
+   },
+   {
+    "id": "ty-dior-post",
+    "title": "Why Spider-Man Is Single: Ty Dior Made a One Minute Marvel Joke With Zero AI and a Full Crew, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/why-spiderman-is-single-ty-dior-short-film"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-film",
+   "signature-film",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a brand film",
+   "price": 750,
+   "serviceId": "brand-film"
+  },
+  "nextClick": {
+   "label": "See the work we make for brands",
+   "url": "https://jamaaltreasures.com/work"
+  }
+ },
+ {
+  "slug": "myco-ai-assistant-knows-your-business-honeybook",
+  "title": "MyCo by HoneyBook Bets Everything on One Idea: an Assistant That Already Knows Your Business",
+  "excerpt": "Most AI assistants start every conversation from zero. MyCo, built by HoneyBook, opens with your clients, your bookings and your way of working already loaded. That single difference is the whole product.",
+  "seoDescription": "MyCo by HoneyBook is an AI assistant that already knows your business, your clients and your workflow. Why context is the feature that separates useful assistants from chat toys, and what it means for service businesses.",
+  "category": "brand-growth",
+  "serviceId": "business-website",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T05:44:00.000Z",
+  "updatedAt": "2026-12-10T05:44:00.000Z",
+  "readingMinutes": 5,
+  "image": {
+   "src": "/assets/editorial/myco-ai-assistant-knows-your-business-honeybook-hero.webp",
+   "alt": "Editorial illustration of a business owner texting at a tidy desk while an abstract assistant figure holds client files, a calendar and invoices in order",
+   "subject": "Business owner working with a context aware AI assistant, original editorial illustration for the MyCo breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/p/Df5SQ4YMKbU/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: MyCo by HoneyBook on Instagram, November 18, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: a teammate that read the files before day one",
+    "paragraphs": [
+     "MyCo launched its pitch on November 18, 2026 with four short sentences. Your business. Your clients. The way you work. MyCo already knows the context. Meet your new AI assistant.",
+     "The product comes from HoneyBook, the platform thousands of service businesses already run their bookings, contracts and invoices through. MyCo is positioned as an assistant you text like a teammate, except this teammate starts with the full picture of your operation instead of a blank chat window."
+    ]
+   },
+   {
+    "heading": "Why it works",
+    "paragraphs": [
+     "Every business owner who has tried a general AI assistant knows the tax. You explain your services. You explain your prices. You explain the client. Then you explain it all again tomorrow. Context is the tax, and MyCo built its entire identity on removing it.",
+     "The audience heard it. At the time we pulled the post, it had 1,004 likes and 30 comments from an account with 11,187 followers. That is a strong response rate for a product announcement, and it tells you the pain is real."
+    ],
+    "bullets": [
+     "One clear promise, context, repeated in the caption, the bio and the product name itself",
+     "A parent brand, HoneyBook, whose existing data makes the promise believable",
+     "Framing as a teammate you text, not a dashboard you learn"
+    ]
+   },
+   {
+    "heading": "Context is the feature",
+    "image": {
+     "alt": "Editorial illustration of business folders for clients, invoices and schedules connected by one glowing thread into a single point of light",
+     "src": "/assets/editorial/myco-ai-assistant-knows-your-business-honeybook-inline-1.webp"
+    },
+    "paragraphs": [
+     "Strip the launch down and the insight is simple. The model is not the moat. Every assistant on the market rents similar intelligence. The moat is what the assistant knows about you before you type a word: your clients, your calendar, your prices, your voice, your way of closing a job.",
+     "That is why this category is moving from chat windows to connected systems. An assistant that can see the booking can answer about the booking. An assistant that cannot is just a very confident stranger."
+    ]
+   },
+   {
+    "heading": "Why this is the Atumora model too",
+    "paragraphs": [
+     "This is the exact bet behind my own work at Atumora. We build or rebuild a client website, then connect a private personal AI assistant to it, so the owner updates the site by calling or texting instead of paying someone to manage it. The assistant works because it is connected to the real business, the real pages and the real content. Context first, conversation second.",
+     "MyCo applies the same logic inside HoneyBook. Different surface, same lesson. Owners do not need more software to learn. They need the software they already have to start paying attention."
+    ]
+   },
+   {
+    "heading": "How to judge any AI assistant for your business",
+    "paragraphs": [
+     "Before you pay for any assistant, run it through these questions."
+    ],
+    "bullets": [
+     "What does it know about my business before I explain anything, and where did that knowledge come from",
+     "Can it act inside my existing tools, or does it only talk about them",
+     "Does it sound like me when it writes to my clients",
+     "What happens to my data if I leave",
+     "Can I reach a human when the assistant gets it wrong"
+    ]
+   },
+   {
+    "heading": "What it means for service businesses",
+    "image": {
+     "alt": "Editorial illustration of two desks, one buried in sticky notes and ringing phones, the other calm with a single phone and a short tidy list",
+     "src": "/assets/editorial/myco-ai-assistant-knows-your-business-honeybook-inline-2.webp"
+    },
+    "paragraphs": [
+     "The solo operator and the small crew are the winners in this shift. The admin that used to require an office manager, returning inquiries, chasing invoices, confirming bookings, is collapsing into a text thread. The businesses that adopt early will answer faster, follow up better and look bigger than they are.",
+     "If your website and your systems are not ready to feed an assistant good context, that is the first project. It is exactly the work we do at Jamaal Treasures and Atumora, building the site and the systems an assistant can stand on. The prices page shows where every engagement starts."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "myco-post",
+    "title": "Original post by MyCo, @meet_myco",
+    "url": "https://www.instagram.com/p/Df5SQ4YMKbU/"
+   },
+   {
+    "id": "myco-profile",
+    "title": "MyCo on Instagram, @meet_myco",
+    "url": "https://www.instagram.com/meet_myco/"
+   },
+   {
+    "id": "honeybook",
+    "title": "HoneyBook, the client platform behind MyCo",
+    "url": "https://www.honeybook.com"
+   },
+   {
+    "id": "swrv-post",
+    "title": "Stop Cold Calling, Sell Only Agency, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/stop-cold-calling-sell-only-agency"
+   }
+  ],
+  "relatedServiceIds": [
+   "business-website",
+   "meta-ads",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Get a business website",
+   "price": 900,
+   "serviceId": "business-website"
+  },
+  "nextClick": {
+   "label": "See services and pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "bland-ai-phone-agent-books-reservations",
+  "title": "Bland AI Wants You to Never Book a Reservation Again, and the Pitch Is the Phone Call Itself",
+  "excerpt": "Friday at seven for two, already handled, and you never dialed. Bland AI is selling consumer phone agents at $9.99 for the first month, built on the same technology it uses to automate complex business calls.",
+  "seoDescription": "Bland AI pitches a consumer phone agent that books reservations for $9.99 in the first month, on top of its business call automation. What AI phone agents mean for customers and for businesses that live on the phone.",
+  "category": "brand-growth",
+  "serviceId": "business-website",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T05:48:00.000Z",
+  "updatedAt": "2026-12-10T05:48:00.000Z",
+  "readingMinutes": 5,
+  "image": {
+   "src": "/assets/editorial/bland-ai-phone-agent-books-reservations-hero.webp",
+   "alt": "Editorial illustration of a couple at a restaurant table for two in the evening while a friendly robot hand holds a telephone receiver in the background to make their booking",
+   "subject": "Couple dining while a phone agent handles the reservation, original editorial illustration for the Bland AI breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/p/DfYfps7gmvB/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: Bland AI on Instagram, November 5, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: an errand runner that talks on the phone",
+    "paragraphs": [
+     "Bland AI posted its consumer pitch on November 5, 2026, and the whole ad is one small domestic scene. Never book a reservation again. Friday at seven for two is already handled, so you do not dial.",
+     "The offer is simple. Unlimited talk and text, $9.99 for the first month, and a tap opens the free Phone with the Bland Grok Bot template, ready to take the errand. Behind the consumer wrapper sits the company real business: automating the world most complex phone calls for enterprises."
+    ]
+   },
+   {
+    "heading": "Why it works",
+    "paragraphs": [
+     "The pitch works because it refuses to talk about technology. No mention of models, latency or voice cloning. Just a table for two on Friday, the most ordinary phone errand in adult life, already done. Everyone has sat on hold for a host stand. Everyone understands the value in one line.",
+     "At the time we pulled it, the post had 301 likes and 11 comments from 7,459 followers. Modest numbers, but the format is the story: a business to business infrastructure company learning to speak like a consumer brand."
+    ],
+    "bullets": [
+     "One errand, fully described, instead of a feature list",
+     "A first month price low enough to try without a meeting",
+     "A template as the call to action, so trying it takes one tap"
+    ]
+   },
+   {
+    "heading": "The call is the product",
+    "image": {
+     "alt": "Editorial illustration of a phone call drawn as one unbroken line traveling from a smartphone through conversation bubbles to a restaurant host stand, a calendar and a clock",
+     "src": "/assets/editorial/bland-ai-phone-agent-books-reservations-inline-1.webp"
+    },
+    "paragraphs": [
+     "Phone agents live or die on a single test: the person on the other end. A reservation call sounds simple until the host offers six thirty instead of seven, asks about allergies, or puts the agent on hold. Handling the detours is the product. The talk is easy. The recovery is the work.",
+     "That is why Bland leads with its enterprise claim. Complex calls are the credential. If the system can survive a call center, a host stand is a light evening."
+    ]
+   },
+   {
+    "heading": "What running a voice agent taught me",
+    "paragraphs": [
+     "I run a voice agent for my own business, and I can confirm the demo is the easy part. The real work is the greeting that lands every time, the answer that stays accurate when a caller goes off script, and the handoff to a text or a human when the call reaches its limit. Businesses do not buy a voice. They buy the calls that stop going to voicemail.",
+     "That experience shapes how I read Bland move into consumer. The reservation is a Trojan horse. Once a person trusts an agent with Friday dinner, they will trust one with their business phones, and that is where the real money sits."
+    ]
+   },
+   {
+    "heading": "How to test a phone agent before you trust it",
+    "paragraphs": [
+     "Give any phone agent these trials before it speaks for you or your business."
+    ],
+    "bullets": [
+     "Ask for the exact booking, then change one detail mid call and watch the recovery",
+     "Call in a noisy room and see if it stays on track",
+     "Ask a question outside the script and note whether it admits limits or invents answers",
+     "Check the summary it sends afterward against what actually happened on the call",
+     "Decide in advance which calls it may never take alone"
+    ]
+   },
+   {
+    "heading": "What it means for businesses that live on the phone",
+    "image": {
+     "alt": "Editorial illustration of a speaker at a microphone with a row of telephone receivers glowing one after another behind him, showing many calls handled at once",
+     "src": "/assets/editorial/bland-ai-phone-agent-books-reservations-inline-2.webp"
+    },
+    "paragraphs": [
+     "Every missed call is a customer who called the next name on the list. Salons, clinics, restaurants, detailers, home services: the phone is still the front door, and it still goes unanswered after hours. Agents like Bland are turning that leak into a line item you can simply buy.",
+     "The owners who win will not be the ones who automate everything. They will be the ones who automate the routine calls and keep their own voice for the moments that close the job. If your website and booking flow need to be ready for that world, that is the work we do every week, and the prices page is the honest place to start."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "bland-post",
+    "title": "Original post by Bland AI, @usebland",
+    "url": "https://www.instagram.com/p/DfYfps7gmvB/"
+   },
+   {
+    "id": "bland-profile",
+    "title": "Bland AI on Instagram, @usebland",
+    "url": "https://www.instagram.com/usebland/"
+   },
+   {
+    "id": "bland-site",
+    "title": "Bland AI",
+    "url": "https://www.bland.ai"
+   },
+   {
+    "id": "swrv-post",
+    "title": "Stop Cold Calling, Sell Only Agency, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/stop-cold-calling-sell-only-agency"
+   }
+  ],
+  "relatedServiceIds": [
+   "business-website",
+   "meta-ads",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Get a business website",
+   "price": 900,
+   "serviceId": "business-website"
+  },
+  "nextClick": {
+   "label": "See services and pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "macro-startup-workspace-one-app-rust",
+  "title": "Macro Wants to Be the Operating System for Your Startup, One App for Mail, Chat, Tasks and Docs",
+  "excerpt": "Docs, mail, chat, tasks, calls and a CRM in one modular app, open source and built in Rust. Macro is betting that speed and consolidation beat the ten tab workday. Here is the case, and the catch.",
+  "seoDescription": "Macro combines docs, mail, chat, tasks, calls and CRM in one modular open source app built in Rust. Why consolidation and speed are its pitch, and what founders should weigh before moving their workspace.",
+  "category": "brand-growth",
+  "serviceId": "business-website",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T05:52:00.000Z",
+  "updatedAt": "2026-12-10T05:52:00.000Z",
+  "readingMinutes": 5,
+  "image": {
+   "src": "/assets/editorial/macro-startup-workspace-one-app-rust-hero.webp",
+   "alt": "Editorial illustration of a startup team around one worktable where an envelope, a chat bubble, a checklist, a calendar and a document sit linked together by red strings",
+   "subject": "One workspace holding mail, chat, tasks and docs together, original editorial illustration for the Macro breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/p/DgYkBrbAvy8/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: Macro on Instagram, November 30, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: the ten tab workday, collapsed into one window",
+    "paragraphs": [
+     "Macro introduced itself on November 30, 2026 with a full inventory in one sentence. Docs, mail, chat, tasks, calls and CRM in one modular app. Open source and built in Rust.",
+     "The bio calls it an operating system for your startup: extremely fast email, messaging, tasks and docs, linked in one place. The key word is linked. Macro is not selling six decent tools. It is selling the connections between them, the email that becomes a task, the doc that lives next to the conversation about it."
+    ]
+   },
+   {
+    "heading": "Why it works",
+    "paragraphs": [
+     "Every founder knows the tax Macro is attacking. The morning starts in email, jumps to chat, detours through a doc, lands in a task board, and by lunch the context for one decision is scattered across five logins. Consolidation pitches land because the pain is daily and universal.",
+     "At the time we pulled the post, it had 112 likes and 4 comments from 8,338 followers. Early numbers for an early product, but the positioning is doing the heavy lifting, and positioning is what a launch post is for."
+    ],
+    "bullets": [
+     "A category claim with ambition, operating system for your startup, not another app in the pile",
+     "Speed as a headline feature, because slow tools are why people keep ten tabs open",
+     "Open source as a trust signal aimed at technical founders"
+    ]
+   },
+   {
+    "heading": "Built in Rust is a promise, not a spec",
+    "image": {
+     "alt": "Editorial illustration of many cracked app windows on the left transforming into one clean modular window with movable blocks on the right",
+     "src": "/assets/editorial/macro-startup-workspace-one-app-rust-inline-1.webp"
+    },
+    "paragraphs": [
+     "Most buyers will never ask what Rust is. They will feel what it means: windows that open instantly, search that answers before the thought cools, an app that never becomes the reason a meeting starts late. Macro puts the engineering in the headline because its first audience, technical founders, reads it as a guarantee.",
+     "The modular part matters just as much. One app that forces one workflow dies. One app built from blocks a team can arrange survives contact with real companies, because every team works a little differently."
+    ]
+   },
+   {
+    "heading": "What running two businesses taught me about tool sprawl",
+    "paragraphs": [
+     "I run Jamaal Treasures for event coverage and Atumora for website work, and the sprawl is real even at my size. Inquiries in one inbox, deliverables in another, schedules somewhere else. The tools are all fine. The seams between them are where things get dropped.",
+     "That is why I read Macro pitch with sympathy and with one condition. Consolidation only pays when the one app is genuinely better at the jobs you do daily. A mediocre inbox inside a beautiful system is still a mediocre inbox, and email is where startups live."
+    ]
+   },
+   {
+    "heading": "How to judge a workspace switch",
+    "paragraphs": [
+     "Before moving a team into any all in one workspace, test the seams, not the screenshots."
+    ],
+    "bullets": [
+     "Time your five most common tasks in your current stack, then time them in the new app",
+     "Check how objects link: can an email become a task without copy and paste, and does the link survive",
+     "Ask what export looks like on the day you leave, especially with open source claims",
+     "Run it for one real project before migrating the archive",
+     "Count the logins your team actually drops, not the ones the pitch says you will"
+    ]
+   },
+   {
+    "heading": "What it means for small teams",
+    "image": {
+     "alt": "Editorial illustration of an open toolbox beside a small race track with a red paper plane speeding around it, symbolizing open tools and raw speed",
+     "src": "/assets/editorial/macro-startup-workspace-one-app-rust-inline-2.webp"
+    },
+    "paragraphs": [
+     "The deeper trend is that software is consolidating around the work, not the department. Big companies bought separate empires for mail, docs and customer records. Small teams cannot afford the seams, so the market is building them a single room to work in.",
+     "Whether Macro wins its room or not, the direction is right, and it rhymes with what clients ask me for: one website, one assistant, one place where the business lives. If your public side needs the same treatment, a site that ties your offer, your booking and your follow up together, the prices page lays out exactly what that costs with us."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "macro-post",
+    "title": "Original post by Macro, @macrodotcom",
+    "url": "https://www.instagram.com/p/DgYkBrbAvy8/"
+   },
+   {
+    "id": "macro-profile",
+    "title": "Macro on Instagram, @macrodotcom",
+    "url": "https://www.instagram.com/macrodotcom/"
+   },
+   {
+    "id": "macro-site",
+    "title": "Macro",
+    "url": "https://macro.com"
+   },
+   {
+    "id": "swrv-post",
+    "title": "Stop Cold Calling, Sell Only Agency, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/stop-cold-calling-sell-only-agency"
+   }
+  ],
+  "relatedServiceIds": [
+   "business-website",
+   "meta-ads",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Get a business website",
+   "price": 900,
+   "serviceId": "business-website"
+  },
+  "nextClick": {
+   "label": "See services and pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "openart-product-visuals-launch-content",
+  "title": "OpenArt Puts Product Scenes, Video and Sound in One Place, and Its Own Numbers Tell the Harder Story",
+  "excerpt": "OpenArt promises a full launch kit from a few product photos: campaign images, video, narration, music and effects in one workspace. The tool is real. The 4 likes on a 751,693 follower account are the lesson hiding inside the launch.",
+  "seoDescription": "OpenArt generates product scenes, campaign images, video, narration and sound in one place. What the platform offers launch teams, and why its quiet post on a huge account teaches more about distribution than about AI.",
+  "category": "ai-filmmaking",
+  "serviceId": "brand-film",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T05:56:00.000Z",
+  "updatedAt": "2026-12-10T05:56:00.000Z",
+  "readingMinutes": 5,
+  "image": {
+   "src": "/assets/editorial/openart-product-visuals-launch-content-hero.webp",
+   "alt": "Editorial illustration of a product launch stage with a perfume bottle on a pedestal surrounded by floating picture frames, a video frame and a music note flowing from one glowing doorway",
+   "subject": "Images, video and sound for a product launch made in one place, original editorial illustration for the OpenArt breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/p/Dgb25ciMEjZ/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: OpenArt on Instagram, December 1, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: a launch kit that starts from your product photos",
+    "paragraphs": [
+     "OpenArt laid out its product pitch on December 1, 2026 as a checklist. Start with your product reference images. Generate images for campaigns and social posts. Add narration, music and sound effects. Images, video and audio creation in one place. Create product visuals on OpenArt.",
+     "The promise is aimed squarely at launch week, the moment when a small brand needs a hero shot, a dozen social frames, a short video and a voice to carry it, all before Friday. OpenArt says the whole kit can grow from the photos already sitting on your phone."
+    ]
+   },
+   {
+    "heading": "Why the offer works even when the post does not",
+    "paragraphs": [
+     "Here is the honest part, and it matters more than the feature list. At the time we pulled it, this post had 4 likes and no comments. The account behind it has 751,693 followers. A platform that sells attention getting content could not get its own announcement noticed, and that gap is the most useful data in this entire breakdown.",
+     "It proves the rule every brand learns the hard way. Tools do not create distribution. A giant follower count is not an audience if the audience stopped listening. The product can be excellent and the post can still land in silence."
+    ],
+    "bullets": [
+     "A genuinely complete offer: scenes, stills, video, narration and sound in one subscription",
+     "A weak launch post on a huge account, proof that reach is earned per post, not owned",
+     "A checklist caption that reads like an ad, which is likely why the feed treated it like one"
+    ]
+   },
+   {
+    "heading": "What the workflow actually gives a small brand",
+    "image": {
+     "alt": "Editorial illustration of one plain product photograph becoming three campaign scenes, a beach, a city night and a studio, joined by a single red thread",
+     "src": "/assets/editorial/openart-product-visuals-launch-content-inline-1.webp"
+    },
+    "paragraphs": [
+     "Set the numbers aside and the workflow is legitimately useful. A reference photo becomes a product scene. The scene becomes a campaign set. The set becomes a short video with narration and music. For a founder who cannot book a studio, a stylist and a voice artist in the same week, that compression is the difference between launching and waiting.",
+     "The risk sits in the same place as the strength. When every brand can generate the same glossy scenes, glossy stops being a signal. The winners will be the brands whose generated content still carries a point of view, a real product truth and a human decision about what to show."
+    ]
+   },
+   {
+    "heading": "Where this fits in my own product work",
+    "paragraphs": [
+     "I make product and brand visuals for clients, and I use AI inside that work the way I use any tool: to move faster on the parts that do not need my eye, so my eye can stay on the parts that do. A generated scene can carry a launch. It cannot decide what your product means, who it is for, or which single image will stop the scroll in your market.",
+     "That judgment is the service. It is also why a launch kit still needs a director, even when the kit is software."
+    ]
+   },
+   {
+    "heading": "How to use a one stop content platform well",
+    "paragraphs": [
+     "If you run your next launch through a platform like OpenArt, work it like a production, not a vending machine."
+    ],
+    "bullets": [
+     "Start from your best real product photography, because the reference controls everything downstream",
+     "Write the launch story first and generate scenes to serve it, never the other way around",
+     "Generate wide, then cut hard: twenty scenes in, three out, the same discipline as a photo shoot",
+     "Keep one human moment in the set, a hand, a face, a real room, so the campaign does not float away",
+     "Spend the time you saved on distribution, because the tool will not distribute for you"
+    ]
+   },
+   {
+    "heading": "What it means for brands launching now",
+    "image": {
+     "alt": "Editorial illustration of a giant stadium crowd with a tiny lone megaphone in front of it making only a few small sound ripples, showing a huge audience with almost no response",
+     "src": "/assets/editorial/openart-product-visuals-launch-content-inline-2.webp"
+    },
+    "paragraphs": [
+     "Production is becoming cheap and attention is staying expensive. OpenArt post is the proof in both directions at once: the kit to make a full launch exists today, and a three quarter million followers could not buy that post a conversation.",
+     "So budget accordingly. Make the content with every tool available, then put your real effort into the story and the audience that hears it. When you want launch visuals with a director eye on them, that is the work we show on our work page, real campaigns built to be remembered, not just rendered."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "openart-post",
+    "title": "Original post by OpenArt, @openart_ai",
+    "url": "https://www.instagram.com/p/Dgb25ciMEjZ/"
+   },
+   {
+    "id": "openart-profile",
+    "title": "OpenArt on Instagram, @openart_ai",
+    "url": "https://www.instagram.com/openart_ai/"
+   },
+   {
+    "id": "openart-site",
+    "title": "OpenArt",
+    "url": "https://openart.ai"
+   },
+   {
+    "id": "ty-dior-post",
+    "title": "Why Spider-Man Is Single: Ty Dior Made a One Minute Marvel Joke With Zero AI and a Full Crew, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/why-spiderman-is-single-ty-dior-short-film"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-film",
+   "signature-film",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a brand film",
+   "price": 750,
+   "serviceId": "brand-film"
+  },
+  "nextClick": {
+   "label": "See the work we make for brands",
+   "url": "https://jamaaltreasures.com/work"
+  }
+ },
+ {
+  "slug": "invideo-mcp-ai-agents-make-video-john-bucog",
+  "title": "John Bucog Is Right, AI Video Got Crazier: InVideo MCP Lets Your Agent Build the Edit",
+  "excerpt": "Comment MCP was the whole caption, and 332 people did. Behind the keyword sits a real shift: InVideo runs a remote MCP server, so agents like Claude Code and Cursor can build videos on an editable timeline while you watch from chat.",
+  "seoDescription": "John Bucog post on InVideo MCP explained: the remote MCP server at the center of it, OAuth sign in with no API key, agents building editable InVideo timelines from chat, and what it means for filmmakers using tools like Scarlett Key.",
+  "category": "ai-filmmaking",
+  "serviceId": "brand-film",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T06:00:00.000Z",
+  "updatedAt": "2026-12-10T06:00:00.000Z",
+  "readingMinutes": 6,
+  "image": {
+   "src": "/assets/editorial/invideo-mcp-ai-agents-make-video-john-bucog-hero.webp",
+   "alt": "Editorial illustration of a video editing timeline on a monitor plugged by a thick red cable into a glowing chat bubble, with film frames flowing onto the timeline by themselves",
+   "subject": "An AI agent building a video edit from a chat conversation, original editorial illustration for the InVideo MCP breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/p/Df1afdKgb6H/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: John Bucog on Instagram, November 16, 2026, and InVideo agent documentation"
+  },
+  "sections": [
+   {
+    "heading": "What it is: a keyword, a server and a new way to make video",
+    "paragraphs": [
+     "John Bucog kept his caption to almost nothing on November 16, 2026. AI video just got crazier. Comment MCP and I will send you the setup. The tag went to @invideo.io.",
+     "The restraint worked. At the time we pulled the post, it had 517 likes and 332 comments from a creator with 226,420 followers, and most of those comments are one word long. We did not comment, per house rules. We went and read the actual setup instead, and the setup deserves the hype more than the teaser does."
+    ]
+   },
+   {
+    "heading": "What the setup actually is",
+    "paragraphs": [
+     "InVideo runs a remote MCP server, which means the video platform exposes its tools in a form AI agents can call directly. You add the server to an agent such as Claude Code, Cursor or Codex, sign in with your InVideo account through OAuth in the browser, and turn the tools on. No API key to manage. From that moment, the agent in your chat can create a project, build a cut on a real InVideo timeline, and send you the editor link.",
+     "Read that last part again, because it is the difference between this and every text to video toy. The output is not just a rendered file. It is an editable timeline you can open, change and export yourself, including exports toward professional tools like Premiere Pro and DaVinci Resolve."
+    ],
+    "bullets": [
+     "One remote server address, signed in with OAuth, no API key to copy or leak",
+     "Documented paths for Claude Code, Cursor, Codex and other agents, each a short setup",
+     "Videos built on a timeline in the editor, with the link returned to your chat",
+     "An InVideo CLI as the terminal route to the same timeline for shell based agents"
+    ]
+   },
+   {
+    "heading": "Why it works as a post and as a product",
+    "image": {
+     "alt": "Editorial illustration of a central hub with spokes running out to a code editor, a terminal, a chat window and a clapperboard, showing many agent tools sharing one video server",
+     "src": "/assets/editorial/invideo-mcp-ai-agents-make-video-john-bucog-inline-1.webp"
+    },
+    "paragraphs": [
+     "As a post, it is a masterclass in the comment keyword funnel. The curiosity gap does the selling, the keyword makes the response effortless, and every comment trains the algorithm to show the post to more creators. John is building @createwithshift, and this funnel is his storefront working exactly as designed.",
+     "As a product, MCP is doing for video what it already did for documents and code. The agent becomes the operator, the platform becomes the instrument, and the chat becomes the control room. The skill being sold shifts from clicking well to directing well."
+    ]
+   },
+   {
+    "heading": "What this means next to Scarlett Key",
+    "paragraphs": [
+     "I work with Scarlett Key, a local editor built for the same conversation first idea: an assistant that can inspect a timeline, make reversible edits, render previews and export, all under direction. InVideo MCP proves the pattern at platform scale. Two different bets, one shared conviction. The future editor is an agent with timeline access, supervised by a human with taste.",
+     "The word supervised matters. An agent can assemble a competent cut from a brief. It cannot yet know that the pause before the vow is the whole video, or that the laugh under the speech is the moment the family will replay for years. That knowing is the job I sell."
+    ]
+   },
+   {
+    "heading": "How to try the setup yourself",
+    "paragraphs": [
+     "The documented path is short enough to run in an afternoon."
+    ],
+    "bullets": [
+     "Pick your agent first, the one you already work in, since InVideo documents setups for several",
+     "Add the InVideo MCP server using the address from the InVideo agents pages and sign in with OAuth when the browser opens",
+     "Turn on all of the InVideo tools when prompted, then reload the MCP connection or start a fresh session",
+     "Start with a small brief: a 30 second launch video from a script, with voiceover and music",
+     "Open the returned timeline and finish the edit by hand, noting exactly where the agent needed you"
+    ]
+   },
+   {
+    "heading": "What it means for filmmakers",
+    "image": {
+     "alt": "Editorial illustration of an editor choosing between two doors, one with a finished video rolling out and one with an editable project folder rolling out",
+     "src": "/assets/editorial/invideo-mcp-ai-agents-make-video-john-bucog-inline-2.webp"
+    },
+    "paragraphs": [
+     "The floor of video production just rose and the ceiling did not move. First cuts, changelog videos, product demos and social versions are becoming chat requests. Editors who learn to direct agents will outrun editors who compete with them, and directors who bring a point of view will matter more, not less.",
+     "That is the lane Jamaal Treasures works in: human direction on top of every tool available, from event floors to brand films. If you want video made with judgment, not just generated, the work page shows what that looks like in practice."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "john-post",
+    "title": "Original post by John Bucog, @johnbucog",
+    "url": "https://www.instagram.com/p/Df1afdKgb6H/"
+   },
+   {
+    "id": "john-profile",
+    "title": "John Bucog on Instagram, @johnbucog",
+    "url": "https://www.instagram.com/johnbucog/"
+   },
+   {
+    "id": "invideo-claude",
+    "title": "Claude Code plus InVideo, the MCP setup documented by InVideo",
+    "url": "https://invideo.io/agents/claude-code/"
+   },
+   {
+    "id": "invideo-cursor",
+    "title": "Cursor plus InVideo, the MCP setup documented by InVideo",
+    "url": "https://invideo.io/agents/cursor/"
+   },
+   {
+    "id": "ty-dior-post",
+    "title": "Why Spider-Man Is Single: Ty Dior Made a One Minute Marvel Joke With Zero AI and a Full Crew, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/why-spiderman-is-single-ty-dior-short-film"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-film",
+   "signature-film",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a brand film",
+   "price": 750,
+   "serviceId": "brand-film"
+  },
+  "nextClick": {
+   "label": "See the work we make for brands",
+   "url": "https://jamaaltreasures.com/work"
+  }
+ },
+ {
+  "slug": "fluidity-mac-product-renderer-erik-saliev",
+  "title": "Not Filmed, Rendered on a Mac: Fluidity Turns CAD Models Into Product Photos Without a Shoot",
+  "excerpt": "Erik Saliev built Fluidity, an Apple Silicon native renderer that takes a CAD model, real materials and studio lighting, and returns product shots that read as photographs. For product brands, the shoot day may become optional.",
+  "seoDescription": "Fluidity by Erik Saliev is an Apple Silicon native product renderer: CAD import, measured materials, node built materials, branded labels, HDRI studios and real time path tracing on a Mac. What it means for product photography and launches.",
+  "category": "ai-filmmaking",
+  "serviceId": "brand-film",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T06:04:00.000Z",
+  "updatedAt": "2026-12-10T06:04:00.000Z",
+  "readingMinutes": 6,
+  "image": {
+   "src": "/assets/editorial/fluidity-mac-product-renderer-erik-saliev-hero.webp",
+   "alt": "Editorial illustration of a diamond ring, a blender, a virtual reality headset and headphones arranged on a studio table under soft lights, looking like a photograph",
+   "subject": "Photoreal rendered products on a studio table, original editorial illustration for the Fluidity breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/reel/Dfxa6cnqKUt/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: Erik Saliev on Instagram, November 15, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: a photo studio that lives inside the model",
+    "paragraphs": [
+     "Erik Saliev opened his November 15, 2026 reel with the only claim that matters. Not filmed. Rendered on a Mac. Then he showed a diamond ring, a blender, a VR headset, earbuds and headphones, each one photoreal enough to fool a careful eye.",
+     "The product is Fluidity, an Apple Silicon native renderer designed around products first. Erik has been building it for a long road, as his caption puts it, and the reel is the launch: a full workflow tour in 81 seconds, ending with an invitation to try it free at fluidity.design."
+    ]
+   },
+   {
+    "heading": "Why it works",
+    "paragraphs": [
+     "The reel works because it respects the skeptic. Every claim gets a demonstration in the same breath. Gems, glass, metals, soft fabrics, glowing lights: the hard materials, the ones that expose a weak renderer, are exactly the ones he puts on screen.",
+     "The numbers are small and honest: 55 likes and 11 comments at the time we pulled it, from a creator with 1,634 followers in London. This is a craftsman launching to his peers first, and the comment quality on posts like this usually beats the vanity metrics."
+    ],
+    "bullets": [
+     "A three word hook that states the entire value proposition",
+     "The hardest materials shown first, not saved for a finale",
+     "A free trial as the call to action, priced for a working designer to try today"
+    ]
+   },
+   {
+    "heading": "The workflow, step by step",
+    "image": {
+     "alt": "Editorial illustration of a wireframe perfume bottle becoming a fully shaded photoreal bottle, with material swatches of metal, glass and fabric joined by red nodes",
+     "src": "/assets/editorial/fluidity-mac-product-renderer-erik-saliev-inline-1.webp"
+    },
+    "paragraphs": [
+     "Open the CAD model, in STEP or IGES format, straight from the engineering source. Drop measured materials onto the parts, or build custom materials in a node based editor when the real thing has a finish no library holds. Add branded labels with different treatments, white print, gold foil, etched. Set the scene in a virtual studio using included HDRI presets, and control the highlights with intent.",
+     "Underneath it all sits the feature Erik repeats like a mantra: real time path traced feedback. The view is the render. No waiting for a test pass to learn the light is wrong. When the frame looks right, it is right, and animation timelines plus overnight render queues handle the rest, with an AI assistant that can take plain commands like take it outside and render a still."
+    ]
+   },
+   {
+    "heading": "What this replaces, and what it does not",
+    "paragraphs": [
+     "For a product that exists as a CAD file before it exists as inventory, Fluidity deletes the most expensive weeks in a launch. No prototype shipped to a studio. No set built for one angle. No reshoot when marketing wants the gold foil version in a night scene. The render queue works while the founder sleeps.",
+     "What it does not delete is direction. A render still needs someone to decide the angle that sells, the light that flatters, the scene that places the product in the customer life. I make product visuals for clients, and the camera was never the scarce part. The seeing is."
+    ]
+   },
+   {
+    "heading": "How a product brand should test it",
+    "paragraphs": [
+     "Run the trial like an audit, not a toy session."
+    ],
+    "bullets": [
+     "Pick your hardest product, the one with glass, metal or fabric, and render it first",
+     "Compare one hero shot against your best real photograph, side by side, at full size",
+     "Test a label change and a finish change, the two revisions that cost real money on a shoot",
+     "Queue a full set overnight and judge the consistency across the set, not just the single best frame",
+     "Keep one real shoot for the human story around the product, and let renders carry the catalog"
+    ]
+   },
+   {
+    "heading": "What it means for product content",
+    "image": {
+     "alt": "Editorial illustration of a desk at night with a laptop rendering a queue of product images while the owner sleeps in an armchair nearby",
+     "src": "/assets/editorial/fluidity-mac-product-renderer-erik-saliev-inline-2.webp"
+    },
+    "paragraphs": [
+     "The tagline lands because it is true: your launch will not wait, and now your product shots do not have to either. When rendering this good runs on the laptop a founder already owns, the studio becomes a choice instead of a toll.",
+     "My advice to brands is the same here as everywhere in this journal. Use the tool for speed, keep a human for judgment. When you want product films and visuals directed with intent, the work page is where our own product stories live."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "erik-reel",
+    "title": "Original reel by Erik Saliev, @erik.saliev",
+    "url": "https://www.instagram.com/reel/Dfxa6cnqKUt/"
+   },
+   {
+    "id": "erik-profile",
+    "title": "Erik Saliev on Instagram, @erik.saliev",
+    "url": "https://www.instagram.com/erik.saliev/"
+   },
+   {
+    "id": "fluidity-site",
+    "title": "Fluidity, product renderer for Mac",
+    "url": "https://fluidity.design"
+   },
+   {
+    "id": "ty-dior-post",
+    "title": "Why Spider-Man Is Single: Ty Dior Made a One Minute Marvel Joke With Zero AI and a Full Crew, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/why-spiderman-is-single-ty-dior-short-film"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-film",
+   "signature-film",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a brand film",
+   "price": 750,
+   "serviceId": "brand-film"
+  },
+  "nextClick": {
+   "label": "See the work we make for brands",
+   "url": "https://jamaaltreasures.com/work"
+  }
+ },
+ {
+  "slug": "always-ask-why-cryothum-stick-figure-animation",
+  "title": "Always Ask Why: the Stick Figure Reel From cryothum That Outperformed Everything in This Batch",
+  "excerpt": "No camera, no cast, no color. A black and white stick figure asks why while his classmates follow the plan, and his net worth climbs past a million dollars on screen. cryothum reel pulled 15,887 likes with the simplest format on the internet.",
+  "seoDescription": "cryothum stick figure animation about questioning the plan before following it: net worth rising from $4,200 to over $1 million by sorting rules into keep and drop. The mindset lesson and the format lesson for creators.",
+  "category": "brand-growth",
+  "serviceId": "meta-ads",
+  "kind": "guide",
+  "format": "reel-breakdown",
+  "publishedAt": "2026-12-10T06:08:00.000Z",
+  "updatedAt": "2026-12-10T06:08:00.000Z",
+  "readingMinutes": 5,
+  "image": {
+   "src": "/assets/editorial/always-ask-why-cryothum-stick-figure-animation-hero.webp",
+   "alt": "Minimalist stick figure illustration of one standing figure holding a large red question mark while rows of seated students face forward in a classroom",
+   "subject": "Stick figure questioning the plan while the class follows, original editorial illustration for the cryothum breakdown",
+   "kind": "photo",
+   "sourceUrl": "https://www.instagram.com/reel/Df2GfYDNYU8/",
+   "credit": "Original editorial illustration by Jamaal Treasures. Story source: cryothum on Instagram, November 17, 2026"
+  },
+  "sections": [
+   {
+    "heading": "What it is: a parable drawn with the simplest pen on the internet",
+    "paragraphs": [
+     "cryothum posted the reel on November 17, 2026 with a caption that doubles as the thesis: question the plan before you follow it. The hashtags say mindset, wealth, success, motivation, money. The bio promises the method behind it: make animations like me in 10 minutes.",
+     "The animation itself is black and white and deliberately plain. A stick figure sits in a classroom of stick figures. Everyone faces forward. Everyone follows. He asks why. On screen, a net worth counter starts at $4,200 and starts to climb."
+    ]
+   },
+   {
+    "heading": "Why it works",
+    "paragraphs": [
+     "Start with the numbers, because they end the format argument. At the time we pulled it, this reel had 15,887 likes and 98 comments from an account with 28,004 followers. That is the biggest engagement in this entire batch of posts, ahead of accounts with ten and twenty times the following. A stick figure did that.",
+     "It works because the idea is the production. One question, repeated. One counter, rising. One contrast, the questioning figure against the obedient room. A viewer understands the whole argument in five seconds and stays to watch the number finish the sentence."
+    ],
+    "bullets": [
+     "One idea only, carried by text on screen and a single rising number",
+     "A visual contrast anyone can read with the sound off",
+     "A format a beginner can copy this week, which is exactly what the creator sells"
+    ]
+   },
+   {
+    "heading": "The argument, taken seriously",
+    "image": {
+     "alt": "Minimalist stick figure illustration of a figure sorting papers into two bins, kept items above one and discarded items falling away from the other",
+     "src": "/assets/editorial/always-ask-why-cryothum-stick-figure-animation-inline-1.webp"
+    },
+    "paragraphs": [
+     "The reel claims most people are trained from age 6 to follow instructions without question, and that the training leads to an average outcome, priced on screen at $52K. The protagonist takes a different path. He inspects the rules first. He sorts them into two piles, KEEP and DROP. He asks why 10,000 times. His counter passes $1,034,100 and the reel ends on its command: ALWAYS ASK WHY.",
+     "Taken literally, it is a parable, not a finance course, and it should be read as one. Taken as operating advice, the sorting is the valuable part. Nobody sensible drops every rule. The figure in the reel does not either. He keeps some. The wealth, in the story, comes from choosing which ones deserve obedience instead of obeying all of them by default."
+    ]
+   },
+   {
+    "heading": "Where I agree, and where I push back",
+    "paragraphs": [
+     "I built my working life on a version of this question. Event coverage, brand films, a website business, an AI assistant business: none of those were the plan handed to me, and each started with asking why the obvious path had to be mine. The question is free and it compounds.",
+     "The pushback matters too. Asking why is the start, not the strategy. The reel ends at the question because a reel has 67 seconds. In real life the question has to be followed by the unglamorous part: testing the rule you kept, doing the work the answer demands, and asking again when the results come in. Why opens the door. Work walks through it."
+    ]
+   },
+   {
+    "heading": "The format lesson for creators",
+    "paragraphs": [
+     "Strip the mindset message away and a creator is left with a replicable machine."
+    ],
+    "bullets": [
+     "Pick one tension the audience already feels, obedience against ambition, and refuse to add a second",
+     "Give the idea a visible scoreboard, here a rising counter, so progress can be watched instead of described",
+     "Keep the drawing simpler than the thought, so the thought is what gets shared",
+     "End on a command short enough to become a comment, a caption and a tattoo",
+     "Post the simple version before you can afford the fancy one, because this batch proves fancy is not what travels"
+    ]
+   },
+   {
+    "heading": "What it means for your brand",
+    "image": {
+     "alt": "Minimalist stick figure illustration of one figure climbing a rising staircase with a red flag while a crowd walks a flat line below",
+     "src": "/assets/editorial/always-ask-why-cryothum-stick-figure-animation-inline-2.webp"
+    },
+    "paragraphs": [
+     "Every business in this journal batch is selling a system: an assistant, a renderer, a workspace, a video pipeline. This reel is the reminder that systems serve people who question them, and quietly run the people who do not. Audit your own plan the way the figure audits his rules. Keep what earns. Drop what only repeats.",
+     "And if the audit says your marketing is in the drop pile, that is fixable. It is the work we do at Jamaal Treasures, building brands that ask better questions and then show up with better content. The prices page is the straightest place to start that conversation."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "cryo-reel",
+    "title": "Original reel by cryothum, @cryothum",
+    "url": "https://www.instagram.com/reel/Df2GfYDNYU8/"
+   },
+   {
+    "id": "cryo-profile",
+    "title": "cryothum on Instagram, @cryothum",
+    "url": "https://www.instagram.com/cryothum/"
+   },
+   {
+    "id": "swrv-post",
+    "title": "Stop Cold Calling, Sell Only Agency, Jamaal Treasures Journal",
+    "url": "https://jamaaltreasures.com/blog/stop-cold-calling-sell-only-agency"
+   }
+  ],
+  "relatedServiceIds": [
+   "meta-ads",
+   "business-website",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Plan my campaign",
+   "price": 1500,
+   "serviceId": "meta-ads"
+  },
+  "nextClick": {
+   "label": "See services and pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "stop-cold-calling-sell-only-agency",
   "title": "Stop Cold Calling: The Sell Only Agency Play That Puts Business Owners on Your Calendar",
   "excerpt": "A sales creator with 102,610 followers says the phone is the slowest way to reach a business owner with money. His fix is a media buyer, a calendar full of booked owners, and a close that runs on their own numbers. I ran the cold route myself this month, and he is not wrong.",
