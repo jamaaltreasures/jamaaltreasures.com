@@ -3267,23 +3267,6 @@
   },
   {
     "section": "NOVEMBER",
-    "title": "Tommy Emmanuel with Trey Hensley, Ponte Vedra Beach",
-    "date": "DECEMBER 10, 7 PM",
-    "headliners": "Tommy Emmanuel, Trey Hensley",
-    "venue": "Ponte Vedra Concert Hall, Ponte Vedra Beach",
-    "categories": [
-      "Music"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://www.ticketmaster.com/tommy-emmanuel-tickets/artist/736952",
-    "flyerUrl": "https://s1.ticketm.net/dam/a/818/7e2af2fb-b190-4f5c-bbc4-fcc710435818_RETINA_PORTRAIT_3_2.jpg",
-    "image": "/events/flyer/716-tommy-emmanuel-ponte-vedra-beach.jpg",
-    "alt": "Tommy Emmanuel portrait for his Ponte Vedra Beach concert with Trey Hensley",
-    "imageKey": "event-flyers/716-tommy-emmanuel-ponte-vedra-beach.jpg",
-    "endDate": "2026-12-10"
-  },
-  {
-    "section": "NOVEMBER",
     "title": "Tommy Emmanuel with Trey Hensley, Orlando",
     "date": "DECEMBER 11, 8 PM",
     "headliners": "Tommy Emmanuel, Trey Hensley",
@@ -13095,5 +13078,140 @@
     "alt": "20th Annual Galbani Taste of Little Italy flyer for Tradition Square in Port St. Lucie",
     "imageKey": "event-flyers/1359-galbani-taste-of-little-italy.jpg",
     "endDate": "2027-02-07"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Milo J La Vida Era Mas Corta World Tour, Miami Beach",
+    "date": "APRIL 2, 8 PM",
+    "headliners": "Milo J",
+    "venue": "The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
+    "categories": [
+      "Hip Hop",
+      "Latin",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/milo-j-tickets/artist/3026182",
+    "flyerUrl": "https://www.miamiandbeaches.com/event/milo-j/44404",
+    "image": "/events/flyer/1360-milo-j-miami-beach.jpg",
+    "alt": "Milo J La Vida Era Mas Corta World Tour, Miami Beach flyer for The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
+    "imageKey": "event-flyers/1360-milo-j-miami-beach.jpg",
+    "endDate": "2027-04-02"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Milo J La Vida Era Mas Corta World Tour, Miami Beach Night 2",
+    "date": "APRIL 3, 8 PM",
+    "headliners": "Milo J",
+    "venue": "The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
+    "categories": [
+      "Hip Hop",
+      "Latin",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/milo-j-tickets/artist/3026182",
+    "flyerUrl": "https://www.miamiandbeaches.com/event/milo-j/44404",
+    "image": "/events/flyer/1361-milo-j-miami-beach-night-2.jpg",
+    "alt": "Milo J La Vida Era Mas Corta World Tour, Miami Beach Night 2 flyer for The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
+    "imageKey": "event-flyers/1361-milo-j-miami-beach-night-2.jpg",
+    "endDate": "2027-04-03"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "10th Annual Gasparilla Bar Crawl, Brunch and Festival, Tampa",
+    "date": "JANUARY 30, 9 AM TO 6 PM",
+    "headliners": "Ian Asher, Interplanetary Criminal",
+    "venue": "Hyatt Place Tampa Downtown, Tampa",
+    "categories": [
+      "Nightlife",
+      "Party",
+      "Festival",
+      "Gasparilla"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.eventbrite.com/e/10th-annual-gasparilla-bar-crawl-brunch-festival-tampa-corazon-tickets-2005299483737",
+    "flyerUrl": "https://www.eventbrite.com/e/10th-annual-gasparilla-bar-crawl-brunch-festival-tampa-corazon-tickets-2005299483737",
+    "image": "/events/flyer/1362-gasparilla-bar-crawl-tampa.jpg",
+    "alt": "10th Annual Gasparilla Bar Crawl, Brunch and Festival, Tampa flyer for Hyatt Place Tampa Downtown, Tampa",
+    "imageKey": "event-flyers/1362-gasparilla-bar-crawl-tampa.jpg",
+    "endDate": "2027-01-30"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Lake Worth Beach Street Painting Festival 2027",
+    "date": "FEBRUARY 27 TO 28, 10 AM TO 6 PM",
+    "headliners": "",
+    "venue": "Lake and Lucerne Avenues, Lake Worth Beach",
+    "categories": [
+      "Arts Festival",
+      "Community",
+      "Family"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://spf.lakeworthbeachfl.gov/",
+    "flyerUrl": "https://spf.lakeworthbeachfl.gov/",
+    "image": "/events/flyer/1363-lake-worth-beach-street-painting-festival.jpg",
+    "alt": "Lake Worth Beach Street Painting Festival 2027 flyer for Lake and Lucerne Avenues, Lake Worth Beach",
+    "imageKey": "event-flyers/1363-lake-worth-beach-street-painting-festival.jpg",
+    "endDate": "2027-02-28"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "305 DAY 2027 Festival, Hialeah",
+    "date": "MARCH 6, 3:05 PM TO 10 PM",
+    "headliners": "Lineup to be announced",
+    "venue": "Hialeah Park, Hialeah",
+    "categories": [
+      "Festival",
+      "Community",
+      "Arts Festival",
+      "Food Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.eventbrite.com/e/305-day-2027-miami-music-culture-community-official-event-tickets-2005825837074",
+    "flyerUrl": "https://www.eventbrite.com/e/305-day-2027-miami-music-culture-community-official-event-tickets-2005825837074",
+    "image": "/events/flyer/1364-305-day-festival-hialeah.jpg",
+    "alt": "305 DAY 2027 Festival, Hialeah flyer for Hialeah Park, Hialeah",
+    "imageKey": "event-flyers/1364-305-day-festival-hialeah.jpg",
+    "endDate": "2027-03-06"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "68th Winter Park Sidewalk Art Festival",
+    "date": "MARCH 19 TO 21, 9 AM TO 6 PM",
+    "headliners": "",
+    "venue": "Central Park and Park Avenue, Winter Park",
+    "categories": [
+      "Arts Festival",
+      "Community",
+      "Family"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.wpsaf.org/about/about-the-festival/",
+    "flyerUrl": "https://www.wpsaf.org/about/about-the-festival/",
+    "image": "/events/flyer/1365-winter-park-sidewalk-art-festival.jpg",
+    "alt": "68th Winter Park Sidewalk Art Festival flyer for Central Park and Park Avenue, Winter Park",
+    "imageKey": "event-flyers/1365-winter-park-sidewalk-art-festival.jpg",
+    "endDate": "2027-03-21"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "65th Annual Delray Affair",
+    "date": "APRIL 9 TO 11, 10 AM TO 6 PM",
+    "headliners": "",
+    "venue": "Atlantic Avenue, Delray Beach",
+    "categories": [
+      "Arts Festival",
+      "Community",
+      "Food Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.thepalmbeaches.com/top-event/delray-affair",
+    "flyerUrl": "https://www.thepalmbeaches.com/top-event/delray-affair",
+    "image": "/events/flyer/1366-delray-affair.jpg",
+    "alt": "65th Annual Delray Affair flyer for Atlantic Avenue, Delray Beach",
+    "imageKey": "event-flyers/1366-delray-affair.jpg",
+    "endDate": "2027-04-11"
   }
 ]
