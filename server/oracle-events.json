@@ -13347,5 +13347,43 @@
     "alt": "Montreux Jazz Festival Miami 2027 lineup poster for March 4 to 7 at The Hangar in Coconut Grove",
     "imageKey": "event-flyers/1373-montreux-jazz-festival-miami-2027.jpg",
     "endDate": "2027-03-07"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "15th Annual Burgerliscious Block Party",
+    "date": "FEBRUARY 4, 2027, 5:30 PM",
+    "headliners": "Restaurants compete for Best in Bun and People Choice awards",
+    "venue": "Alhambra Circle, Coral Gables",
+    "categories": [
+      "Food Festival",
+      "Competition",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "http://www.burgerliscious.com/",
+    "flyerUrl": "http://www.burgerliscious.com/",
+    "image": "/events/flyer/1374-15th-annual-burgerliscious-block-party.jpg",
+    "alt": "15th Annual Burgerliscious Block Party poster for February 4, 2027 at Alhambra in Coral Gables",
+    "imageKey": "event-flyers/1374-15th-annual-burgerliscious-block-party.jpg",
+    "endDate": "2027-02-04"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Tampa Bay Wine and Food Festival 2027",
+    "date": "APRIL 7 TO 11, 2027",
+    "headliners": "Honorary Chef Sean Brasel and Celebrity Chef Robert Irvine",
+    "venue": "Curtis Hixon Waterfront Park, Tampa",
+    "categories": [
+      "Food Festival",
+      "Wine Festival",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/tampa-bay-wine-food-festival-2027-april-711-tickets-2004075164766",
+    "flyerUrl": "https://www.eventbrite.com/e/tampa-bay-wine-food-festival-2027-april-711-tickets-2004075164766",
+    "image": "/events/flyer/1375-tampa-bay-wine-and-food-festival-2027.jpg",
+    "alt": "Tampa Bay Wine and Food Festival 2027 poster for April 7 to 11 in Tampa",
+    "imageKey": "event-flyers/1375-tampa-bay-wine-and-food-festival-2027.jpg",
+    "endDate": "2027-04-11"
   }
 ]
