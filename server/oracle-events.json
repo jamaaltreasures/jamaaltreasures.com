@@ -13075,5 +13075,25 @@
     "alt": "Award winning bird photography for Florida Photo Fest in St. Augustine",
     "imageKey": "event-flyers/1358-floridas-photo-fest-st-augustine.jpg",
     "endDate": "2027-04-25"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "20th Annual Galbani Taste of Little Italy",
+    "date": "FEBRUARY 5 TO 7, 2027",
+    "headliners": "",
+    "venue": "Tradition Square, Port St. Lucie",
+    "categories": [
+      "Food Festival",
+      "Cultural Festival",
+      "Arts Festival",
+      "Family"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.eventbrite.com/e/20th-annual-galbani-taste-of-little-italy-tickets-1991726493558?aff=erelpanelorg",
+    "flyerUrl": "https://www.eventbrite.com/e/20th-annual-galbani-taste-of-little-italy-tickets-1991726493558?aff=erelpanelorg",
+    "image": "/events/flyer/1359-galbani-taste-of-little-italy.jpg",
+    "alt": "20th Annual Galbani Taste of Little Italy flyer for Tradition Square in Port St. Lucie",
+    "imageKey": "event-flyers/1359-galbani-taste-of-little-italy.jpg",
+    "endDate": "2027-02-07"
   }
 ]
