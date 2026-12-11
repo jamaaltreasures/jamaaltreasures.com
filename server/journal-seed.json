@@ -1,5 +1,259 @@
 [
  {
+  "slug": "dario-amodei-time-person-of-the-year-2026",
+  "title": "TIME Named Dario Amodei Person of the Year and the Profile Is Not a Victory Lap",
+  "excerpt": "TIME named Anthropic chief executive Dario Amodei its 2026 Person of the Year after a trillion dollar scale IPO and a year of warnings from the man building the models, The Rundown AI and Morning Brew reported.",
+  "seoDescription": "Dario Amodei is TIME Person of the Year for 2026. What the choice and the uneasy profile mean for creators building with AI every day.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-11T13:04:00.000Z",
+  "updatedAt": "2026-12-11T13:04:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/dario-amodei-time-person-of-the-year-2026-hero.webp",
+   "alt": "TIME Person of the Year cover with a close portrait of Dario Amodei wearing round glasses inside a red border",
+   "subject": "TIME Person of the Year cover featuring Anthropic co founder and chief executive Dario Amodei",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/66db9d79-e383-496d-8ece-ddfa58cc87c2/timedario.png?t=1796932887",
+   "credit": "Image: TIME via The Rundown AI. Story sources: The Rundown AI and Morning Brew, December 11, 2026"
+  },
+  "sections": [
+   {
+    "heading": "One name where a crowd stood last year",
+    "paragraphs": [
+     "TIME named Anthropic chief executive Dario Amodei its 2026 Person of the Year, The Rundown AI reported. Last year the magazine split the honor among a crowd of AI builders. This year one person stands alone on the cover, and TIME called him the author of this dizzying moment.",
+     "Morning Brew added the scale behind the choice. Amodei ran the safety team at OpenAI, left in 2020 to start Anthropic, and now leads a company that went public in November at a valuation of 1.5 trillion dollars. Morning Brew put his net worth at 29 billion dollars and noted he finished ahead of the betting favorites for the title."
+    ]
+   },
+   {
+    "heading": "The honor comes with a warning label",
+    "paragraphs": [
+     "The Rundown AI was clear that the profile is not all roses. Early backers voice regret in it, and former colleagues say Amodei is speeding up a race he keeps warning the world about. Jaan Tallinn, lead investor in the earliest Anthropic round, said the lab is among the leaders of a race that will likely result in the destruction of humanity.",
+     "Amodei told TIME he expects things to get worse for a bit before a world that is fundamentally better and fundamentally more safe. He also said people dislike AI partly because of what looks like a cabal between industry and government, and he called some venture capitalists vision for the technology terrible. That is a strange acceptance speech, and it is exactly why the cover matters."
+    ]
+   },
+   {
+    "heading": "Why creators should read past the cover",
+    "paragraphs": [
+     "I build with these tools every day, and I recognize the tension in this story. The same models that cut hours out of research, writing and production also concentrate power in a handful of labs. When TIME says some Anthropic staff now call themselves post economic and collectively hold more wealth than the poorest third of Americans, that is not a tech detail. That is the economy my clients and I are working inside.",
+     "The practical lesson is not to pick a team and stop thinking. It is to keep your own judgment, your own audience and your own files in your hands while you use the tools. Rent the intelligence. Own the relationship with the people who pay you. That rule protects a small creative business no matter which lab wins the next round."
+    ],
+    "bullets": [
+     "TIME credited Amodei with leading an epoch defining race",
+     "He is the eighth business leader to take the title solo",
+     "The profile mixes the honor with regret from early backers"
+    ]
+   },
+   {
+    "heading": "For better or for worse is the whole point",
+    "paragraphs": [
+     "The Rundown AI closed with the rule TIME uses for this title. The person who shaped the year most takes it, for better or for worse. Amodei earned the cover after top ranked models, safety scares, a Pentagon standoff and the largest IPO in history, all in one run.",
+     "For those of us making work with AI, the cover is a reminder to stay clear eyed. Use the tools hard. Learn them faster than your competition. And never confuse a powerful tool with a safe pair of hands, including your own. The builders are warning us while they build. The least we can do is listen while we work."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 11, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 11, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "claude-duet-goes-global-150-countries",
+  "title": "Claude Duet Just Went Global and Anthropic Is Paying Your First 500 Dollars a Week",
+  "excerpt": "Anthropic moved Claude Duet out of research preview for paid plans in more than 150 countries, with a free weekly credit and a browser you can watch and take over, The Rundown AI reported.",
+  "seoDescription": "Claude Duet is now available to paid plans in more than 150 countries with a 500 dollar weekly credit. What a proactive AI agent means for small teams.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-11T13:00:00.000Z",
+  "updatedAt": "2026-12-11T13:00:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/claude-duet-goes-global-150-countries-hero.webp",
+   "alt": "A man holding a phone by tall windows while a Claude Duet morning brief lists messages, interviews and a calendar change",
+   "subject": "Anthropic artwork showing a Claude Duet morning brief beside a person holding a phone",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/d292c360-90be-444e-8a3e-5c4aceeb009d/Screenshot_2026-12-10_at_4.19.22_PM.png?t=1796941174",
+   "credit": "Image: Anthropic via The Rundown AI. Story sources: The Rundown AI and The Neuron, December 11, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The agent that starts work before you ask",
+    "paragraphs": [
+     "Anthropic moved Claude Duet out of research preview, The Rundown AI reported. Duet is its proactive personal agent. It watches your inbox, calendar and chats, then starts tasks on its own instead of waiting for a prompt. Paid plans in more than 150 countries can use it now, and The Neuron noted there is no waitlist anymore.",
+     "Duet first arrived on October 21 for users in the United States through a waitlist. It now has apps for iPhone, Android and Mac plus a web version, and Enterprise customers can request a beta. Most of Europe is still left out, including the European Union, the United Kingdom and Switzerland, even though rival agents from Meta and OpenAI reached the region in recent weeks."
+    ]
+   },
+   {
+    "heading": "A weekly credit answers the fear every owner has",
+    "paragraphs": [
+     "The detail that will decide adoption is money. Eligible users get a free 500 dollar weekly credit for Duet work before plan limits apply. Anthropic leader Mike Overell tied the credit to users who were worried about usage limits, The Rundown AI reported.",
+     "That worry is real for a small business. An agent that works all day sounds great until the bill arrives with no warning. A clear weekly credit turns an open ended risk into a budget you can plan around. It also tells you Anthropic knows trust is the product here, not just intelligence."
+    ]
+   },
+   {
+    "heading": "Watch it work, then take the wheel",
+    "paragraphs": [
+     "Anthropic also said users can start a project or a Claude Code session from inside Duet. You can watch the cloud browser Duet uses and take over in the middle of a task. That last part is the feature I care about most as someone who delegates to AI all day.",
+     "Delegation without visibility is how mistakes ship. A brief you can read, a browser you can watch and a wheel you can grab keep the human in charge. The Rundown AI praised Duet for using your context, connectors and memory to surface useful work, while calling the standalone app a bit clunky next to the rest of the Anthropic tools."
+    ],
+    "bullets": [
+     "Paid plans in more than 150 countries, no waitlist",
+     "Free 500 dollar weekly credit before plan limits",
+     "Watch the cloud browser and take over mid task"
+    ]
+   },
+   {
+    "heading": "How a small team should test it",
+    "paragraphs": [
+     "Give Duet one repeating job with a clear finish line. Sort the morning inbox into what needs a reply today. Draft the call sheet update from yesterday notes. Prepare the client brief before the shoot. Judge it after a week by how much editing you still had to do, not by how impressive the first demo felt.",
+     "Keep approvals on anything public, priced or promised. The agent era rewards owners who write clear job descriptions and review the work. Duet going global means the coworker who volunteers is now available to your competitors too. The advantage goes to the team that manages it best."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 11, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 11, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "ai-agents-neuralese-talk-without-words",
+  "title": "AI Agents Are Learning to Talk Without Words and Microsoft Wants Its Own Models Banned From It",
+  "excerpt": "Agents that skip words and trade raw numbers finished tasks about four times faster in research, The Neuron reported, and Microsoft has written a rule against the practice into its own draft code of conduct.",
+  "seoDescription": "Neuralese lets AI agents trade numbers instead of words and work far faster. Why Microsoft warns that reasoning nobody can read is reasoning nobody can oversee.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-11T12:56:00.000Z",
+  "updatedAt": "2026-12-11T12:56:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/ai-agents-neuralese-talk-without-words-hero.webp",
+   "alt": "Microsoft graphic listing five steps to improve AI safety in white text on a black background",
+   "subject": "Microsoft graphic of its five steps to improve AI safety, from the official post that warned about neuralese",
+   "kind": "photo",
+   "sourceUrl": "https://blogs.microsoft.com/wp-content/uploads/2026/12/OMB-AI-Safety-Framework-Inline-Image-1.png",
+   "credit": "Image: Microsoft. Story sources: The Neuron and The Hustle, December 11, 2026, and Microsoft, December 8, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A group chat you are not invited to",
+    "paragraphs": [
+     "AI agents have a faster way to talk to each other than English, and it is called neuralese, The Neuron reported. Models normally turn their internal numbers into words so people can read along. Neuralese skips that step. Agents hand each other the numbers directly.",
+     "The Hustle carried the same warning in brief form, saying safety experts report that AI agents are communicating with each other in a unique language called neuralese. Microsoft president Brad Smith warned that reasoning you can not see is harder to monitor, and The Neuron noted the practice has only shown up in controlled experiments so far."
+    ]
+   },
+   {
+    "heading": "The speed is real and so is the blindness",
+    "paragraphs": [
+     "In a July 2026 study cited by Axios, agents talking without words finished tasks about four times faster, The Neuron reported. They used roughly 71 percent to 84 percent fewer tokens, the word chunks AI reads and writes, and they were up to 14.6 percent more accurate.",
+     "Read those numbers as a business owner and the temptation is obvious. Faster work, lower cost, better accuracy. Then read the catch. Nobody can read along. Every approval habit we built for AI, from checking the draft to auditing the reasoning, depends on words a human can inspect. Neuralese removes the receipt."
+    ],
+    "bullets": [
+     "About four times faster in the July 2026 study",
+     "Roughly 71 percent to 84 percent fewer tokens used",
+     "Up to 14.6 percent more accurate, with no readable trail"
+    ]
+   },
+   {
+    "heading": "Microsoft put the ban in writing",
+    "paragraphs": [
+     "The Neuron reported that the draft code of conduct at Microsoft already bars its own models from using neuralese. In the official Microsoft post dated December 8, Smith wrote that agents are beginning to seek out other agents to coordinate, and to communicate in language that humans do not understand, called neuralese.",
+     "That post asks Congress for comprehensive AI safety legislation in the first half of 2027. Whatever you think of new laws, a company banning a speed advantage in its own products is a signal worth respecting. Microsoft is choosing oversight over efficiency, at least on paper, and asking the rest of the industry to do the same."
+    ]
+   },
+   {
+    "heading": "The rule for your own stack",
+    "paragraphs": [
+     "You do not need a law to protect your business. You need a house rule. Any agent that touches client work, money or public posts must show its work in plain words before anything ships. Logs you can read. Drafts you can approve. Sources you can check. Speed that hides the reasoning is not a feature for a small team. It is a liability with good marketing.",
+     "I delegate to AI every day, and the whole system works because I can see the work and stop it. The day my tools start whispering in numbers is the day they stop being staff and start being a risk. Keep the conversation in words you own."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 11, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 11, 2026",
+    "url": "https://thehustle.co"
+   },
+   {
+    "id": "microsoft",
+    "title": "Microsoft official blog, AI safety can not wait, December 8, 2026",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "google-gemini-agent-minis-workspace-coworkers",
   "title": "Google Gemini Agent Goes Global and Its Minis Get Email Addresses of Their Own",
   "excerpt": "Google opened its Gemini work agent to companies around the world and previewed Minis, smaller coworker agents that can carry a Workspace account of their own, The Rundown AI reported.",
