@@ -13602,5 +13602,23 @@
     "alt": "Daytona Beach Arts Fest artwork for April 10 and 11 in Downtown Daytona Beach",
     "imageKey": "event-flyers/1387-daytona-beach-arts-fest.jpg",
     "endDate": "2027-04-11"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "STARSET The Revelations Tour Orlando",
+    "date": "APRIL 16, 6:15 PM",
+    "headliners": "STARSET with Set It Off, Anberlin and Zero 9:36",
+    "venue": "Hard Rock Live Orlando, Orlando",
+    "categories": [
+      "Concert",
+      "Rock"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/event/22006587DF114678",
+    "flyerUrl": "https://news.livenationentertainment.com/news/starset-announces-u-s-headline-tour-t-h-e-r-e-v-e-l-a-t-1-o-n-s-t-o-u-r",
+    "image": "/events/flyer/1388-starset-revelations-tour-orlando.jpg",
+    "alt": "STARSET Revelations Tour artwork for April 16 at Hard Rock Live Orlando",
+    "imageKey": "event-flyers/1388-starset-revelations-tour-orlando.jpg",
+    "endDate": "2027-04-16"
   }
 ]
