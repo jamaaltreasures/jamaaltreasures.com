@@ -13213,5 +13213,101 @@
     "alt": "65th Annual Delray Affair flyer for Atlantic Avenue, Delray Beach",
     "imageKey": "event-flyers/1366-delray-affair.jpg",
     "endDate": "2027-04-11"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Taste of Winter Park",
+    "date": "JANUARY 20, 6 PM TO 9 PM",
+    "headliners": "Live music and more than 30 restaurants",
+    "venue": "Winter Park Farmers Market Venue, Winter Park",
+    "categories": [
+      "Food Festival",
+      "Wine",
+      "Live Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/taste-of-winter-park-tickets-1998217704946",
+    "flyerUrl": "https://www.eventbrite.com/e/taste-of-winter-park-tickets-1998217704946",
+    "image": "/events/flyer/1367-taste-of-winter-park.jpg",
+    "alt": "Taste of Winter Park flyer for Winter Park Farmers Market Venue, Winter Park",
+    "imageKey": "event-flyers/1367-taste-of-winter-park.jpg",
+    "endDate": "2027-01-20"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "2027 Miami International GuitART Festival",
+    "date": "JANUARY 22 TO JANUARY 31",
+    "headliners": "International guitar artists across 11 concerts",
+    "venue": "Herbert and Nicole Wertheim Performing Arts Center, Miami",
+    "categories": [
+      "Arts Festival",
+      "Music Festival",
+      "Masterclasses"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/migf-2027-guitart-festival-pass-tickets-2002925431884",
+    "flyerUrl": "https://www.eventbrite.com/e/migf-2027-guitart-festival-pass-tickets-2002925431884",
+    "image": "/events/flyer/1368-miami-international-guitart-festival.jpg",
+    "alt": "2027 Miami International GuitART Festival flyer for Herbert and Nicole Wertheim Performing Arts Center, Miami",
+    "imageKey": "event-flyers/1368-miami-international-guitart-festival.jpg",
+    "endDate": "2027-01-31"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "12th Annual SunWest Crab and Shrimp Festival",
+    "date": "MARCH 13 TO MARCH 14, 11 AM TO 6 PM",
+    "headliners": "Live bands all weekend",
+    "venue": "SunWest Park, Hudson",
+    "categories": [
+      "Food Festival",
+      "Seafood Festival",
+      "Live Music",
+      "Craft Fair"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/2027-sunwest-crab-shrimp-festival-tickets-2005651515674",
+    "flyerUrl": "https://www.eventbrite.com/e/2027-sunwest-crab-shrimp-festival-tickets-2005651515674",
+    "image": "/events/flyer/1369-sunwest-crab-and-shrimp-festival.jpg",
+    "alt": "12th Annual SunWest Crab and Shrimp Festival flyer for SunWest Park, Hudson",
+    "imageKey": "event-flyers/1369-sunwest-crab-and-shrimp-festival.jpg",
+    "endDate": "2027-03-14"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "The Fray at Hard Rock Live, Hollywood",
+    "date": "APRIL 1, 8 PM",
+    "headliners": "The Fray",
+    "venue": "Hard Rock Live, Hollywood",
+    "categories": [
+      "Concert",
+      "Pop"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://casino.hardrock.com/hollywood/newsroom/2026/12/the-fray-is-coming-to-hard-rock-live-at-seminole-hard-rock-hotel-and-casino-in-hollywood-fla-thursday-april-1-2027-at-8-pm",
+    "flyerUrl": "https://casino.hardrock.com/hollywood/newsroom/2026/12/the-fray-is-coming-to-hard-rock-live-at-seminole-hard-rock-hotel-and-casino-in-hollywood-fla-thursday-april-1-2027-at-8-pm",
+    "image": "/events/flyer/1370-the-fray-hard-rock-live-hollywood.jpg",
+    "alt": "The Fray at Hard Rock Live, Hollywood flyer for Hard Rock Live, Hollywood",
+    "imageKey": "event-flyers/1370-the-fray-hard-rock-live-hollywood.jpg",
+    "endDate": "2027-04-01"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "17th Annual Be Fabulous Music and Arts Pride Fest",
+    "date": "MAY 8, 3 PM TO 10 PM",
+    "headliners": "Bands from across the country",
+    "venue": "Selby Five Points Park, Sarasota",
+    "categories": [
+      "Arts Festival",
+      "Music Festival",
+      "Pride",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.eventbrite.com/e/17th-annual-be-fabulous-music-arts-pride-fest-tickets-2002478357673",
+    "flyerUrl": "https://www.eventbrite.com/e/17th-annual-be-fabulous-music-arts-pride-fest-tickets-2002478357673",
+    "image": "/events/flyer/1371-be-fabulous-music-and-arts-pride-fest.jpg",
+    "alt": "17th Annual Be Fabulous Music and Arts Pride Fest flyer for Selby Five Points Park, Sarasota",
+    "imageKey": "event-flyers/1371-be-fabulous-music-and-arts-pride-fest.jpg",
+    "endDate": "2027-05-08"
   }
 ]
