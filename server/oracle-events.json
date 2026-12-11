@@ -12837,5 +12837,43 @@
     "alt": "59th Annual Springtime Tallahassee Festival save the date poster for April 2 and 3 2027",
     "imageKey": "event-flyers/1345-springtime-tallahassee-festival.jpg",
     "endDate": "2027-04-03"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "39th Annual Las Olas Art Fair Part I",
+    "date": "JANUARY 9 TO 10, 2027, 10 AM TO 5 PM",
+    "headliners": "",
+    "venue": "East Las Olas Boulevard, Fort Lauderdale",
+    "categories": [
+      "Arts",
+      "Festival",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.lasolasboulevard.com/community/artfair",
+    "flyerUrl": "https://www.instagram.com/p/DgsW_oMjhy7/",
+    "image": "/events/flyer/1346-las-olas-art-fair-part-i.jpg",
+    "alt": "39th Annual Las Olas Art Fair Part I poster for January 9 and 10 2027 on East Las Olas Boulevard in Fort Lauderdale",
+    "imageKey": "event-flyers/1346-las-olas-art-fair-part-i.jpg",
+    "endDate": "2027-01-10"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Visit Lauderdale Food and Wine Festival",
+    "date": "JANUARY 18 TO 24, 2027",
+    "headliners": "Marcus Samuelsson, Nancy Fuller, Eddie Jackson, Hannah Flora, Jason Smith, Bobby Hicks",
+    "venue": "Las Olas Oceanside Park, Fort Lauderdale",
+    "categories": [
+      "Food",
+      "Festival",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://vlfoodwine.com/",
+    "flyerUrl": "https://www.instagram.com/p/DcbKGDNuD7D/",
+    "image": "/events/flyer/1347-visit-lauderdale-food-and-wine-festival.jpg",
+    "alt": "Visit Lauderdale Food and Wine Festival poster for January 18 to 24 2027 in Fort Lauderdale",
+    "imageKey": "event-flyers/1347-visit-lauderdale-food-and-wine-festival.jpg",
+    "endDate": "2027-01-24"
   }
 ]
