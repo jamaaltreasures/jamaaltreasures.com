@@ -8232,7 +8232,7 @@
   {
     "section": "MAJOR ANNUALS",
     "title": "Ginuwine at Busch Gardens Tampa Bay",
-    "date": "APRIL 11, 6 PM",
+    "date": "MAY 16, 6 PM",
     "headliners": "Ginuwine",
     "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
     "categories": [
@@ -8245,7 +8245,7 @@
     "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
     "alt": "Ginuwine on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
     "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
-    "endDate": "2027-04-11"
+    "endDate": "2027-05-16"
   },
   {
     "section": "MAJOR ANNUALS",
@@ -14317,5 +14317,41 @@
     "alt": "Florida Storytelling Festival poster with the Old Joe alligator statue in Mount Dora, January 28 to 31, 2027",
     "imageKey": "event-flyers/1419-florida-storytelling-festival.jpg",
     "endDate": "2027-01-31"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Air Supply at Busch Gardens Tampa Bay",
+    "date": "MAY 8, 7 PM",
+    "headliners": "Air Supply",
+    "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://buschgardens.com/tampa/events/concert-series",
+    "flyerUrl": "https://www.instagram.com/p/Df7rPVaF1Zu/",
+    "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "alt": "Air Supply on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
+    "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "endDate": "2027-05-08"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Jesse McCartney at Busch Gardens Tampa Bay",
+    "date": "MAY 15, 7 PM",
+    "headliners": "Jesse McCartney",
+    "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://buschgardens.com/tampa/events/concert-series",
+    "flyerUrl": "https://www.instagram.com/p/Df7rPVaF1Zu/",
+    "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "alt": "Jesse McCartney on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
+    "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "endDate": "2027-05-15"
   }
 ]
