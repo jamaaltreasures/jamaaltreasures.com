@@ -13942,5 +13942,122 @@
     "alt": "Club Space flyer for January 15 with AYYBO, Murda Beatz and Tobehonest in Miami",
     "imageKey": "event-flyers/1401-ayybo-murda-beatz-tobehonest-club-space.jpg",
     "endDate": "2027-01-16"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Patti LaBelle, Miramar",
+    "date": "DECEMBER 18, 8 PM TO 11 PM",
+    "headliners": "Patti LaBelle",
+    "venue": "Miramar Cultural Center, Miramar",
+    "categories": [
+      "Music",
+      "R&B",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.miramarculturalcenter.org/Events-directory/MCC-Presents-Patti-Labelle",
+    "flyerUrl": "https://www.miramarculturalcenter.org/files/sharedassets/cultural/v/1/mcc-presents/pattilabelle-mcc-presents-2.png",
+    "image": "/events/flyer/1402-patti-labelle-miramar.jpg",
+    "alt": "Patti LaBelle poster for December 18 at Miramar Cultural Center",
+    "imageKey": "event-flyers/1402-patti-labelle-miramar.jpg",
+    "endDate": "2026-12-18"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "(Hed) P.E. and Primer 55, Sanford",
+    "date": "MARCH 12, 6:15 PM",
+    "headliners": "(Hed) P.E., Primer 55",
+    "venue": "West End Trading Company, Sanford",
+    "categories": [
+      "Music",
+      "Rock",
+      "Hip Hop",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.gobigentertainment.net/tm-attraction/primer-55/",
+    "flyerUrl": "https://www.instagram.com/p/DgvP9hqR_W9/",
+    "image": "/events/flyer/1403-hed-pe-primer-55-florida.jpg",
+    "alt": "(Hed) P.E. and Primer 55 tour poster listing March 12 in Sanford",
+    "imageKey": "event-flyers/1403-hed-pe-primer-55-florida.jpg",
+    "endDate": "2027-03-12"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "(Hed) P.E. and Primer 55, Tampa",
+    "date": "MARCH 13, 6:15 PM",
+    "headliners": "(Hed) P.E., Primer 55",
+    "venue": "The Brass Mug, Tampa",
+    "categories": [
+      "Music",
+      "Rock",
+      "Hip Hop",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.gobigentertainment.net/tm-attraction/primer-55/",
+    "flyerUrl": "https://www.instagram.com/p/DgvP9hqR_W9/",
+    "image": "/events/flyer/1403-hed-pe-primer-55-florida.jpg",
+    "alt": "(Hed) P.E. and Primer 55 tour poster listing March 13 in Tampa",
+    "imageKey": "event-flyers/1403-hed-pe-primer-55-florida.jpg",
+    "endDate": "2027-03-13"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "(Hed) P.E. and Primer 55, Jacksonville",
+    "date": "MARCH 14, 6:15 PM",
+    "headliners": "(Hed) P.E., Primer 55",
+    "venue": "Eclipse, Jacksonville",
+    "categories": [
+      "Music",
+      "Rock",
+      "Hip Hop",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.gobigentertainment.net/tm-attraction/primer-55/",
+    "flyerUrl": "https://www.instagram.com/p/DgvP9hqR_W9/",
+    "image": "/events/flyer/1403-hed-pe-primer-55-florida.jpg",
+    "alt": "(Hed) P.E. and Primer 55 tour poster listing March 14 in Jacksonville",
+    "imageKey": "event-flyers/1403-hed-pe-primer-55-florida.jpg",
+    "endDate": "2027-03-14"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "The Music of Hey Arnold Live, Fort Lauderdale",
+    "date": "MARCH 17, 7:30 PM",
+    "headliners": "Jim Lang and The PS 118 All Stars, Craig Bartlett",
+    "venue": "Wells Hall at The Parker, Fort Lauderdale",
+    "categories": [
+      "Music",
+      "Concert",
+      "Family"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/the-music-of-hey-arnold-tickets/artist/4616136",
+    "flyerUrl": "https://www.instagram.com/p/Dgu5GfxIhH1/",
+    "image": "/events/flyer/1404-music-of-hey-arnold-live-florida.jpg",
+    "alt": "The Music of Hey Arnold Live tour poster listing March 17 in Fort Lauderdale",
+    "imageKey": "event-flyers/1404-music-of-hey-arnold-live-florida.jpg",
+    "endDate": "2027-03-17"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "The Music of Hey Arnold Live, Jacksonville",
+    "date": "MARCH 23, 8 PM",
+    "headliners": "Jim Lang and The PS 118 All Stars, Craig Bartlett",
+    "venue": "FIVE, Jacksonville",
+    "categories": [
+      "Music",
+      "Concert",
+      "Family"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.fivejax.com/shows/detail/the-music-of-hey-arnold-live-1731002",
+    "flyerUrl": "https://www.instagram.com/p/Dgu5GfxIhH1/",
+    "image": "/events/flyer/1404-music-of-hey-arnold-live-florida.jpg",
+    "alt": "The Music of Hey Arnold Live tour poster listing March 23 in Jacksonville",
+    "imageKey": "event-flyers/1404-music-of-hey-arnold-live-florida.jpg",
+    "endDate": "2027-03-23"
   }
 ]
