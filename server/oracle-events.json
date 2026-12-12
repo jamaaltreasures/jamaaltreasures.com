@@ -14170,5 +14170,81 @@
     "alt": "Gorilla Biscuits and Terror tour poster listing March 15 in Jacksonville",
     "imageKey": "event-flyers/1412-gorilla-biscuits-terror-florida.jpg",
     "endDate": "2027-03-15"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "SOCA CITY, Lauderdale Lakes",
+    "date": "DECEMBER 12, 11 PM TO 4 AM",
+    "headliners": "Sinistar, Tony X, Majestic and Canon",
+    "venue": "Bliss Bar and Nightclub, Lauderdale Lakes",
+    "categories": [
+      "Music",
+      "Culture",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://socacitymia.eventbrite.com",
+    "flyerUrl": "https://www.instagram.com/p/DgptQArEUdY/",
+    "image": "/events/flyer/1413-soca-city-lauderdale-lakes.jpg",
+    "alt": "Soca City flyer with Sinistar Tony X Majestic and Canon at Bliss Bar and Nightclub Lauderdale Lakes",
+    "imageKey": "event-flyers/1413-soca-city-lauderdale-lakes.jpg",
+    "endDate": "2026-12-13"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Chuwi Libertad World Tour, Tampa",
+    "date": "APRIL 24, 8 PM",
+    "headliners": "Chuwi",
+    "venue": "Coppertail Brewing, Tampa",
+    "categories": [
+      "Music",
+      "Concert",
+      "Latin"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://tickets.venuepilot.com/e/chuwi-2027-04-24-coppertail-brewing-tampa-307735",
+    "flyerUrl": "https://www.instagram.com/p/Dgu5LmQh8hn/",
+    "image": "/events/flyer/1414-chuwi-libertad-tampa.jpg",
+    "alt": "Chuwi Libertad World Tour poster for Tampa on April 24 at Coppertail Brewing",
+    "imageKey": "event-flyers/1414-chuwi-libertad-tampa.jpg",
+    "endDate": "2027-04-24"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Third Day, Tampa",
+    "date": "APRIL 9, 7 PM",
+    "headliners": "Third Day, Zach Williams, Scout and the Saints",
+    "venue": "Benchmark International Arena, Tampa",
+    "categories": [
+      "Music",
+      "Concert",
+      "Rock"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/third-day-tickets/artist/779803?tt_scene=anchor_view",
+    "flyerUrl": "https://www.instagram.com/p/Dbd6qPVNo07/",
+    "image": "/events/flyer/1415-third-day-30th-anniversary-florida.jpg",
+    "alt": "Third Day 30th Anniversary Tour poster with Zach Williams listing Tampa on April 9",
+    "imageKey": "event-flyers/1415-third-day-30th-anniversary-florida.jpg",
+    "endDate": "2027-04-09"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Third Day, Tallahassee",
+    "date": "APRIL 11, 7 PM",
+    "headliners": "Third Day, Zach Williams, Scout and the Saints",
+    "venue": "Donald L. Tucker Civic Center, Tallahassee",
+    "categories": [
+      "Music",
+      "Concert",
+      "Rock"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/third-day-tickets/artist/779803?tt_scene=anchor_view",
+    "flyerUrl": "https://www.instagram.com/p/Dbd6qPVNo07/",
+    "image": "/events/flyer/1415-third-day-30th-anniversary-florida.jpg",
+    "alt": "Third Day 30th Anniversary Tour poster with Zach Williams listing Tallahassee on April 11",
+    "imageKey": "event-flyers/1415-third-day-30th-anniversary-florida.jpg",
+    "endDate": "2027-04-11"
   }
 ]
