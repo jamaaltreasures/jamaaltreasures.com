@@ -13922,5 +13922,43 @@
     "alt": "Miami International Boat Show banner with February 10 to 14 2027 over a catamaran at sea",
     "imageKey": "event-flyers/1425-miami-international-boat-show.jpg",
     "endDate": "2027-02-14"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "30th Annual Kumquat Festival",
+    "date": "JANUARY 30, 2027, 9 AM TO 5 PM",
+    "headliners": "",
+    "venue": "Downtown Dade City, Dade City",
+    "categories": [
+      "Festival",
+      "Food Festival",
+      "Arts and Crafts"
+    ],
+    "detailsLabel": "Festival Details",
+    "detailsUrl": "https://www.eastpascochamber.org/annual-kumquat-festival/",
+    "flyerUrl": "https://www.eastpascochamber.org/annual-kumquat-festival/",
+    "image": "/events/flyer/1426-kumquat-festival.jpg",
+    "alt": "Annual Kumquat Festival banner with January 30 2027 and kumquats on a branch",
+    "imageKey": "event-flyers/1426-kumquat-festival.jpg",
+    "endDate": "2027-01-30"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Dunedin Highland Games and Festival 60th Anniversary",
+    "date": "APRIL 3, 2027, 8 AM TO 6 PM",
+    "headliners": "",
+    "venue": "Highlander Park, Dunedin",
+    "categories": [
+      "Festival",
+      "Cultural Festival",
+      "Highland Games"
+    ],
+    "detailsLabel": "Tickets and Details",
+    "detailsUrl": "https://www.eventbrite.com/e/dunedin-highland-games-festival-60th-anniversary-tickets-2005906929624",
+    "flyerUrl": "https://www.eventbrite.com/e/dunedin-highland-games-festival-60th-anniversary-tickets-2005906929624",
+    "image": "/events/flyer/1427-dunedin-highland-games.jpg",
+    "alt": "Dunedin Highland Games and Festival 60th Anniversary poster with Saturday April 3 2027 over pipe bands on a field",
+    "imageKey": "event-flyers/1427-dunedin-highland-games.jpg",
+    "endDate": "2027-04-03"
   }
 ]
