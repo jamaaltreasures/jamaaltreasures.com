@@ -14371,5 +14371,42 @@
     "alt": "Nu Deco Ensemble 2026 to 2027 season poster with December 19 at Adrienne Arsht Center in Miami",
     "imageKey": "event-flyers/1420-nu-deco-ensemble-michelle-williams-pj-morton-masego-miami.jpg",
     "endDate": "2026-12-19"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "74th Hank Wolek Beard and Mustache Contest",
+    "date": "FEBRUARY 13, 1 PM TO 10 PM",
+    "headliners": "",
+    "venue": "The Friar Tuck, Clermont",
+    "categories": [
+      "Competition",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.mustacheparlor.com/beard-contest",
+    "flyerUrl": "https://www.mustacheparlor.com/beard-contest",
+    "image": "/events/flyer/1421-hank-wolek-beard-contest.jpg",
+    "alt": "74th Hank Wolek Beard Contest poster for February 13 2027 at The Friar Tuck in Clermont Florida",
+    "imageKey": "event-flyers/1421-hank-wolek-beard-contest.jpg",
+    "endDate": "2027-02-13"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "5th Annual NoMi SpringFest and Eggapalooza",
+    "date": "MARCH 28, 3 PM TO 8 PM",
+    "headliners": "",
+    "venue": "The NoMi Village, North Miami",
+    "categories": [
+      "Festival",
+      "Family",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/5th-annual-nomi-springfest-eggapalooza-tickets-2003086987100",
+    "flyerUrl": "https://www.eventbrite.com/e/5th-annual-nomi-springfest-eggapalooza-tickets-2003086987100",
+    "image": "/events/flyer/1422-nomi-springfest-eggapalooza.jpg",
+    "alt": "5th Annual NoMi SpringFest and Eggapalooza poster for March 28 2027 at The NoMi Village in North Miami",
+    "imageKey": "event-flyers/1422-nomi-springfest-eggapalooza.jpg",
+    "endDate": "2027-03-28"
   }
 ]
