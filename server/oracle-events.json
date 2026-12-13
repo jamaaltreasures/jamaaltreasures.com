@@ -1090,40 +1090,6 @@
   },
   {
     "section": "NOVEMBER",
-    "title": "Greta Van Fleet: Into The Beginning, Tampa",
-    "date": "FEBRUARY 5, 7 PM",
-    "headliners": "Greta Van Fleet",
-    "venue": "Benchmark International Arena, Tampa",
-    "categories": [
-      "Music"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://www.ticketmaster.com/greta-van-fleet-tickets/artist/1971779",
-    "flyerUrl": "https://www.ticketmaster.com/greta-van-fleet-tickets/artist/1971779",
-    "image": "/events/flyer/468-greta-van-fleet-into-the-beginning-tampa.jpg",
-    "alt": "Greta Van Fleet Into The Beginning Tampa event flyer",
-    "imageKey": "event-flyers/468-greta-van-fleet-into-the-beginning-tampa.jpg",
-    "endDate": "2027-02-05"
-  },
-  {
-    "section": "NOVEMBER",
-    "title": "Greta Van Fleet: Into The Beginning, Jacksonville",
-    "date": "FEBRUARY 6, 7 PM",
-    "headliners": "Greta Van Fleet",
-    "venue": "VyStar Veterans Memorial Arena, Jacksonville",
-    "categories": [
-      "Music"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://www.ticketmaster.com/greta-van-fleet-tickets/artist/1971779",
-    "flyerUrl": "https://www.ticketmaster.com/greta-van-fleet-tickets/artist/1971779",
-    "image": "/events/flyer/469-greta-van-fleet-into-the-beginning-jacksonville.jpg",
-    "alt": "Greta Van Fleet Into The Beginning Jacksonville event flyer",
-    "imageKey": "event-flyers/469-greta-van-fleet-into-the-beginning-jacksonville.jpg",
-    "endDate": "2027-02-06"
-  },
-  {
-    "section": "NOVEMBER",
     "title": "Lukas Graham, Tampa",
     "date": "MARCH 5, 6 PM",
     "headliners": "Lukas Graham",
@@ -8684,24 +8650,6 @@
     "endDate": "2027-01-23"
   },
   {
-    "section": "MAJOR ANNUALS",
-    "title": "SUN 'n FUN Aerospace Expo",
-    "date": "APRIL 6 TO 11, 2027",
-    "headliners": "U.S. Navy Blue Angels",
-    "venue": "Lakeland Linder International Airport, Lakeland",
-    "categories": [
-      "Arts",
-      "Festival"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://flysnf.org/",
-    "flyerUrl": "https://flysnf.org/uncategorized/behind-the-poster-a-world-to-sea-at-53/",
-    "image": "/events/flyer/1134-sun-n-fun-aerospace-expo.jpg",
-    "alt": "SUN n FUN Aerospace Expo official 2027 poster for April 6 to 11 in Lakeland",
-    "imageKey": "event-flyers/1134-sun-n-fun-aerospace-expo.jpg",
-    "endDate": "2027-04-11"
-  },
-  {
     "section": "NOVEMBER",
     "title": "YDG at The Vanguard",
     "date": "FEBRUARY 20, 10 PM TO 2:30 AM",
@@ -13955,5 +13903,24 @@
     "alt": "49th Central Florida Scottish Highland Games poster for January 16 and 17 2027 at Central Winds Park in Winter Springs Florida",
     "imageKey": "event-flyers/1424-central-florida-scottish-highland-games.jpg",
     "endDate": "2027-01-17"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "86th Annual Discover Boating Miami International Boat Show",
+    "date": "FEBRUARY 10 TO 14, 2027, 12 PM WEDNESDAY, 10 AM THURSDAY TO SUNDAY",
+    "headliners": "",
+    "venue": "Miami Beach Convention Center, Miami Beach",
+    "categories": [
+      "Festival",
+      "Boat Show",
+      "Expo"
+    ],
+    "detailsLabel": "Tickets and Details",
+    "detailsUrl": "https://www.miamiboatshow.com/press/tickets-on-sale-for-the-2027-discover-boating-miami-international-boat-show/",
+    "flyerUrl": "https://catamaran-outremer.com/en/news/miami-international-boat-show/",
+    "image": "/events/flyer/1425-miami-international-boat-show.jpg",
+    "alt": "Miami International Boat Show banner with February 10 to 14 2027 over a catamaran at sea",
+    "imageKey": "event-flyers/1425-miami-international-boat-show.jpg",
+    "endDate": "2027-02-14"
   }
 ]
