@@ -1,6 +1,7 @@
 import handler from "vinext/server/fetch-handler";
 import { canonicalRedirect } from "../server/canonical-domain.mjs";
 import { sitePage } from "../server/site-pages.mjs";
+import { castingHandler } from "../server/casting-upload.mjs";
 import { notFoundPage } from "../server/not-found.mjs";
 import { runWithConnectorBinding } from "../lib/connector-context";
 import type { ConnectorBinding } from "../lib/connector-contract.mjs";
@@ -30,6 +31,8 @@ export default {
     if (redirect) return redirect;
     const legacy = journalRedirect(request);
     if (legacy) return legacy;
+    const casting = await castingHandler(request, env);
+    if (casting) return casting;
     const document = sitePage(request);
     if (document) return document;
     const url = new URL(request.url);
