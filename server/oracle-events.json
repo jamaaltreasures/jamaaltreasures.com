@@ -13574,5 +13574,45 @@
     "alt": "Carnaval on the Mile artwork by Kiwanis of Little Havana with Miami skyline for March 6 and 7 2027 on Miracle Mile in Coral Gables",
     "imageKey": "event-flyers/1430-carnaval-on-the-mile-coral-gables.jpg",
     "endDate": "2027-03-07"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "30th Anniversary Punta Gorda Sullivan Street Craft Festival",
+    "date": "JANUARY 16 TO 17, 2027, 10 AM TO 5 PM",
+    "headliners": "",
+    "venue": "331 Sullivan St, Punta Gorda",
+    "categories": [
+      "Arts",
+      "Craft Festival",
+      "Festival",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.artfestival.com/festivals/Punta-gorda-sullivan-street-craft-festival",
+    "flyerUrl": "https://www.artfestival.com/festivals/Punta-gorda-sullivan-street-craft-festival",
+    "image": "/events/flyer/1431-punta-gorda-sullivan-street-craft-festival.jpg",
+    "alt": "30th Anniversary Punta Gorda Sullivan Street Craft Festival poster for January 16 and 17 2027 at 331 Sullivan St in Punta Gorda Florida",
+    "imageKey": "event-flyers/1431-punta-gorda-sullivan-street-craft-festival.jpg",
+    "endDate": "2027-01-17"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "24th Annual St. Armands Circle Art Festival",
+    "date": "JANUARY 30 TO 31, 2027, 10 AM TO 5 PM",
+    "headliners": "",
+    "venue": "St. Armands Circle Park, Sarasota",
+    "categories": [
+      "Arts",
+      "Art Festival",
+      "Festival",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.artfestival.com/festivals/st-armands-circle-art-festival",
+    "flyerUrl": "https://www.artfestival.com/festivals/st-armands-circle-art-festival",
+    "image": "/events/flyer/1432-st-armands-circle-art-festival-sarasota.jpg",
+    "alt": "24th Annual St. Armands Circle Art Festival banner for January 30 and 31 2027 at St. Armands Circle Park in Sarasota Florida",
+    "imageKey": "event-flyers/1432-st-armands-circle-art-festival-sarasota.jpg",
+    "endDate": "2027-01-31"
   }
 ]
