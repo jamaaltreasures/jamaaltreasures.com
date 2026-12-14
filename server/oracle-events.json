@@ -13614,5 +13614,25 @@
     "alt": "24th Annual St. Armands Circle Art Festival banner for January 30 and 31 2027 at St. Armands Circle Park in Sarasota Florida",
     "imageKey": "event-flyers/1432-st-armands-circle-art-festival-sarasota.jpg",
     "endDate": "2027-01-31"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Flow Fest Ft Lauderdale",
+    "date": "JANUARY 17, 2027, 10 AM TO 8 PM",
+    "headliners": "",
+    "venue": "Esplanade Park, Fort Lauderdale",
+    "categories": [
+      "Wellness",
+      "Yoga",
+      "Festival",
+      "Dance"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://flowfests.com/",
+    "flyerUrl": "https://flowfests.com/",
+    "image": "/events/flyer/1433-flow-fest-ft-lauderdale.jpg",
+    "alt": "Flow Fest Ft Lauderdale poster for January 17 2027 at Riverwalk Esplanade Park in Fort Lauderdale Florida",
+    "imageKey": "event-flyers/1433-flow-fest-ft-lauderdale.jpg",
+    "endDate": "2027-01-17"
   }
 ]
