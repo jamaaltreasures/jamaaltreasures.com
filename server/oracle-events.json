@@ -1880,23 +1880,6 @@
   },
   {
     "section": "NOVEMBER",
-    "title": "Leslie Odom, Jr. The Christmas Tour, Sarasota",
-    "date": "DECEMBER 14, 7 PM",
-    "headliners": "Leslie Odom, Jr.",
-    "venue": "Van Wezel Performing Arts Hall, Sarasota",
-    "categories": [
-      "Music"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://www.ticketmaster.com/leslie-odom,-jr.-tickets/artist/2153882",
-    "flyerUrl": "https://s1.ticketm.net/dam/a/ebc/d8c2a795-9415-4f39-a5c2-944eb30c5ebc_RETINA_PORTRAIT_3_2.jpg",
-    "image": "/events/flyer/613-leslie-odom-jr-christmas-tour-sarasota.jpg",
-    "alt": "Leslie Odom, Jr. portrait for The Christmas Tour in Sarasota",
-    "imageKey": "event-flyers/613-leslie-odom-jr-christmas-tour-sarasota.jpg",
-    "endDate": "2026-12-14"
-  },
-  {
-    "section": "NOVEMBER",
     "title": "Leslie Odom, Jr. The Christmas Tour, West Palm Beach",
     "date": "DECEMBER 15, 7:30 PM",
     "headliners": "Leslie Odom, Jr.",
@@ -5279,24 +5262,6 @@
     "alt": "Key West Food and Wine Festival 2027 poster, Duval Street, Key West",
     "imageKey": "event-flyers/968-key-west-food-and-wine-festival.jpg",
     "endDate": "2027-01-31"
-  },
-  {
-    "section": "NOVEMBER",
-    "title": "Malie Donn Live in Concert, Troopa Traloopa Celebrity Birthday Bash",
-    "date": "DECEMBER 13, 6 PM TO 12 AM",
-    "headliners": "Malie Donn",
-    "venue": "Xperience Live, Orlando",
-    "categories": [
-      "Music",
-      "Nightlife"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://maliedonnorlando.eventbrite.com",
-    "flyerUrl": "https://www.instagram.com/p/DfIx9STxJlp/",
-    "image": "/events/flyer/970-malie-donn-live-in-concert-orlando.jpg",
-    "alt": "Malie Donn Live in Concert flyer, Xperience Live, Orlando",
-    "imageKey": "event-flyers/970-malie-donn-live-in-concert-orlando.jpg",
-    "endDate": "2026-12-14"
   },
   {
     "section": "NOVEMBER",
@@ -12483,25 +12448,6 @@
   },
   {
     "section": "NOVEMBER",
-    "title": "Rick Ross at LIV On Sunday",
-    "date": "DECEMBER 13, 11:30 PM",
-    "headliners": "Rick Ross",
-    "venue": "LIV Nightclub, Miami Beach",
-    "categories": [
-      "Music",
-      "Hip Hop",
-      "Nightlife"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261213/liv-on-sunday/",
-    "flyerUrl": "https://www.instagram.com/p/Dg02i78AbCD/",
-    "image": "/events/flyer/1389-rick-ross-liv-on-sunday-miami-beach.jpg",
-    "alt": "Rick Ross LIV On Sunday flyer for December 13 at LIV Nightclub Miami Beach",
-    "imageKey": "event-flyers/1389-rick-ross-liv-on-sunday-miami-beach.jpg",
-    "endDate": "2026-12-14"
-  },
-  {
-    "section": "NOVEMBER",
     "title": "Widespread Panic, St. Augustine Night One",
     "date": "MARCH 19, 7:30 PM",
     "headliners": "Widespread Panic",
@@ -13710,5 +13656,44 @@
     "alt": "12th Annual Springs Run 7.2K poster for February 6 2027 at First Magnitude Brewing Co in Gainesville",
     "imageKey": "event-flyers/1437-springs-run-7-2k-gainesville.jpg",
     "endDate": "2027-02-06"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "K Wave Festival",
+    "date": "JANUARY 2, 2027, 11 AM TO 9 PM",
+    "headliners": "",
+    "venue": "Town Park at Avalon Park, Orlando",
+    "categories": [
+      "Festival",
+      "Competition",
+      "Culture",
+      "Food"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/k-wave-festival-tickets-2005732676428",
+    "flyerUrl": "https://okccenter.com/events/k-wave-festival",
+    "image": "/events/flyer/1438-k-wave-festival-orlando.jpg",
+    "alt": "K Wave Festival poster for January 2, 2027 in Orlando with K Pop dance contest, random play dance, karaoke and Asian food vendors",
+    "imageKey": "event-flyers/1438-k-wave-festival-orlando.jpg",
+    "endDate": "2027-01-02"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "13th Annual Live Like Jake 5K",
+    "date": "APRIL 24, 2027, 7:30 AM",
+    "headliners": "",
+    "venue": "Downtown Abacoa at the Amphitheater, Jupiter",
+    "categories": [
+      "Wellness",
+      "Community",
+      "Family"
+    ],
+    "detailsLabel": "Register",
+    "detailsUrl": "https://www.bikesignup.com/Race/LiveLikeJake5k/Page-4",
+    "flyerUrl": "https://www.bikesignup.com/Race/LiveLikeJake5k/Page-4",
+    "image": "/events/flyer/1439-live-like-jake-5k-jupiter.jpg",
+    "alt": "13th Annual Live Like Jake 5K poster for April 24, 2027 at Abacoa in Jupiter, Florida",
+    "imageKey": "event-flyers/1439-live-like-jake-5k-jupiter.jpg",
+    "endDate": "2027-04-24"
   }
 ]
