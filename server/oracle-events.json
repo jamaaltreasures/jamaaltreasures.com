@@ -13714,5 +13714,40 @@
     "alt": "11th Annual Kaitlin's Angel Run 5K poster for January 17, 2027 at Abacoa Center in Jupiter, Florida",
     "imageKey": "event-flyers/1440-kaitlins-angel-run-jupiter.jpg",
     "endDate": "2027-01-17"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "20th Annual Souper Fun Sunday",
+    "date": "FEBRUARY 7, 2027, 1 PM TO 3 PM",
+    "headliners": "",
+    "venue": "Saint Francis Catholic Academy, Gainesville",
+    "categories": [
+      "Food",
+      "Competition"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.sfcawolves.org/advancement/souper-fun-sunday",
+    "flyerUrl": "https://www.sfcawolves.org/advancement/souper-fun-sunday",
+    "image": "/events/flyer/1441-20th-annual-souper-fun-sunday.jpg",
+    "alt": "20th Annual Souper Fun Sunday flyer, Saint Francis Catholic Academy, Gainesville",
+    "imageKey": "event-flyers/1441-20th-annual-souper-fun-sunday.jpg",
+    "endDate": "2027-02-07"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "33rd Annual Tampa Pro",
+    "date": "APRIL 2 TO 4, 2027, 9 AM",
+    "headliners": "",
+    "venue": "Skatepark of Tampa, Tampa",
+    "categories": [
+      "Competition"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://skateparkoftampa.com/collections/2027-tampa-pro-tickets",
+    "flyerUrl": "https://www.instagram.com/p/Dg8f5N-hxby/",
+    "image": "/events/flyer/1442-33rd-annual-tampa-pro.jpg",
+    "alt": "33rd Annual Tampa Pro poster, Skatepark of Tampa, Tampa",
+    "imageKey": "event-flyers/1442-33rd-annual-tampa-pro.jpg",
+    "endDate": "2027-04-04"
   }
 ]
