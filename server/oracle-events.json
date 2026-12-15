@@ -13749,5 +13749,45 @@
     "alt": "33rd Annual Tampa Pro poster, Skatepark of Tampa, Tampa",
     "imageKey": "event-flyers/1442-33rd-annual-tampa-pro.jpg",
     "endDate": "2027-04-04"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Big Boogie Live in Concert, Pensacola",
+    "date": "DECEMBER 18, 9:30 PM TO 2:30 AM",
+    "headliners": "Big Boogie, with DJ Ziggy and DJ Trethakid",
+    "venue": "8Fifty Event Center, Pensacola",
+    "categories": [
+      "Music",
+      "Hip Hop",
+      "Nightlife",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/big-boogie-live-in-concert-for-ld-birthday-bash-tickets-2005352944640",
+    "flyerUrl": "https://www.eventbrite.com/e/big-boogie-live-in-concert-for-ld-birthday-bash-tickets-2005352944640",
+    "image": "/events/flyer/1443-big-boogie-live-pensacola.jpg",
+    "alt": "Big Boogie Live in Concert flyer for December 18 in Pensacola",
+    "imageKey": "event-flyers/1443-big-boogie-live-pensacola.jpg",
+    "endDate": "2026-12-19"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "The 6th Gulf Coast Blues Festival Valentine Edition, Pensacola",
+    "date": "FEBRUARY 12 TO 14, 2027",
+    "headliners": "Cupid, Mike Clark, Nephew Jones, West Love, Marcellus The Singer, Lacee, J Wonn, Walter Waiters, Mose Stovall, Myia B, JaLi The Gentleman and King Fred",
+    "venue": "Pensacola Interstate Fairgrounds, Pensacola",
+    "categories": [
+      "Music",
+      "Festival",
+      "R&B",
+      "Soul"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/gulf-coast-blues-fest-valentine-edition-tickets-2004845182911",
+    "flyerUrl": "https://www.eventbrite.com/e/gulf-coast-blues-fest-valentine-edition-tickets-2004845182911",
+    "image": "/events/flyer/1444-gulf-coast-blues-festival-pensacola.jpg",
+    "alt": "The 6th Gulf Coast Blues Festival Valentine Edition flyer for February 12 to 14 2027 in Pensacola",
+    "imageKey": "event-flyers/1444-gulf-coast-blues-festival-pensacola.jpg",
+    "endDate": "2027-02-14"
   }
 ]
