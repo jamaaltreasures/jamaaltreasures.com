@@ -13849,5 +13849,64 @@
     "alt": "Dei V Flavorz Pack Tour poster with Orlando Florida March 26 date",
     "imageKey": "event-flyers/1446-dei-v-flavorz-pack-tour.jpg",
     "endDate": "2027-03-26"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "New Year's Eve 2027 at E11EVEN",
+    "date": "DECEMBER 31, DOORS 8 PM",
+    "headliners": "Live countdown and midnight performance",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Nightlife",
+      "Party",
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/nye-2027-2026-12-31",
+    "flyerUrl": "https://www.11miami.com/events/nye-2027-2026-12-31",
+    "image": "/events/flyer/1447-e11even-new-years-eve-2027.jpg",
+    "alt": "E11EVEN Miami New Year's Eve 2027 event flyer",
+    "imageKey": "event-flyers/1447-e11even-new-years-eve-2027.jpg",
+    "endDate": "2027-01-01"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Afrojack at E11EVEN",
+    "date": "JANUARY 1, 2027, DOORS 8 PM",
+    "headliners": "Afrojack",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife",
+      "Party",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/new-year-s-day-2027-01-01",
+    "flyerUrl": "https://www.11miami.com/events/new-year-s-day-2027-01-01",
+    "image": "/events/flyer/1448-afrojack-at-e11even.jpg",
+    "alt": "Afrojack at E11EVEN Miami event flyer",
+    "imageKey": "event-flyers/1448-afrojack-at-e11even.jpg",
+    "endDate": "2027-01-02"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Miss Orlando Carnival Queen 2027 Pageant",
+    "date": "MAY 15, 2027, 6 PM TO 10 PM",
+    "headliners": "",
+    "venue": "CAP Village at Orlando Fashion Square Mall, Orlando",
+    "categories": [
+      "Caribbean",
+      "Carnival",
+      "Competition",
+      "Pageant"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://eventbrite.com/e/miss-orlando-carnival-queen-2027-pageant-tickets-2005415138664",
+    "flyerUrl": "https://eventbrite.com/e/miss-orlando-carnival-queen-2027-pageant-tickets-2005415138664",
+    "image": "/events/flyer/1449-miss-orlando-carnival-queen-2027-pageant.jpg",
+    "alt": "Orlando Carnival Downtown 40th Anniversary Celebration events flyer with Miss Orlando Carnival Queen Pageant May 15",
+    "imageKey": "event-flyers/1449-miss-orlando-carnival-queen-2027-pageant.jpg",
+    "endDate": "2027-05-15"
   }
 ]
