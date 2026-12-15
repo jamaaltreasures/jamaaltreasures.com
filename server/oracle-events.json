@@ -13789,5 +13789,65 @@
     "alt": "The 6th Gulf Coast Blues Festival Valentine Edition flyer for February 12 to 14 2027 in Pensacola",
     "imageKey": "event-flyers/1444-gulf-coast-blues-festival-pensacola.jpg",
     "endDate": "2027-02-14"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "6th Annual Stomp Out Human Trafficking 5K Race",
+    "date": "APRIL 3, 2027, 8:30 AM",
+    "headliners": "",
+    "venue": "Al Lopez Park, Tampa",
+    "categories": [
+      "Running",
+      "5K",
+      "Wellness",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.stopthemovement.org/stomp-out-human-trafficking",
+    "flyerUrl": "https://www.stopthemovement.org/stomp-out-human-trafficking",
+    "image": "/events/flyer/1445-6th-annual-stomp-out-human-trafficking-5k.jpg",
+    "alt": "6th Annual Stomp Out Human Trafficking 5K Race flyer for April 3 2027 at Al Lopez Park in Tampa",
+    "imageKey": "event-flyers/1445-6th-annual-stomp-out-human-trafficking-5k.jpg",
+    "endDate": "2027-04-03"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Dei V Flavorz Pack Tour, Hollywood",
+    "date": "MARCH 25, 2027, 8 PM",
+    "headliners": "Dei V",
+    "venue": "Hard Rock Live, Hollywood",
+    "categories": [
+      "Music",
+      "Hip Hop",
+      "Latin",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/dei-v-tickets/artist/3026767",
+    "flyerUrl": "https://www.instagram.com/p/Dg8jledycal/",
+    "image": "/events/flyer/1446-dei-v-flavorz-pack-tour.jpg",
+    "alt": "Dei V Flavorz Pack Tour poster with Hollywood Florida March 25 date",
+    "imageKey": "event-flyers/1446-dei-v-flavorz-pack-tour.jpg",
+    "endDate": "2027-03-25"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Dei V Flavorz Pack Tour, Orlando",
+    "date": "MARCH 26, 2027, 8 PM",
+    "headliners": "Dei V",
+    "venue": "Hard Rock Live Orlando, Orlando",
+    "categories": [
+      "Music",
+      "Hip Hop",
+      "Latin",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/dei-v-tickets/artist/3026767",
+    "flyerUrl": "https://www.instagram.com/p/Dg8jledycal/",
+    "image": "/events/flyer/1446-dei-v-flavorz-pack-tour.jpg",
+    "alt": "Dei V Flavorz Pack Tour poster with Orlando Florida March 26 date",
+    "imageKey": "event-flyers/1446-dei-v-flavorz-pack-tour.jpg",
+    "endDate": "2027-03-26"
   }
 ]
