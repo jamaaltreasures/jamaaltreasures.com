@@ -1,5 +1,243 @@
 [
  {
+  "slug": "trans-siberian-orchestra-tampa-december-20-2026",
+  "title": "Trans Siberian Orchestra Brings the Ghosts of Christmas Eve to Tampa on December 20",
+  "excerpt": "Creative Loafing Tampa Bay flagged the return of Trans Siberian Orchestra to Benchmark International Arena on Sunday, December 20, 2026, with shows at 3 PM and 7:30 PM.",
+  "seoDescription": "Trans Siberian Orchestra plays Benchmark International Arena in Tampa on Sunday, December 20, 2026 at 3 PM and 7:30 PM. Here is why this production is worth studying.",
+  "category": "events",
+  "serviceId": "event-coverage",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-15T13:04:00.000Z",
+  "updatedAt": "2026-12-15T13:04:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/trans-siberian-orchestra-tampa-december-20-2026-hero.webp",
+   "alt": "Trans Siberian Orchestra performers silhouetted on stage under an icy blue logo with flames and falling snow behind them",
+   "subject": "Trans Siberian Orchestra stage production artwork, shared by Creative Loafing Tampa Bay",
+   "kind": "photo",
+   "sourceUrl": "https://mcusercontent.com/c1ee180c9f15961b1225c613c/images/d6bb9d30-b6c0-a98c-53be-7abfa9a784ca.png",
+   "credit": "Image: Trans Siberian Orchestra via Creative Loafing Tampa Bay. Story source: Creative Loafing Tampa Bay, December 14, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A Tampa holiday tradition returns",
+    "paragraphs": [
+     "Creative Loafing Tampa Bay sent word on Monday that Trans Siberian Orchestra is bringing The Ghosts of Christmas Eve to Benchmark International Arena in Tampa on Sunday, December 20, 2026. There are two chances to catch it, a 3 PM matinee and a 7:30 PM evening show, which makes it an easy add to a family holiday weekend or a date night downtown.",
+     "If you have never seen this production, the pitch is simple. Soaring rock music, a full orchestra, storytelling, and a light and pyro show that fills an arena. Creative Loafing called it a beloved holiday tradition and an unforgettable blend of rock, visuals and Christmas magic, and for once the marketing copy is underselling it."
+    ]
+   },
+   {
+    "heading": "Why this show fills arenas every year",
+    "paragraphs": [
+     "Plenty of acts tour at Christmas. Very few become the thing families plan December around. Trans Siberian Orchestra built that position by treating the concert as a production, not a set list. The story carries the first half, the hits and the spectacle carry the second, and every cue, from the lasers to the snow, lands on the music like it was rehearsed a thousand times. Because it was.",
+     "There is a business lesson in that for anyone who produces events in Florida. People do not rebook experiences that were merely good. They rebook rituals. A show that families attend together every year, in the same season, with the same sense of occasion, is the strongest position in live entertainment, and this band has held it for decades."
+    ],
+    "bullets": [
+     "Sunday, December 20, 2026 at Benchmark International Arena in Tampa",
+     "Two showtimes, 3 PM and 7:30 PM",
+     "The Ghosts of Christmas Eve production with full orchestra and pyro"
+    ]
+   },
+   {
+    "heading": "What I would study from the seats",
+    "paragraphs": [
+     "I shoot events for a living, so I watch productions like this with two sets of eyes. One set enjoys the show. The other studies how light is used as an instrument. When the whole arena becomes part of the lighting design, the audience stops watching a stage and starts sitting inside the song. That is the standard I hold my own event coverage to. The recap should make people who were not there feel the room, not just see the stage.",
+     "If you produce anything in Tampa Bay, from a gala to a festival, one night in those seats is a masterclass in pacing, cues and giving an audience a moment they will describe to friends for a year. That description is your marketing."
+    ]
+   },
+   {
+    "heading": "My take",
+    "paragraphs": [
+     "December in Tampa Bay is stacked, and it is easy to let the big productions pass while you chase smaller rooms. This one earns the exception. Pick the matinee if you are bringing family, pick the evening show if you want the full night out, and buy before the good sections thin out, because this date sells on tradition alone.",
+     "And if your own holiday event deserves to be remembered like a production instead of a party, that is exactly the work we do. The room, the light, the moment it all lands. Covered properly, your guests relive it all year."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "creative-loafing",
+    "title": "Creative Loafing Tampa Bay newsletter, The Ultimate Christmas Rock Experience Is Coming to Tampa, December 14, 2026",
+    "url": "https://www.cltampa.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "event-coverage",
+   "brand-spot",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Cover my event",
+   "price": 2000,
+   "serviceId": "event-coverage"
+  },
+  "nextClick": {
+   "label": "See what is on the Event Radar",
+   "url": "https://jamaaltreasures.com/events"
+  }
+ },
+ {
+  "slug": "claude-builds-your-phone-home-screen-widgets",
+  "title": "Claude Now Builds Your Phone Home Screen Widgets From a Sentence",
+  "excerpt": "Anthropic rolled out a beta that turns a typed or spoken request into a custom Claude widget on your iPhone or Android home screen, pulling live info from apps you approve.",
+  "seoDescription": "Claude can now build custom home screen widgets from a spoken or typed request, refreshing live data from your apps. Here is how creators and owners should use it.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-15T13:00:00.000Z",
+  "updatedAt": "2026-12-15T13:00:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/claude-builds-your-phone-home-screen-widgets-hero.webp",
+   "alt": "An iPhone home screen showing a Claude meeting prep widget and a retro pickleball scoreboard widget built from a written request",
+   "subject": "Claude custom home screen widgets demo from Anthropic, shared by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2ee95b8a-a7bd-455e-b393-7545c5b673a2/widgetclaude.png?t=1797282527",
+   "credit": "Image: Anthropic via The Rundown AI. Story source: The Rundown AI, December 15, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Ask for the widget, get the widget",
+    "paragraphs": [
+     "The Rundown AI reported on Tuesday that Anthropic rolled out a beta feature that turns a typed or spoken request to Claude into a custom widget on your iPhone or Android home screen. You describe what you want to see, and the widget appears, pulling information from a connected app you approve and updating in the background.",
+     "The examples Anthropic showed tell the story. A meeting prep card with a join button and the key points already pulled. A retro pickleball scoreboard tracking wins and losses. Neither is a template you pick from a list. Both started as a sentence. If the result is not right, you ask Claude to rework it, the same way you would ask for a rewrite."
+    ]
+   },
+   {
+    "heading": "How it behaves day to day",
+    "paragraphs": [
+     "Widgets can call on Claude itself, for example to summarize the key points before a meeting, and each one can draw on one connected app or website that you approve. Claude usually asks permission before a widget can read an app, and finished widgets refresh on their own, typically every 15 minutes to an hour. Android goes a step further, letting you scroll lists and type right inside the widget. The beta is open to Pro, Max and Ultra subscribers."
+    ],
+    "bullets": [
+     "Describe the widget in words and Claude builds it",
+     "Each widget can pull live info from one app you approve",
+     "Widgets refresh themselves every 15 minutes to an hour"
+    ]
+   },
+   {
+    "heading": "What I would put on my home screen",
+    "paragraphs": [
+     "Forget the pickleball scoreboard. Think like an owner. A card that shows today shoot call time, location and the client name before you leave the house. A card that counts down to your next event with the venue and load in time. A card that surfaces the one invoice still unpaid and how many days it has sat there. None of those exist as apps you can download, because they are built from your business, not a template.",
+     "That is the shift worth noticing. Software used to be something you searched for and settled for. Now the smallest, most personal piece of software on your phone can be described into existence in one sentence, and reshaped the same way when your week changes."
+    ]
+   },
+   {
+    "heading": "My take",
+    "paragraphs": [
+     "The Rundown AI put it plainly. Siri upgrades have not impressed anyone, and letting a frontier model hold the keys to your phone feels like the stronger future. For now it is just widgets, and Apple will decide how far this goes on iPhone. But direction matters more than distance here.",
+     "Start with one widget that removes one daily check. Your next booking, your next deadline, your one number that matters this week. If it saves you opening three apps a day, it has already paid for itself, and you will start seeing sentences everywhere you used to see settings menus."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, Anthropic lets Claude build your phone widgets, December 15, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "event-coverage"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "openai-skydive-runs-your-mac-by-voice",
+  "title": "OpenAI Skydive Runs Your Mac by Voice, and the Mouse Should Be Nervous",
+  "excerpt": "The Rundown AI and The Neuron both led with Skydive, a ChatGPT mode that watches your Mac screen live and clicks and types while you talk. Desktop tasks that took 11 minutes now take about 2.",
+  "seoDescription": "OpenAI Skydive lets ChatGPT drive your Mac by voice in real time, cutting desktop tasks from 11 minutes to about 2. Here is what creators should test first.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-15T12:56:00.000Z",
+  "updatedAt": "2026-12-15T12:56:00.000Z",
+  "readingMinutes": 4,
+  "image": {
+   "src": "/assets/editorial/openai-skydive-runs-your-mac-by-voice-hero.webp",
+   "alt": "OpenAI Skydive demo showing a video editing timeline of Mount Fuji footage beside folders of photos and edits, with an Editing video indicator above",
+   "subject": "OpenAI Skydive editing video demo, shared by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/d03bf14e-4e70-4bba-be55-5e711989fb13/Skydive.png?t=1797279233",
+   "credit": "Image: OpenAI via The Rundown AI. Story sources: The Rundown AI and The Neuron, December 15, 2026"
+  },
+  "sections": [
+   {
+    "heading": "You talk, it clicks",
+    "paragraphs": [
+     "Two of the biggest AI newsletters in my inbox led with the same story on Tuesday morning, and that almost never happens by accident. OpenAI launched Skydive, a ChatGPT mode for Mac that turns your voice or a typed request into clicks and keystrokes while you watch. The Rundown AI reported OpenAI calls it reacting 17 times faster than its previous computer use tool.",
+     "The change underneath is the real story. Older computer use tools worked from screenshots. The model looked at a still image, made one move, then asked for another image. Skydive watches a live feed of your whole screen and hears your voice directly, so it can start working before you finish your sentence and adjust while it goes."
+    ]
+   },
+   {
+    "heading": "The numbers, with one honest caveat",
+    "paragraphs": [
+     "In OpenAI testing, desktop tasks that averaged 11 minutes with the old tool now take about 2 minutes, with accuracy holding steady. The Neuron did the math out loud and noted that 11 down to 2 is roughly five times faster on finished jobs, whatever the reaction speed claims say. That kind of honesty is why I read both.",
+     "There are brakes built in. Skydive pauses for your review before sending messages or permanently deleting files, moving your mouse takes control back, and pressing Escape twice stops it. OpenAI says screen video and microphone audio are not saved. It is rolling out to eligible Pro and Business Premium users, with weekly limits of 5, 10 or 25 hours depending on the plan."
+    ],
+    "bullets": [
+     "Skydive watches your screen live instead of taking screenshots",
+     "Average desktop task time fell from 11 minutes to about 2",
+     "It pauses before sends and deletes, and you can grab control back anytime"
+    ]
+   },
+   {
+    "heading": "Why creators should care first",
+    "paragraphs": [
+     "Look at the demo image OpenAI chose. It is not a spreadsheet. It is a video edit, folders of photos, a timeline, an export size being picked. OpenAI also showed Skydive designing in Adobe Illustrator and drawing on screen to teach things like layer masks. The company is aiming this straight at creative work, and Ari Weinstein at OpenAI called it a replacement for your mouse and keyboard. Sam Altman compared it to the move to touchscreens.",
+     "Think about the chores around your actual craft. Sorting a shoot into selects folders. Renaming and backing up cards. Exporting the same recap in three sizes. Building a contact sheet. None of that is taste. All of it eats the hours you should spend on the cut itself. A tool you can direct by voice while your hands stay on the real work changes what one person can finish in a day."
+    ]
+   },
+   {
+    "heading": "My take, and how I would test it",
+    "paragraphs": [
+     "I direct work by voice all day, so I am not neutral here. Talking is faster than clicking, and the gap between having an idea and watching it happen on screen is where momentum dies. Skydive closing that gap is the most interesting interface shift since touch. But faster is not the same as more accurate, and The Neuron is right that a wrong click now lands sooner.",
+     "So audition it like a new intern. Close anything private, hand it a chore you can undo and check at a glance, like sorting a copy of a messy folder, and time the whole thing including your review. If it earns trust on chores, graduate it to exports and file prep. The creators who win with this will be the ones who delegate the clicking and keep the deciding. That line is the whole game."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, OpenAI Skydive previews the future of computer use, December 15, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, You talk, OpenAI new Skydive clicks, December 15, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "event-coverage",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "midnight-bazaar-luma-new-years-eve-st-pete",
   "title": "The Midnight Bazaar at LUMA Brings a Mediterranean New Years Eve to St Pete",
   "excerpt": "Creative Loafing Tampa Bay shared The Midnight Bazaar at LUMA inside SkyBeach Resort, a Mediterranean New Years Eve in St Pete with a chef dinner, DJs, electric violin and live performance.",
