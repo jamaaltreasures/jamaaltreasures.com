@@ -13695,5 +13695,24 @@
     "alt": "13th Annual Live Like Jake 5K poster for April 24, 2027 at Abacoa in Jupiter, Florida",
     "imageKey": "event-flyers/1439-live-like-jake-5k-jupiter.jpg",
     "endDate": "2027-04-24"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "11th Annual Kaitlin's Angel Run",
+    "date": "JANUARY 17, 2027, 7:30 AM",
+    "headliners": "",
+    "venue": "Abacoa Center, Jupiter",
+    "categories": [
+      "Wellness",
+      "Community",
+      "Family"
+    ],
+    "detailsLabel": "Register",
+    "detailsUrl": "https://runscore.runsignup.com/Race/Events/FL/Jupiter/6thAnnualKaitlinsAngelRun",
+    "flyerUrl": "https://pbcpba.org/wp-content/uploads/2026/05/Angel-Run-2027-Flyer.pdf",
+    "image": "/events/flyer/1440-kaitlins-angel-run-jupiter.jpg",
+    "alt": "11th Annual Kaitlin's Angel Run 5K poster for January 17, 2027 at Abacoa Center in Jupiter, Florida",
+    "imageKey": "event-flyers/1440-kaitlins-angel-run-jupiter.jpg",
+    "endDate": "2027-01-17"
   }
 ]
