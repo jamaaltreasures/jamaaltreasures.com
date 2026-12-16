@@ -1,5 +1,244 @@
 [
  {
+  "slug": "dunesday-doomsday-dune-box-office-billion-weekend",
+  "title": "Dunesday Could Turn One Weekend Into a Billion Dollar Event",
+  "excerpt": "Morning Brew reported Avengers Doomsday and Dune Part Three are projected to earn about $1 billion globally in their debut weekend, with theaters running round the clock.",
+  "seoDescription": "Avengers Doomsday and Dune Part Three could earn about $1 billion in one weekend. Here is what creators can learn from the Dunesday event playbook.",
+  "category": "ai-filmmaking",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-16T13:04:00.000Z",
+  "updatedAt": "2026-12-16T13:04:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/dunesday-doomsday-dune-box-office-billion-weekend-hero.webp",
+   "alt": "Timothee Chalamet in Dune Part Three beside a hooded masked character from Avengers Doomsday against a teal and yellow background",
+   "subject": "Dunesday artwork with Dune Part Three and Avengers Doomsday, shared by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/width=1336,format=auto/https://storage.morningbrew.com/image/2026-12-15/image-c71c2323d8ec47675e9334cb7b1581d76c410773-3000x2000-jpg/MBD-Dunesday-1226.jpg",
+   "credit": "Image: Morning Brew, photos Warner Bros Pictures and Walt Disney Pictures. Story source: Morning Brew, December 16, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Two blockbusters, one shared weekend",
+    "paragraphs": [
+     "Morning Brew opened Wednesday with a box office story that sounds like a dare. Avengers Doomsday and Dune Part Three are about to make Barbenheimer look like a student film project. The pair, already nicknamed Dunesday, is projected to earn about $1 billion in its global debut weekend, with previews beginning Thursday.",
+     "The advance numbers explain the confidence. AMC reported $100 million in advance sales for Doomsday and Dune combined, with roughly 250,000 AMC Stubs members buying advance tickets to both films. For comparison, only about 40,000 members bought both Barbie and Oppenheimer tickets during the Barbenheimer run. Audiences are not choosing between these movies. They are treating the double feature as the event itself."
+    ]
+   },
+   {
+    "heading": "Theaters are staffing like it is a festival",
+    "paragraphs": [
+     "Exhibitors are preparing for crowds that do not sleep. AMC and Europe based Odeon have round the clock showtimes available. More than 60 US locations will stay open for at least one 24 hour period, and some theaters will not close at all between Thursday and Sunday.",
+     "The supply chain tells the same story. Theaters are ordering five to ten times the usual amount of candy and popcorn, plus more toilet paper, according to the Wall Street Journal reporting cited by Morning Brew. Domestic box office grosses are up 16 percent year over year through December 13 and may crack $10 billion in a year for the first time since 2019."
+    ],
+    "bullets": [
+     "Projected global debut weekend near $1 billion for the two films combined",
+     "AMC reported $100 million in advance sales and about 250,000 members booked both",
+     "More than 60 US locations plan at least one full 24 hour stretch open"
+    ]
+   },
+   {
+    "heading": "Why this matters beyond Hollywood",
+    "paragraphs": [
+     "This is a lesson in event design. Two studios releasing giant films on the same weekend could have been a collision. Instead the collision became the marketing. Fans gave it a name, planned outfits and double features, and turned a scheduling conflict into a cultural appointment. The product did not change. The frame around it did.",
+     "Creators and event producers can steal that playbook at any scale. Pair two strong offerings instead of spacing them out. Give the moment a name people can repeat. Make participation visible, whether that is a ticket stub, a wristband, or a post from the room. When people feel they are part of a shared weekend rather than a single transaction, they show up earlier, stay longer, and bring friends."
+    ]
+   },
+   {
+    "heading": "My take, and what I would watch",
+    "paragraphs": [
+     "Morning Brew also noted the sequel is already on the calendar. This same weekend in 2027 will pair Avengers Secret Wars with The Lord of the Rings The Hunt for Gollum. Hollywood has learned that the calendar itself can be a franchise. Expect studios to compete for these shared moments the way they once competed to avoid each other.",
+     "If you make video, cover events, or sell anything with a launch date, study Dunesday closely. Watch how much of the conversation is about the experience around the films rather than the films alone. Then ask what your version looks like. A premiere paired with a live conversation. A drop paired with a community night. Two creators releasing on the same day on purpose. Attention is scarce, but shared attention compounds. The billion dollar weekend is proof that when you give people a moment worth naming, they will do a remarkable amount of the marketing for you."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, Love da movies, December 16, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-film",
+   "event-coverage"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "anthropic-eight-ai-agents-per-employee-43000",
+  "title": "Anthropic Runs Eight AI Agents for Every Employee",
+  "excerpt": "The Neuron and The Rundown AI reported Anthropic had about 43,000 Claude agents running at once in October against roughly 5,300 employees, and verification is the new bottleneck.",
+  "seoDescription": "Anthropic runs about eight AI agents per employee, with 43,000 agents at once. Here is what small teams should copy and what to avoid.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-16T13:00:00.000Z",
+  "updatedAt": "2026-12-16T13:00:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/anthropic-eight-ai-agents-per-employee-43000-hero.webp",
+   "alt": "The Neuron illustration of an orange cat holding a clipboard beside five small robots working on laptops, with a sign reading 43,000 AI agents",
+   "subject": "Anthropic 43,000 AI agents illustration from The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6b30376b-b396-4dfe-8010-246e6952bc54/Anthropic_s_43_000_AI_Agents.png?t=1797399550",
+   "credit": "Image: The Neuron. Story sources: The Neuron and The Rundown AI, December 16, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The office where agents outnumber people",
+    "paragraphs": [
+     "Two newsletters in my inbox told the same story on Wednesday morning. The Neuron reported that in October, the most used internal agent platform at Anthropic had approximately 43,000 AI agents running simultaneously, compared with about 5,300 human employees. The Rundown AI put it plainly. Claude agents now outnumber staff 8 to 1.",
+     "The pace behind that number is the real headline. The time Claude agents spend working at Anthropic has climbed 500 times since fall 2025, while human headcount kept growing at its usual pace. The median research employee reached a daily peak of 10 simultaneous agents in October. The top 10 percent of researchers ran more than 50 at once, up from just 7 in March."
+    ]
+   },
+   {
+    "heading": "What agent teams actually change",
+    "paragraphs": [
+     "The Neuron explained the workflow shift. Instead of asking one Claude session to solve an entire research problem, researchers assign different parts to multiple agents. One investigates existing studies. Another analyzes data. Others test conclusions or hunt for errors. Work that would otherwise happen in sequence can happen at the same time.",
+     "In one experiment, a team of 100 agents reached 95 percent of its final performance score around 10 times faster than a team of 10 agents. The Rundown AI added that October agents needed about 3.8 hours to match the entire output of March, and coding agents now land a first code change in about 3 days compared with roughly 16 for a typical new hire in 2025."
+    ],
+    "bullets": [
+     "About 43,000 agents ran at once against roughly 5,300 employees",
+     "The median researcher peaked at 10 simultaneous agents each day",
+     "A team of 100 agents reached near final quality about 10 times faster than a team of 10"
+    ]
+   },
+   {
+    "heading": "The catch is verification",
+    "paragraphs": [
+     "Here is the part every entrepreneur should underline. More agents also create more management work. The Neuron shared one example where an agent team generated over 61,000 permission requests in a single day, then recruited more agents to help handle the paperwork. Anthropic also estimated an engineer would need over 10 workweeks to read everything the agents produced in one workweek.",
+     "That is the new bottleneck. Production is cheap and fast. Judgment is not. Anthropic itself acknowledged that activity metrics likely overstate productivity gains. The number that matters next is verified progress per human hour spent reviewing. Any small business owner who has hired help too fast knows this feeling. Output without review is just a faster way to create cleanup work."
+    ]
+   },
+   {
+    "heading": "My take for creators and small teams",
+    "paragraphs": [
+     "You do not need 43,000 agents. You need the discipline Anthropic is being forced to learn. Managing agents is becoming a core professional skill, and it looks a lot like directing a crew. Define the assignment clearly. Split work that can truly run in parallel. Set a stopping point before anything gets sent, published, or spent. Then review the result against sources you trust.",
+     "Start with one workflow you repeat every week, like research for a video, outreach preparation, or sorting a shoot. Give each agent one job and one deliverable. Require sources and uncertainties in every report. Measure how much verified work you finish per hour of your own review, not how many agents you launched. The winners in this shift will not be the people with the biggest agent count. They will be the people whose taste and verification stay ahead of the machine. That is a skill worth building now, while the teams are still small enough to manage."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, Anthropic now runs eight AI agents per employee, December 16, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, Report Claude agents outnumber staff 8 to 1, December 16, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "business-website",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "google-lyria-4-editable-ai-music-one-instrument",
+  "title": "Google Lyria 4 Lets You Edit One Instrument at a Time",
+  "excerpt": "The Rundown AI reported Google DeepMind released Lyria 4, a music model that can swap one instrument, rewrite one section, or turn a hummed melody into a full track.",
+  "seoDescription": "Google Lyria 4 lets creators edit AI music one instrument at a time and turn a hum into a full track. Here is how filmmakers should test it.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-16T12:56:00.000Z",
+  "updatedAt": "2026-12-16T12:56:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/google-lyria-4-editable-ai-music-one-instrument-hero.webp",
+   "alt": "Google Lyria 4 interface showing guitar input, bass and percussion, and pan flute layers with toggles over a warm orange and yellow background",
+   "subject": "Google Lyria 4 layer controls shared by The Rundown AI",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/31b3ca33-11e7-4620-ac7d-958b4bf0a529/Screenshot_2026-12-15_at_1.33.24_PM.png?t=1797363218",
+   "credit": "Image: Google via The Rundown AI. Story source: The Rundown AI, December 16, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Music you can revise instead of reroll",
+    "paragraphs": [
+     "The Rundown AI led its Wednesday email with a line every creator should sit with. Last week Google gave Nano Banana 3 the power to edit images layer by layer. This week Google is trying to give music a Nano Banana of its own. The model is called Lyria 4, and Google DeepMind is positioning it as an editing tool, not just a song generator.",
+     "That distinction matters. Anyone who has made music with AI knows the slot machine feeling. You get a track that is almost right, then you regenerate and lose the one part you loved. Lyria 4 promises the opposite workflow. Rewrite the lyrics in a single section. Swap out one instrument. Leave everything else exactly where it was."
+    ]
+   },
+   {
+    "heading": "What Lyria 4 can do",
+    "paragraphs": [
+     "According to The Rundown AI, Lyria 4 can switch the style of a whole track, and a cover option swaps the band behind the original singer for a new arrangement. Songs can also start from your own audio. Hum a tune into your phone or record a guitar riff, and the model can build it into a full track as long as five minutes.",
+     "The rollout is broad. Lyria 4 is arriving in the Flow Music app and the developer API, and creators on YouTube Shorts are getting it for custom soundtracks. That last piece is the one to watch. When a tool lands inside the place where short video already gets published, it stops being a novelty and starts becoming part of the default workflow."
+    ],
+    "bullets": [
+     "Edit one instrument or one lyric section without regenerating the whole song",
+     "Turn a hummed melody or a recorded riff into a track up to five minutes long",
+     "Use it in Flow Music, through the API, and for YouTube Shorts soundtracks"
+    ]
+   },
+   {
+    "heading": "Why filmmakers and event shooters should care",
+    "paragraphs": [
+     "Music is where a lot of video projects quietly die. The edit is done, the client loves the cut, and then the soundtrack conversation starts. Library music can feel generic. A licensed track can cost more than the margin on the job. A generated track that almost fits used to mean starting over every time the mood shifted.",
+     "Editable music changes that math. Picture a recap video where the energy is right but the drums fight the dialogue. Or a brand spot where the client wants the same melody with a warmer feel for a second version. If you can pull one layer out, soften another, and keep the structure intact, music becomes something you direct instead of something you gamble on. For creators who shoot events and deliver fast, that control is worth more than raw generation quality."
+    ]
+   },
+   {
+    "heading": "My take, and a simple test",
+    "paragraphs": [
+     "The Rundown AI noted that editing an AI song is already routine for Suno power users, so Google is not first here. What Google brings is distribution. Nano Banana turned photo editing into something everyone did inside Gemini. If Lyria 4 lands the same way through YouTube and Google apps, the breakout moment for AI music may belong to Google even if the idea started elsewhere.",
+     "Here is how I would test it. Take a real project with a real deadline. Hum the melody you hear in your head, build the track, then make three surgical changes. Swap one instrument, shorten one section, and change the style for an alternate cut. Time the whole process and listen with fresh ears the next morning. Also check the rights terms before anything client facing ships, because a great track you cannot legally use is just a demo. The creators who win will treat Lyria 4 like a session musician. Give clear direction, keep the parts that work, and never accept the first take just because it was fast."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, Google gives music its own Nano Banana, December 16, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "ai-music-reels",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "trans-siberian-orchestra-tampa-december-20-2026",
   "title": "Trans Siberian Orchestra Brings the Ghosts of Christmas Eve to Tampa on December 20",
   "excerpt": "Creative Loafing Tampa Bay flagged the return of Trans Siberian Orchestra to Benchmark International Arena on Sunday, December 20, 2026, with shows at 3 PM and 7:30 PM.",
