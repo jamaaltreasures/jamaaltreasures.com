@@ -14065,5 +14065,63 @@
     "alt": "Fort Mose Jazz and Blues Series 2027 official lineup poster",
     "imageKey": "event-flyers/1452-fort-mose-jazz-and-blues-series-2027.jpg",
     "endDate": "2027-02-08"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Alex Ubago Que Pides Tu 25 Aniversario, Miami",
+    "date": "FEBRUARY 12, 2027, 8 PM",
+    "headliners": "Alex Ubago",
+    "venue": "James L. Knight Center, Miami",
+    "categories": [
+      "Latin Pop",
+      "Concert",
+      "Culture"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://jlkc.com/event/alex-ubago/",
+    "flyerUrl": "https://jlkc.com/wp-content/uploads/2026/12/1200x628_ALEX-UBAGO_MIAMI_JLKC.jpg",
+    "image": "/events/flyer/1453-alex-ubago-miami.jpg",
+    "alt": "Alex Ubago Que Pides Tu Miami concert poster",
+    "imageKey": "event-flyers/1453-alex-ubago-miami.jpg",
+    "endDate": "2027-02-12"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "43rd Annual King Mango Strut",
+    "date": "JANUARY 3, 2027, 2 PM TO 6 PM",
+    "headliners": "The Weird Cup 2027 theme with hundreds of costumed Strutters and live music after the parade",
+    "venue": "Commodore Plaza and Main Highway, Miami",
+    "categories": [
+      "Arts",
+      "Festival",
+      "Parade"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://coconutgrovespotlight.com/2026/10/12/the-weird-cup-king-mango-rides-again/",
+    "flyerUrl": "https://www.southfloridasuntimes.com/news-2-1/the-43rd-annual-king-mango-strut-free-satirical-parade-brings-hundreds-of-stutters-to-the-streets-of-coconut-grove-to-skewer-the-years-headlines",
+    "image": "/events/flyer/1454-king-mango-strut.jpg",
+    "alt": "43rd Annual King Mango Strut official poster",
+    "imageKey": "event-flyers/1454-king-mango-strut.jpg",
+    "endDate": "2027-01-03"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Seabreeze Jazz Festival 2027",
+    "date": "APRIL 22 TO 25, 2027, 1 PM TO 10 PM",
+    "headliners": "Candy Dulfer, Kem, Boney James, Brian Culbertson, Nile Rodgers and CHIC, Norman Brown, Maysa, Damien Escobar",
+    "venue": "Aaron Bessant Park Amphitheater, Panama City Beach",
+    "categories": [
+      "Music",
+      "Festival",
+      "Jazz",
+      "R&B"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.seabreezejazzfestival.com/prices.html",
+    "flyerUrl": "https://www.seabreezejazzfestival.com/prices.html",
+    "image": "/events/flyer/1455-seabreeze-jazz-festival-2027.jpg",
+    "alt": "Seabreeze Jazz Festival 2027 official poster",
+    "imageKey": "event-flyers/1455-seabreeze-jazz-festival-2027.jpg",
+    "endDate": "2027-04-25"
   }
 ]
