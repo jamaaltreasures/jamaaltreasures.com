@@ -14055,5 +14055,97 @@
     "alt": "Seabreeze Jazz Festival 2027 official poster",
     "imageKey": "event-flyers/1455-seabreeze-jazz-festival-2027.jpg",
     "endDate": "2027-04-25"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "39th Annual Mustang and Ford Roundup",
+    "date": "FEBRUARY 6, 8 AM TO 2 PM",
+    "headliners": "",
+    "venue": "Historic Downtown Longwood, Longwood",
+    "categories": [
+      "Contests",
+      "Car Show",
+      "Judged Competition"
+    ],
+    "detailsLabel": "Register and Details",
+    "detailsUrl": "https://www.midfloridamustangclub.com/mustang-roundup",
+    "flyerUrl": "https://flacarshows.com/events/event/39th-annual-mustang-ford-roundup/",
+    "image": "/events/flyer/1456-39th-annual-mustang-and-ford-roundup.jpg",
+    "alt": "39th Annual Mustang and Ford Roundup official flyer, Longwood",
+    "imageKey": "event-flyers/1456-39th-annual-mustang-and-ford-roundup.jpg",
+    "endDate": "2027-02-06"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "51st Annual Collier Fair",
+    "date": "MARCH 18 TO 28, 2027",
+    "headliners": "",
+    "venue": "Collier Fairgrounds, Naples",
+    "categories": [
+      "Arts",
+      "Food",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://collierfair.com/",
+    "flyerUrl": "https://collierfair.com/",
+    "image": "/events/flyer/1457-51st-annual-collier-fair.jpg",
+    "alt": "51st Annual Collier Fair official dated theme art, Naples",
+    "imageKey": "event-flyers/1457-51st-annual-collier-fair.jpg",
+    "endDate": "2027-03-28"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Matthew West: Jesus Is King Tour, Jacksonville",
+    "date": "APRIL 15, 7 PM",
+    "headliners": "Matthew West",
+    "venue": "Westside Baptist Church Jacksonville, Jacksonville",
+    "categories": [
+      "Music",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/matthew-west-tickets/artist/955592",
+    "flyerUrl": "https://www.jesusfreakhideout.com/news/2026/10/05.MatthewWestExtendsTheJesusIsKingTourIntoSpringWith18NewDates.asp",
+    "image": "/events/flyer/1458-matthew-west-jesus-is-king-tour.jpg",
+    "alt": "Matthew West Jesus Is King Tour official poster with Jacksonville date",
+    "imageKey": "event-flyers/1458-matthew-west-jesus-is-king-tour.jpg",
+    "endDate": "2027-04-15"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Matthew West: Jesus Is King Tour, Longwood",
+    "date": "APRIL 16, 7 PM",
+    "headliners": "Matthew West",
+    "venue": "Northland Church, Longwood",
+    "categories": [
+      "Music",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/matthew-west-tickets/artist/955592",
+    "flyerUrl": "https://www.jesusfreakhideout.com/news/2026/10/05.MatthewWestExtendsTheJesusIsKingTourIntoSpringWith18NewDates.asp",
+    "image": "/events/flyer/1458-matthew-west-jesus-is-king-tour.jpg",
+    "alt": "Matthew West Jesus Is King Tour official poster with Longwood date",
+    "imageKey": "event-flyers/1458-matthew-west-jesus-is-king-tour.jpg",
+    "endDate": "2027-04-16"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Matthew West: Jesus Is King Tour, Fort Myers",
+    "date": "APRIL 18, 7 PM",
+    "headliners": "Matthew West",
+    "venue": "First Assembly of God, Fort Myers",
+    "categories": [
+      "Music",
+      "Concert"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/matthew-west-tickets/artist/955592",
+    "flyerUrl": "https://www.jesusfreakhideout.com/news/2026/10/05.MatthewWestExtendsTheJesusIsKingTourIntoSpringWith18NewDates.asp",
+    "image": "/events/flyer/1458-matthew-west-jesus-is-king-tour.jpg",
+    "alt": "Matthew West Jesus Is King Tour official poster with Fort Myers date",
+    "imageKey": "event-flyers/1458-matthew-west-jesus-is-king-tour.jpg",
+    "endDate": "2027-04-18"
   }
 ]
