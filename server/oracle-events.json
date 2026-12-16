@@ -13908,5 +13908,45 @@
     "alt": "Orlando Carnival Downtown 40th Anniversary Celebration events flyer with Miss Orlando Carnival Queen Pageant May 15",
     "imageKey": "event-flyers/1449-miss-orlando-carnival-queen-2027-pageant.jpg",
     "endDate": "2027-05-15"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "CAZZU: ADIÓS LATINAJE, Orlando",
+    "date": "MAY 17, 2027, 8 PM",
+    "headliners": "Cazzu",
+    "venue": "Dr. Phillips Center for the Performing Arts, Orlando",
+    "categories": [
+      "Music",
+      "Concert",
+      "Latin"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/artist/2940492",
+    "flyerUrl": "https://news.pollstar.com/2026/12/03/cazzu-returning-to-us-venues-in-2027-with-adios-latinaje-tour/",
+    "image": "/events/flyer/1450-cazzu-adios-latinaje-orlando.jpg",
+    "alt": "Cazzu Adios Latinaje Tour event flyer",
+    "imageKey": "event-flyers/1450-cazzu-adios-latinaje-orlando.jpg",
+    "endDate": "2027-05-17"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Parrish Heritage Festival and Chili Cook Off",
+    "date": "MARCH 6, 2027, 10 AM TO 3 PM",
+    "headliners": "",
+    "venue": "Florida Railroad Museum, Parrish",
+    "categories": [
+      "Festival",
+      "Food",
+      "Competition",
+      "Community",
+      "Family"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://parrishcivicassociation.com/parrish-heritage-day-parade-and-festival/",
+    "flyerUrl": "https://parrishcivicassociation.com/parrish-heritage-day-parade-and-festival/",
+    "image": "/events/flyer/1451-parrish-heritage-festival-and-chili-cook-off.jpg",
+    "alt": "Parrish Heritage Festival and Chili Cook Off March 6 2027 event flyer",
+    "imageKey": "event-flyers/1451-parrish-heritage-festival-and-chili-cook-off.jpg",
+    "endDate": "2027-03-06"
   }
 ]
