@@ -14221,5 +14221,131 @@
     "alt": "106th Annual Lake County Fair official dated poster for April 9 to 18, 2027 in Eustis",
     "imageKey": "event-flyers/1462-lake-county-fair-2027.jpg",
     "endDate": "2027-04-18"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Manatee County Fair",
+    "date": "JANUARY 14 TO 24, 2027",
+    "headliners": "",
+    "venue": "Manatee County Fairgrounds, Palmetto",
+    "categories": [
+      "Food",
+      "Festival",
+      "Arts"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.manateecountyfair.com",
+    "flyerUrl": "https://www.instagram.com/p/Dg-JffNF0_k/",
+    "image": "/events/flyer/1463-manatee-county-fair-2027.jpg",
+    "alt": "Manatee County Fair official dated arts and crafts and recipe contest poster for January 14 to 24, 2027 in Palmetto",
+    "imageKey": "event-flyers/1463-manatee-county-fair-2027.jpg",
+    "endDate": "2027-01-24"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Martin County Fair",
+    "date": "FEBRUARY 12 TO 21, 2027",
+    "headliners": "The Zeppelin Experience, Tom Jackson, Brothers Within, School of Rock Jupiter, Vintage Cowboys, Carl Owens",
+    "venue": "Martin County Fairgrounds, Stuart",
+    "categories": [
+      "Food",
+      "Festival",
+      "Arts",
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.martincountyfair.com/p/tickets",
+    "flyerUrl": "https://www.instagram.com/p/Dg7njYiv_Da/",
+    "image": "/events/flyer/1464-martin-county-fair-2027.jpg",
+    "alt": "Martin County Fair Fairwell to Dixie music festival lineup poster for February 12 to 21, 2027 in Stuart",
+    "imageKey": "event-flyers/1464-martin-county-fair-2027.jpg",
+    "endDate": "2027-02-21"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Charlotte County Fair",
+    "date": "FEBRUARY 5 TO 14, 2027",
+    "headliners": "",
+    "venue": "Charlotte County Fairgrounds, Port Charlotte",
+    "categories": [
+      "Food",
+      "Festival",
+      "Arts"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://thecharlottecountyfair.com/fair-schedule-and-ride-promotions/",
+    "flyerUrl": "https://thecharlottecountyfair.com/wp-content/uploads/ccf-og-whatsapp.jpg",
+    "image": "/events/flyer/1465-charlotte-county-fair.jpg",
+    "alt": "Charlotte County Fair official dated graphic for February 5 to 14, 2027 in Port Charlotte",
+    "imageKey": "event-flyers/1465-charlotte-county-fair.jpg",
+    "endDate": "2027-02-14"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Mdou Moctar Solo Tour, Jacksonville",
+    "date": "FEBRUARY 21, 2027",
+    "headliners": "Mdou Moctar",
+    "venue": "Jack Rabbits, Jacksonville",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.etix.com/ticket/p/87557288/mdoumoctar-soloand-guests-jacksonville-jack-rabbits-live",
+    "flyerUrl": "https://matadorrecords.com/blogs/news/mdou-moctar-winter-2027-solo-u-s-tour",
+    "image": "/events/flyer/1466-mdou-moctar-solo-tour-2027.jpg",
+    "alt": "Mdou Moctar Solo Tour US 2027 poster listing Jack Rabbits Jacksonville on February 21",
+    "imageKey": "event-flyers/1466-mdou-moctar-solo-tour-2027.jpg",
+    "endDate": "2027-02-21"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Mdou Moctar Solo Tour, Orlando",
+    "date": "FEBRUARY 22, 7 PM",
+    "headliners": "Mdou Moctar",
+    "venue": "Will's Pub, Orlando",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketweb.com/event/mdou-moctar-soloin-orlando-wills-pub-tickets/15110353",
+    "flyerUrl": "https://matadorrecords.com/blogs/news/mdou-moctar-winter-2027-solo-u-s-tour",
+    "image": "/events/flyer/1466-mdou-moctar-solo-tour-2027.jpg",
+    "alt": "Mdou Moctar Solo Tour US 2027 poster listing Will's Pub Orlando on February 22",
+    "imageKey": "event-flyers/1466-mdou-moctar-solo-tour-2027.jpg",
+    "endDate": "2027-02-22"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Mdou Moctar Solo Tour, Miami",
+    "date": "FEBRUARY 23, 7 PM",
+    "headliners": "Mdou Moctar",
+    "venue": "Las Rosas, Miami",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketweb.com/event/mdou-moctar-soloin-miami-las-rosas-tickets/15110363",
+    "flyerUrl": "https://matadorrecords.com/blogs/news/mdou-moctar-winter-2027-solo-u-s-tour",
+    "image": "/events/flyer/1466-mdou-moctar-solo-tour-2027.jpg",
+    "alt": "Mdou Moctar Solo Tour US 2027 poster listing Las Rosas Miami on February 23",
+    "imageKey": "event-flyers/1466-mdou-moctar-solo-tour-2027.jpg",
+    "endDate": "2027-02-23"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Mdou Moctar Solo Tour, St. Petersburg",
+    "date": "FEBRUARY 24, 7 PM",
+    "headliners": "Mdou Moctar, Luke Schneider",
+    "venue": "Bayboro Brewing Co., St. Petersburg",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://mdoumoctar27.eventbrite.com/",
+    "flyerUrl": "https://matadorrecords.com/blogs/news/mdou-moctar-winter-2027-solo-u-s-tour",
+    "image": "/events/flyer/1466-mdou-moctar-solo-tour-2027.jpg",
+    "alt": "Mdou Moctar Solo Tour US 2027 poster listing Bayboro Brewing Co. St. Petersburg on February 24",
+    "imageKey": "event-flyers/1466-mdou-moctar-solo-tour-2027.jpg",
+    "endDate": "2027-02-24"
   }
 ]
