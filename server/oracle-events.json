@@ -14635,5 +14635,62 @@
     "alt": "Jess and Joy El Amor de Mexico Miami May 14 2027 event poster",
     "imageKey": "event-flyers/1475-jess-and-joy-el-amor-de-mexico-miami.jpg",
     "endDate": "2027-05-14"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Pututi and Nesty, Miami Beach",
+    "date": "MARCH 6, 8 PM",
+    "headliners": "Dale Pututi, Nesty",
+    "venue": "The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
+    "categories": [
+      "Music",
+      "Concert",
+      "Latin"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/pututi-y-nesty-tickets/artist/4822876",
+    "flyerUrl": "https://www.instagram.com/p/DgQvWcrIWyz/",
+    "image": "/events/flyer/1479-pututi-and-nesty-miami-beach.jpg",
+    "alt": "Pututi and Nesty March 6 Fillmore Miami Beach concert poster",
+    "imageKey": "event-flyers/1479-pututi-and-nesty-miami-beach.jpg",
+    "endDate": "2027-03-06"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Miami TCG Convention 2027",
+    "date": "JANUARY 16 TO 17, 2027",
+    "headliners": "",
+    "venue": "Miami Airport Convention Center, Miami",
+    "categories": [
+      "Arts",
+      "Festival",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.tixr.com/groups/miamitcgconvention/events/miami-tcg-convention-january-16-17-2027-185246",
+    "flyerUrl": "https://www.instagram.com/p/DeuY7b7EbIL/",
+    "image": "/events/flyer/1480-miami-tcg-convention-2027.jpg",
+    "alt": "Miami TCG Convention 2027 guest poster for Doctor Collectible in Miami",
+    "imageKey": "event-flyers/1480-miami-tcg-convention-2027.jpg",
+    "endDate": "2027-01-17"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Holiday Matsuri 2026",
+    "date": "DECEMBER 18 TO 20, 2026",
+    "headliners": "",
+    "venue": "Orange County Convention Center West Concourse, Orlando",
+    "categories": [
+      "Arts",
+      "Festival",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://holidaymatsuri.com/registration",
+    "flyerUrl": "https://www.instagram.com/p/DgP9OILDWLm/",
+    "image": "/events/flyer/1481-holiday-matsuri-2026.jpg",
+    "alt": "Holiday Matsuri 15th celebration December 18 to 20 2026 Orlando poster",
+    "imageKey": "event-flyers/1481-holiday-matsuri-2026.jpg",
+    "endDate": "2026-12-20"
   }
 ]
