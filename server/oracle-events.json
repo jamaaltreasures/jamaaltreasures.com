@@ -14827,5 +14827,24 @@
     "alt": "Boca Bacchanal 2027 Grand Tasting poster April 18 2027 noon to 3 PM at The Addison in Boca Raton",
     "imageKey": "event-flyers/1489-boca-bacchanal-grand-tasting.jpg",
     "endDate": "2027-04-18"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "52nd Annual Greek Fest Fort Myers",
+    "date": "FEBRUARY 19 TO 21, 11 AM TO 11 PM FRIDAY AND SATURDAY, 11 AM TO 7 PM SUNDAY",
+    "headliners": "The Aegean Duo Greek Band",
+    "venue": "Annunciation Greek Orthodox Church, Fort Myers",
+    "categories": [
+      "Food",
+      "Festival",
+      "Music"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://greekfestfortmyers.com/",
+    "flyerUrl": "https://greekfestfortmyers.com/",
+    "image": "/events/flyer/1490-greek-fest-fort-myers.jpg",
+    "alt": "Young Greek dancers in traditional dress at Greek Fest Fort Myers February 19 to 21 2027",
+    "imageKey": "event-flyers/1490-greek-fest-fort-myers.jpg",
+    "endDate": "2027-02-21"
   }
 ]
