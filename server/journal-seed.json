@@ -1,5 +1,257 @@
 [
  {
+  "slug": "orlando-sphere-universal-epic-universe-36-billion",
+  "title": "Orlando Is Getting a Sphere, and Florida Creators Should Watch It",
+  "excerpt": "Morning Brew reported plans for a Sphere venue at Universal Orlando Resort near Epic Universe, with a projected $3.6 billion annual impact and thousands of jobs.",
+  "seoDescription": "A Sphere venue is planned for Universal Orlando near Epic Universe. Here is what the $3.6 billion projection means for Florida creators and events.",
+  "category": "events",
+  "serviceId": "event-coverage",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-17T13:01:00.000Z",
+  "updatedAt": "2026-12-17T13:01:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/orlando-sphere-universal-epic-universe-36-billion-hero.webp",
+   "alt": "Rendering of a glowing Sphere venue showing Earth at sunset beside the Universal Orlando resort skyline",
+   "subject": "Sphere venue rendering for Universal Orlando shared by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/width=1336,format=auto/https://storage.morningbrew.com/image/2026-12-16/image-e170d00cdc889c4b56027b200630d37b187894bb-3213x2142-jpg/MBD-SphereOrlando-1226.jpg",
+   "credit": "Image: Sphere Entertainment and NBCUniversal via Morning Brew. Story source: Morning Brew, December 17, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The orb is coming to central Florida",
+    "paragraphs": [
+     "Morning Brew reported that a round object is coming to Orlando to challenge the Epcot golf ball for orb supremacy in central Florida. Plans call for a new Sphere, similar to the one in Las Vegas, to be built at NBCUniversal and its Universal Orlando Resort in the coming years. Universal and Sphere Entertainment say the venue will bring $3.6 billion annually to the local economy.",
+     "The planned venue would sit adjacent to the Epic Universe theme park. According to Morning Brew, it would feature live music residencies, combat sports, and the popular Wizard of Oz showings that helped make the Las Vegas original famous. That mix matters, because it is not a concert hall with a fancy screen. It is a screen that became the venue, and everything inside it is built around what that screen can do."
+    ]
+   },
+   {
+    "heading": "What is confirmed and what is not",
+    "paragraphs": [
+     "Read the fine print before you book a flight. Morning Brew noted there is no timetable for construction to be completed and contracts have yet to be signed. So this is a plan with serious names attached, not a ribbon cutting with a date on it. Anyone who covers Florida events knows the distance between an announcement and an opening night can swallow years.",
+     "The jobs numbers are still worth writing down. The companies said the venue will create 2,000 jobs during construction and 3,000 more once it is fully operational. Morning Brew also pointed out that Billboard listed the Las Vegas Sphere as the top grossing venue in the world last year, by nearly $40 million over second place Madison Square Garden, which is also owned by James Dolan. Additional Spheres are planned for Abu Dhabi and outside Washington, DC, so Orlando is joining a short list of cities the company believes can carry this format."
+    ],
+    "bullets": [
+     "Planned beside Epic Universe at Universal Orlando Resort",
+     "Projected $3.6 billion in annual local economic impact",
+     "2,000 construction jobs and 3,000 operational jobs promised",
+     "No construction timetable yet and contracts still unsigned"
+    ]
+   },
+   {
+    "heading": "Why creators and event shooters should care now",
+    "paragraphs": [
+     "Here is my read. Every time a venue like this lands in Florida, the whole content economy around it moves. Residencies need announcement films. Combat sports need fight week coverage. Brands want activations that photograph well against a glowing orb. Hotels, restaurants, and promoters within driving distance all start competing for the same visitor, and the ones with strong video usually win the click before the trip is even booked.",
+     "There is also a craft lesson hiding in the Sphere model. The Las Vegas venue did not win because it booked bigger names. It won because the room itself became the spectacle people filmed and shared. That is the direction live events keep moving. The stage is content. The building is content. If your event coverage only documents what happened on stage, you are missing the part the audience actually posts."
+    ]
+   },
+   {
+    "heading": "My take, and what to do while you wait",
+    "paragraphs": [
+     "I cover events across Florida, and Orlando already sits near the top of my radar. A Sphere beside Epic Universe would pull residencies and productions that might otherwise skip the state entirely, and every one of those productions needs local crews, local fixers, and local storytellers who can move fast. The time to build those relationships is before the contracts are signed, not after the first residency sells out.",
+     "So here is the practical move. Watch for the signed contracts and the construction timetable, because those two facts turn a rendering into a market. In the meantime, shoot the venues Florida already has like they matter, build your Orlando reel, and make sure promoters know your name before the orb lights up. When that first show is announced, the creators who get the call will be the ones who were already there."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, Frozen like Elsa, December 17, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "event-coverage",
+   "brand-spot",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Cover my event",
+   "price": 2000,
+   "serviceId": "event-coverage"
+  },
+  "nextClick": {
+   "label": "See what is on the Event Radar",
+   "url": "https://jamaaltreasures.com/events"
+  }
+ },
+ {
+  "slug": "four-states-sue-ai-labs-freeze-high-risk-models",
+  "title": "Four States Sued the AI Labs and Asked a Court to Slow Them Down",
+  "excerpt": "The Rundown AI, The Neuron, and Morning Brew all reported a lawsuit from four states asking a court to freeze high risk AI work until independent monitors call it safe.",
+  "seoDescription": "Four states sued OpenAI, Anthropic, Google, Meta, and others over AI safety. Here is what the case asks for and what creators should watch.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-17T12:57:00.000Z",
+  "updatedAt": "2026-12-17T12:57:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/four-states-sue-ai-labs-freeze-high-risk-models-hero.webp",
+   "alt": "Illustration of a judge gavel hovering over blue AI spark symbols on a pale green background",
+   "subject": "Gavel and AI spark illustration shared by Morning Brew",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/width=1336,format=auto/https://storage.morningbrew.com/image/2026-12-16/image-de01b6200c3bace580900707e886870df7fc0d29-2000x1333-jpg/MBD-StatesBlockingAI-1226.jpg",
+   "credit": "Image: Morning Brew. Story sources: The Rundown AI, The Neuron, and Morning Brew, December 17, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The labs asked for limits, and somebody answered",
+    "paragraphs": [
+     "The Rundown AI opened its Thursday email with a line worth sitting with. What happens when the top leaders in AI keep asking to be regulated? Eventually, somebody answers. Attorneys general from four states, New Mexico, Kentucky, New Hampshire, and Rhode Island, have sued the biggest names in the industry, and all three of the newsletters I read this morning led with some version of the same story.",
+     "Morning Brew listed the defendants. The federal complaint targets Anthropic, OpenAI, Meta, SpaceX, and Google, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai. The companies did not immediately respond to requests for comment. The suit runs 110 pages, and its core claim is blunt. These companies talk about the possibility that AI could destroy the world, then plow ahead anyway."
+    ]
+   },
+   {
+    "heading": "What the states actually want",
+    "paragraphs": [
+     "This is not a fine and it is not a ban on the tools most of us use every day. Kentucky Attorney General Russell Coleman said the target is not the models most Americans use in their searches and chats. The target is high risk AI that could cause or enable major harm, and the states want that work frozen until outside monitors deem it safe.",
+     "Morning Brew summarized the proposed remedy. The attorneys general want independent safety oversight, a pause in training and releasing high risk models until they are guaranteed safe, whistleblower protection, and disclosures of safety incidents. The Rundown AI added a striking detail. The suit wants labs to spend no more than 10 percent of their compute on advancing AI and at least 10 percent on safety, claiming Anthropic puts 70 percent toward research and development, safety included."
+    ],
+    "bullets": [
+     "Four states sued American and Chinese AI labs in federal court",
+     "The ask is a freeze on high risk model work, not a ban on chat tools",
+     "Independent monitors would decide when development can resume",
+     "The suit uses the lab leaders and their own warnings as evidence"
+    ]
+   },
+   {
+    "heading": "The argument that makes this case different",
+    "paragraphs": [
+     "Most lawsuits against tech companies accuse them of hiding a danger. This one accuses the labs of announcing the danger and building anyway. The Rundown AI noted that New Hampshire and its attorney general said the labs are getting what they have said they want, with the suit citing Dario Amodei and his own support for court orders on risky models. Weeks ago Sam Altman proposed a ceiling on AI intelligence, while Amodei called for laws that could halt a training run.",
+     "The states also made a geopolitical argument. The suit claims slowing American labs would slow China too, since Chinese progress builds on American models. The Rundown AI was quick to note the limit of that logic, because an American ruling cannot block releases overseas. That tension will sit at the center of this case. The labs now have to convince a judge that the technology they keep calling dangerous is not dangerous enough to stop."
+    ]
+   },
+   {
+    "heading": "My take for creators and small operators",
+    "paragraphs": [
+     "I build with these tools every day, so I am not cheering for a freeze. But I am paying attention, because regulation is no longer a conference panel topic. It is a court docket. If a judge grants even part of this remedy, release schedules, pricing, and access for the most powerful models could all shift, and the creators who depend on one tool for everything will feel it first.",
+     "The practical move is the same one I give for any platform risk. Keep your workflow portable. Save your prompts, your project files, and your client assets in places you control, and know which second tool you would switch to if your first choice paused tomorrow. The labs spent years warning us this moment was coming. The smart response is not panic. It is a backup plan."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, Four states sue AI labs over safety risks, December 17, 2026",
+    "url": "https://www.therundown.ai"
+   },
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, Frozen like Elsa, December 17, 2026",
+    "url": "https://www.morningbrew.com"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, Google Titanium just handed security teams 100 plus bugs, December 17, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "business-website",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "google-titanium-ai-found-100-zero-days-48-hours",
+  "title": "Google Titanium Found More Than 100 Zero Day Flaws in 48 Hours",
+  "excerpt": "The Neuron reported Google introduced Gemini Titanium, a cybersecurity model that helped researchers find more than 100 zero day vulnerabilities within 48 hours.",
+  "seoDescription": "Google Gemini Titanium found 100 plus zero day flaws in 48 hours and 140 unknown Chrome bugs. Here is what it means for creators with websites and agents.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-17T12:53:00.000Z",
+  "updatedAt": "2026-12-17T12:53:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/google-titanium-ai-found-100-zero-days-48-hours-hero.webp",
+   "alt": "The Neuron graphic with an orange cat holding a magnifying glass beside text about Google AI finding more than 100 zero day flaws in 48 hours",
+   "subject": "Google Titanium zero day graphic shared by The Neuron",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f8b0a8b1-294e-4abd-876e-d2bf5e2898d7/Google_s_AI_Finds_100%2B_Zero-Days.png?t=1797487202",
+   "credit": "Image: The Neuron. Story sources: The Neuron and The Rundown AI, December 17, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A security model with a very loud first week",
+    "paragraphs": [
+     "The Neuron led its Thursday email with a cat, a magnifying glass, and a number that should make every website owner sit up. Google introduced Gemini Titanium, its first dedicated frontier cybersecurity model. Five external researchers and research groups used it to discover and report more than 100 zero day vulnerabilities within 48 hours.",
+     "A zero day flaw is a previously unknown software weakness that may leave defenders no opportunity to prepare a fix before someone can exploit it. The Neuron noted the findings are undergoing responsible disclosure, which gives affected organizations a chance to address them before details go public. The Rundown AI confirmed the launch in its own roundup, describing Titanium as a security focused model with top scores across offensive and defensive cybersecurity tests, available only to vetted groups."
+    ]
+   },
+   {
+    "heading": "The numbers behind the headline",
+    "paragraphs": [
+     "The Chrome result is the one I keep coming back to. According to The Neuron, the Chrome security team discovered 140 previously unknown vulnerabilities with Titanium in the loop, and the model found five times more verified vulnerabilities than competing models in its class. Google and its security operations team reported 85.2 percent accuracy on real customer alert benchmarks and more than 2.3 times the speed of its previous top scoring model.",
+     "On the ExploitBench PLUS cybersecurity benchmark, The Neuron reported Titanium led with a 63.5 percent score, ahead of GPT 6.2 Astra at 40.4 percent and Claude Mythos 5.2 at 36.5 percent. Benchmarks are not the real world, and The Neuron said so plainly. The reported count does not establish how many flaws are critical or how quickly organizations can resolve them. Finding the problems is impressive. Getting them fixed is the harder group project."
+    ],
+    "bullets": [
+     "More than 100 zero day flaws reported within 48 hours",
+     "140 previously unknown Chrome vulnerabilities discovered",
+     "85.2 percent accuracy on real customer alert benchmarks",
+     "Access limited to vetted partners through a restricted program"
+    ]
+   },
+   {
+    "heading": "Who gets access, and why it is restricted",
+    "paragraphs": [
+     "You will not be downloading Titanium this weekend. Google created Fairwind Beacon, a restricted tier of its cybersecurity program for vetted organizations. Approved partners can access Titanium through its API, with access through the automated bug fixing agent CodeMender planned for the coming weeks. The model can investigate vulnerabilities, assess risk, help developers repair the underlying code, investigate suspicious activity across corporate networks, and test the security of other AI systems.",
+     "That restricted rollout tells you everything about the double edge here. A tool that finds flaws this fast is a gift to defenders and a weapon in the wrong hands, so Google is handing it to approved security partners first. The Neuron noted Google now joins Anthropic and OpenAI in the race to build advanced AI for cybersecurity, which means this capability gap will not stay exclusive for long."
+    ]
+   },
+   {
+    "heading": "My take for creators who run real businesses online",
+    "paragraphs": [
+     "Most creators I know treat security as something the platform handles. Your booking page, your store, your client galleries, and now your AI agents all sit on software somebody else wrote, and Titanium just proved that software holds more hidden flaws than anyone had time to find. When discovery gets this fast, the bottleneck moves to repair, and the businesses that patch quickly will be the ones still standing.",
+     "Here is the practical version. Turn on automatic updates everywhere you can. Keep a short list of every plugin, form, and connected app touching your site, and remove the ones you no longer use. Ask whoever maintains your website how fast a critical fix would ship if one landed tomorrow. You do not need a frontier security model to act on this story. You need the habit Titanium is about to force on everyone, which is treating maintenance as part of the business instead of an afterthought."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, Google Titanium just handed security teams 100 plus bugs, December 17, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, Four states sue AI labs over safety risks, December 17, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "business-website",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "dunesday-doomsday-dune-box-office-billion-weekend",
   "title": "Dunesday Could Turn One Weekend Into a Billion Dollar Event",
   "excerpt": "Morning Brew reported Avengers Doomsday and Dune Part Three are projected to earn about $1 billion globally in their debut weekend, with theaters running round the clock.",
