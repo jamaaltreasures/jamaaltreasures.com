@@ -773,23 +773,6 @@
     "endDate": "2027-03-14"
   },
   {
-    "section": "NOVEMBER",
-    "title": "Jodeci: 35th Anniversary Tour of Forever My Lady, Miami Beach",
-    "date": "DECEMBER 16, 8 PM",
-    "headliners": "Jodeci",
-    "venue": "The Fillmore Miami Beach at Jackie Gleason Theater, Miami Beach",
-    "categories": [
-      "Music"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://www.jambase.com/venue/the-fillmore-miami-beach-at-the-jackie-gleason-theater",
-    "flyerUrl": "https://thatgrapejuice.net/2026/09/jodeci-announce-forever-my-lady-35th-anniversary-tour-see-the-dates/",
-    "image": "/events/flyer/424-jodeci-miami-beach.jpg",
-    "alt": "Jodeci 35th Anniversary Tour of Forever My Lady live at The Fillmore Miami Beach on December 16 2026",
-    "imageKey": "event-flyers/424-jodeci-miami-beach.jpg",
-    "endDate": "2026-12-16"
-  },
-  {
     "section": "MAJOR ANNUALS",
     "title": "The Feast: An Evening of Italian Culture and Flavor",
     "date": "JANUARY 21, 7 PM",
@@ -14807,5 +14790,24 @@
     "alt": "Pensacola Mardi Gras Mambo February 4 2027 Pensacola Bay Center poster with DJ Pauly D Trina and Mike Jones",
     "imageKey": "event-flyers/1487-pensacola-mardi-gras-mambo.jpg",
     "endDate": "2027-02-04"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Boundaries Yearning Tour, Tampa",
+    "date": "FEBRUARY 27, 6 PM",
+    "headliners": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+    "venue": "Orpheum Theatre, Tampa",
+    "categories": [
+      "Music",
+      "Concert",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/boundaries-tickets/artist/1696291",
+    "flyerUrl": "https://www.instagram.com/p/DfagtXZTs-v/",
+    "image": "/events/flyer/1488-boundaries-yearning-tour-tampa.jpg",
+    "alt": "Boundaries Yearning The Unbeautiful Art Tour poster with Spite The Callous Daoboys and Your Spirit Dies February 27 2027 Orpheum Tampa",
+    "imageKey": "event-flyers/1488-boundaries-yearning-tour-tampa.jpg",
+    "endDate": "2027-02-27"
   }
 ]
