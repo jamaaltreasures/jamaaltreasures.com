@@ -13769,7 +13769,7 @@
     "section": "NOVEMBER",
     "title": "New Year's Eve 2027 at E11EVEN",
     "date": "DECEMBER 31, DOORS 8 PM",
-    "headliners": "Live countdown and midnight performance",
+    "headliners": "T.I.",
     "venue": "E11EVEN Miami, Miami",
     "categories": [
       "Nightlife",
@@ -14846,5 +14846,59 @@
     "alt": "Young Greek dancers in traditional dress at Greek Fest Fort Myers February 19 to 21 2027",
     "imageKey": "event-flyers/1490-greek-fest-fort-myers.jpg",
     "endDate": "2027-02-21"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "51st Annual IMAGES: A Festival of the Arts",
+    "date": "JANUARY 22 TO 24, FRIDAY 1 PM TO 5 PM, SATURDAY 9 AM TO 5 PM, SUNDAY 10 AM TO 4 PM",
+    "headliners": "More than 250 artists",
+    "venue": "Riverside Drive and Canal Street, New Smyrna Beach",
+    "categories": [
+      "Arts",
+      "Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://imagesartfestival.org/",
+    "flyerUrl": "https://insider.visitnsbfl.com/2027-images-art-festival",
+    "image": "/events/flyer/1491-images-festival-of-the-arts.jpg",
+    "alt": "Visitors browsing artist booths at IMAGES Festival of the Arts in New Smyrna Beach January 22 to 24 2027",
+    "imageKey": "event-flyers/1491-images-festival-of-the-arts.jpg",
+    "endDate": "2027-01-24"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "18th Annual Southwest Florida Wine and Food Fest",
+    "date": "FEBRUARY 5 TO 6, GRAND TASTING SATURDAY 12 PM TO 2:30 PM",
+    "headliners": "Jackson Family Wines",
+    "venue": "Hyatt Regency Coconut Point Resort and Spa, Bonita Springs",
+    "categories": [
+      "Food",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://swflwinefest.org/",
+    "flyerUrl": "https://swflwinefest.org/",
+    "image": "/events/flyer/1492-southwest-florida-wine-and-food-fest.jpg",
+    "alt": "Red wine poured into a glass at Southwest Florida Wine and Food Fest February 5 to 6 2027 in Bonita Springs",
+    "imageKey": "event-flyers/1492-southwest-florida-wine-and-food-fest.jpg",
+    "endDate": "2027-02-06"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "39th Annual Downtown Sarasota Festival of the Arts",
+    "date": "FEBRUARY 13 TO 14, 10 AM TO 5 PM BOTH DAYS",
+    "headliners": "More than 200 fine artists",
+    "venue": "Main Street, Sarasota",
+    "categories": [
+      "Arts",
+      "Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.artfestival.com/calendar/festival",
+    "flyerUrl": "https://www.townchronicle.com/articles/arts-entertainment/award-winning-art-and-craft-festivals-coming-to-sw-florida-this-season/",
+    "image": "/events/flyer/1493-downtown-sarasota-festival-of-the-arts.jpg",
+    "alt": "Artist booths and visitors on Main Street at Downtown Sarasota Festival of the Arts February 13 to 14 2027",
+    "imageKey": "event-flyers/1493-downtown-sarasota-festival-of-the-arts.jpg",
+    "endDate": "2027-02-14"
   }
 ]
