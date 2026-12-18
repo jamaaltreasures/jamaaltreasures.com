@@ -501,23 +501,6 @@
   "endDate": "2026-12-18"
  },
  {
-  "section": "NOVEMBER",
-  "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve, Jacksonville",
-  "date": "DECEMBER 17, 7 PM",
-  "headliners": "Trans-Siberian Orchestra",
-  "venue": "VyStar Veterans Memorial Arena, Jacksonville",
-  "categories": [
-   "Music"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://www.ticketmaster.com/fla-live-arena-boletos-sunrise/venue/107150?page=1",
-  "flyerUrl": "https://bravewords.com/wp-content/uploads/2026/09/tsotourposter926-750x422.jpg",
-  "image": "/events/flyer/351-trans-siberian-orchestra-ghosts-of-christmas-eve.jpg",
-  "alt": "Trans-Siberian Orchestra The Ghosts of Christmas Eve poster",
-  "imageKey": "event-flyers/351-trans-siberian-orchestra-ghosts-of-christmas-eve.jpg",
-  "endDate": "2026-12-17"
- },
- {
   "section": "MAJOR ANNUALS",
   "title": "17th Annual Riverwalk Stone Crab & Seafood Festival",
   "date": "JANUARY 9, 11 AM TO 4 PM",
@@ -2677,23 +2660,6 @@
   "alt": "Braxton Keith photo, FIVE, Jacksonville",
   "imageKey": "event-flyers/702-braxton-keith-told-you-once-tour-jacksonville.jpg",
   "endDate": "2027-02-20"
- },
- {
-  "section": "NOVEMBER",
-  "title": "Matisyahu: Festival of Lights, Orlando",
-  "date": "DECEMBER 17, 7 PM",
-  "headliners": "Matisyahu",
-  "venue": "House of Blues Orlando, Orlando",
-  "categories": [
-   "Music"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://www.ticketmaster.com/artist/950063",
-  "flyerUrl": "https://www.ticketmaster.com/artist/950063",
-  "image": "/events/flyer/703-matisyahu-festival-of-lights-orlando.jpg",
-  "alt": "Matisyahu photo, House of Blues Orlando, Orlando",
-  "imageKey": "event-flyers/703-matisyahu-festival-of-lights-orlando.jpg",
-  "endDate": "2026-12-17"
  },
  {
   "section": "NOVEMBER",
@@ -5446,24 +5412,6 @@
   "alt": "Forbidden Kingdom 2027 lineup poster for Central Florida Fairgrounds in Orlando with Excision, ATLiens and Crankdat",
   "imageKey": "event-flyers/988-forbidden-kingdom-2027.jpg",
   "endDate": "2027-04-25"
- },
- {
-  "section": "NOVEMBER",
-  "title": "Yung Bleu at ZeyZey Miami",
-  "date": "DECEMBER 17, 7 PM",
-  "headliners": "Yung Bleu",
-  "venue": "ZeyZey Miami, Miami",
-  "categories": [
-   "Music",
-   "Nightlife"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://calendar.zeyzeymiami.com/shows/yung-bleu-17-dec",
-  "flyerUrl": "https://www.instagram.com/p/Dfh48MESt0z/",
-  "image": "/events/flyer/989-yung-bleu-zeyzey-miami.jpg",
-  "alt": "Yung Bleu at ZeyZey Miami event flyer",
-  "imageKey": "event-flyers/989-yung-bleu-zeyzey-miami.jpg",
-  "endDate": "2026-12-17"
  },
  {
   "section": "NOVEMBER",
@@ -14333,26 +14281,6 @@
  },
  {
   "section": "NOVEMBER",
-  "title": "Patti LaBelle Live at Dr. Phillips Center",
-  "date": "DECEMBER 17, 8 PM",
-  "headliners": "Patti LaBelle",
-  "venue": "Walt Disney Theater at Dr. Phillips Center, Orlando",
-  "categories": [
-   "Music",
-   "Concert",
-   "R&B",
-   "Soul"
-  ],
-  "detailsLabel": "Get Tickets",
-  "detailsUrl": "https://www.drphillipscenter.org/show/patti-labelle-1dmr",
-  "flyerUrl": "https://www.instagram.com/p/DbLx18BHxVy/",
-  "image": "/events/flyer/1467-patti-labelle-orlando.jpg",
-  "alt": "Patti LaBelle December 17 Walt Disney Theater event poster",
-  "imageKey": "event-flyers/1467-patti-labelle-orlando.jpg",
-  "endDate": "2026-12-17"
- },
- {
-  "section": "NOVEMBER",
   "title": "El Chacal Live in Orlando",
   "date": "JANUARY 2, 7 PM",
   "headliners": "El Chacal",
@@ -15043,5 +14971,75 @@
   "alt": "Health First Florida Marathon Weekend runners wearing finisher medals in Melbourne",
   "imageKey": "event-flyers/1501-health-first-florida-marathon-weekend.jpg",
   "endDate": "2027-02-07"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "THE PLAYERS Championship",
+  "date": "MARCH 9 TO 14",
+  "headliners": "",
+  "venue": "TPC Sawgrass, Ponte Vedra Beach",
+  "categories": [
+   "Festival"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.theplayers.com/tickets",
+  "flyerUrl": "https://www.theplayers.com/tickets",
+  "image": "/events/flyer/1504-the-players-championship.jpg",
+  "alt": "THE PLAYERS Championship at the island green 17th hole at TPC Sawgrass in Ponte Vedra Beach with a full crowd",
+  "imageKey": "event-flyers/1504-the-players-championship.jpg",
+  "endDate": "2027-03-14"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "Arnold Palmer Invitational presented by Mastercard",
+  "date": "MARCH 18 TO 21",
+  "headliners": "",
+  "venue": "Arnold Palmer's Bay Hill Club & Lodge, Orlando",
+  "categories": [
+   "Festival"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://arnoldpalmerinvitational.com/",
+  "flyerUrl": "https://arnoldpalmerinvitational.com/",
+  "image": "/events/flyer/1505-arnold-palmer-invitational.jpg",
+  "alt": "Arnold Palmer Invitational 2027 official art with top golfers over the Bay Hill course in Orlando",
+  "imageKey": "event-flyers/1505-arnold-palmer-invitational.jpg",
+  "endDate": "2027-03-21"
+ },
+ {
+  "section": "MAJOR ANNUALS",
+  "title": "Daytona Beach Half Marathon & 5K",
+  "date": "FEBRUARY 13, 7:15 AM",
+  "headliners": "",
+  "venue": "Daytona International Speedway, Daytona Beach",
+  "categories": [
+   "Wellness"
+  ],
+  "detailsLabel": "Register",
+  "detailsUrl": "https://clashendurance.com/pages/daytonabeachhalf",
+  "flyerUrl": "https://clashendurance.com/pages/daytonabeachhalf",
+  "image": "/events/flyer/1506-daytona-beach-half-marathon-and-5k.jpg",
+  "alt": "Daytona Beach Half Marathon runners on the track at Daytona International Speedway in Daytona Beach",
+  "imageKey": "event-flyers/1506-daytona-beach-half-marathon-and-5k.jpg",
+  "endDate": "2027-02-13"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "VooDoo Burger Bash 2027 presented by EuroBake USA",
+  "date": "MAY 16, 3 PM TO 9 PM",
+  "headliners": "",
+  "venue": "Tabellas at Delaney Creek, Tampa",
+  "categories": [
+   "Food",
+   "Festival",
+   "Competition"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/voodoo-burger-bash-2027-presented-by-eurobake-usa-tickets-1965341462219",
+  "flyerUrl": "https://www.eventbrite.com/e/voodoo-burger-bash-2027-presented-by-eurobake-usa-tickets-1965341462219",
+  "image": "/events/flyer/1507-voodoo-burger-bash-2027.jpg",
+  "alt": "VooDoo Burger Bash 2027 banner with Chef Erik Youngs and a table of competing burgers in Tampa",
+  "imageKey": "event-flyers/1507-voodoo-burger-bash-2027.jpg",
+  "endDate": "2027-05-16"
  }
 ]
