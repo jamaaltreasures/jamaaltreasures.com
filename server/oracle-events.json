@@ -15041,5 +15041,23 @@
   "alt": "VooDoo Burger Bash 2027 banner with Chef Erik Youngs and a table of competing burgers in Tampa",
   "imageKey": "event-flyers/1507-voodoo-burger-bash-2027.jpg",
   "endDate": "2027-05-16"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Wine Walk and Chili Cook Off",
+  "date": "FEBRUARY 20, 10 AM TO 3 PM",
+  "headliners": "",
+  "venue": "Buckingham Farms, Fort Myers",
+  "categories": [
+   "Food",
+   "Competition"
+  ],
+  "detailsLabel": "Event Details",
+  "detailsUrl": "https://thevendordesk.com/chili-cookoff-2027",
+  "flyerUrl": "https://thevendordesk.com/chili-cookoff-2027",
+  "image": "/events/flyer/1508-wine-walk-and-chili-cook-off.jpg",
+  "alt": "Wine Walk and Chili Cook Off flyer for February 20 at Buckingham Farms in Fort Myers",
+  "imageKey": "event-flyers/1508-wine-walk-and-chili-cook-off.jpg",
+  "endDate": "2027-02-20"
  }
 ]
