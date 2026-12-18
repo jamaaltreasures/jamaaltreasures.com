@@ -15134,5 +15134,41 @@
     "alt": "Papa Roach Rise of the Roach Tour 2027 poster with Ice Nine Kills and Ninth Key listing May 15 at MIDFLORIDA Credit Union Amphitheatre in Tampa",
     "imageKey": "event-flyers/1512-papa-roach-tampa.jpg",
     "endDate": "2027-05-15"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Luísa Sonza at SeaWorld Orlando",
+    "date": "MAY 15, 7 PM",
+    "headliners": "Luísa Sonza",
+    "venue": "Bayside Stadium at SeaWorld Orlando, Orlando",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://seaworld.com/orlando/events/concert-series/",
+    "flyerUrl": "https://www.instagram.com/p/Df7nBQ5FxwJ/",
+    "image": "/events/flyer/1077-seaworld-orlando-seven-seas-lineup.jpg",
+    "alt": "Luísa Sonza on the SeaWorld Orlando Seven Seas Food Festival concert series lineup poster",
+    "imageKey": "event-flyers/1077-seaworld-orlando-seven-seas-lineup.jpg",
+    "endDate": "2027-05-15"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Grupo Mania at SeaWorld Orlando",
+    "date": "MAY 16, 7 PM",
+    "headliners": "Grupo Mania",
+    "venue": "Bayside Stadium at SeaWorld Orlando, Orlando",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://seaworld.com/orlando/events/concert-series/",
+    "flyerUrl": "https://www.instagram.com/p/Df7nBQ5FxwJ/",
+    "image": "/events/flyer/1077-seaworld-orlando-seven-seas-lineup.jpg",
+    "alt": "Grupo Mania on the SeaWorld Orlando Seven Seas Food Festival concert series lineup poster",
+    "imageKey": "event-flyers/1077-seaworld-orlando-seven-seas-lineup.jpg",
+    "endDate": "2027-05-16"
   }
 ]
