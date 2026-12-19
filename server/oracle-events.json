@@ -15170,5 +15170,41 @@
     "alt": "Grupo Mania on the SeaWorld Orlando Seven Seas Food Festival concert series lineup poster",
     "imageKey": "event-flyers/1077-seaworld-orlando-seven-seas-lineup.jpg",
     "endDate": "2027-05-16"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Lil Baby at LIV Miami",
+    "date": "DECEMBER 30, 11:30 PM",
+    "headliners": "Lil Baby",
+    "venue": "LIV Nightclub, Miami Beach",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261230/lil-baby/",
+    "flyerUrl": "https://www.livnightclub.com/miami/event/EVE112156200020261230/lil-baby/",
+    "image": "/events/flyer/1513-lil-baby-at-liv-miami.jpg",
+    "alt": "Lil Baby at LIV Miami event flyer",
+    "imageKey": "event-flyers/1513-lil-baby-at-liv-miami.jpg",
+    "endDate": "2026-12-31"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Create With Us: On Tour, Miami",
+    "date": "JANUARY 16, 10 AM TO 5 PM",
+    "headliners": "",
+    "venue": "Wynwood Walls, Miami",
+    "categories": [
+      "Arts",
+      "Community"
+    ],
+    "detailsLabel": "Details",
+    "detailsUrl": "https://shopusa.fujifilm-x.com/create-with-us-on-tour/",
+    "flyerUrl": "https://www.instagram.com/p/Dg-mcnJGvWo/",
+    "image": "/events/flyer/1514-create-with-us-on-tour-miami.jpg",
+    "alt": "Create With Us On Tour poster for the Miami stop on January 16 2027 with a Miami skyline photo",
+    "imageKey": "event-flyers/1514-create-with-us-on-tour-miami.jpg",
+    "endDate": "2027-01-16"
   }
 ]
