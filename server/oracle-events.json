@@ -15118,5 +15118,23 @@
     "alt": "Create With Us On Tour poster for the Miami stop on January 16 2027 with a Miami skyline photo",
     "imageKey": "event-flyers/1514-create-with-us-on-tour-miami.jpg",
     "endDate": "2027-01-16"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Gordo at E11EVEN",
+    "date": "JANUARY 2, 8 PM",
+    "headliners": "Gordo",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/e11even-miami-saturday-night-2027-01-02",
+    "flyerUrl": "https://www.11miami.com/events/e11even-miami-saturday-night-2027-01-02",
+    "image": "/events/flyer/1515-gordo-at-e11even.jpg",
+    "alt": "Gordo at E11EVEN Miami event flyer for Saturday January 2 2027",
+    "imageKey": "event-flyers/1515-gordo-at-e11even.jpg",
+    "endDate": "2027-01-03"
   }
 ]
