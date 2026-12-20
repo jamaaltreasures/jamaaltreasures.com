@@ -15136,5 +15136,73 @@
     "alt": "Gordo at E11EVEN Miami event flyer for Saturday January 2 2027",
     "imageKey": "event-flyers/1515-gordo-at-e11even.jpg",
     "endDate": "2027-01-03"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Miami Open presented by Itaú",
+    "date": "MARCH 14 TO 28",
+    "headliners": "",
+    "venue": "Hard Rock Stadium, Miami Gardens",
+    "categories": [
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.miamiopen.com/tournament/schedule/",
+    "flyerUrl": "https://www.miamiopen.com/",
+    "image": "/events/flyer/1516-miami-open-presented-by-itau.jpg",
+    "alt": "Miami Open presented by Itaú at Hard Rock Stadium in Miami Gardens with tournament banners and outer courts full of fans",
+    "imageKey": "event-flyers/1516-miami-open-presented-by-itau.jpg",
+    "endDate": "2027-03-28"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Valspar Championship",
+    "date": "MAY 3 TO 9",
+    "headliners": "",
+    "venue": "Innisbrook Resort, Palm Harbor",
+    "categories": [
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://valsparchampionship.com/",
+    "flyerUrl": "https://valsparchampionship.com/",
+    "image": "/events/flyer/1517-valspar-championship.jpg",
+    "alt": "Valspar Championship save the date art for May 3 to 9 2027 at Innisbrook Resort over the Copperhead Course",
+    "imageKey": "event-flyers/1517-valspar-championship.jpg",
+    "endDate": "2027-05-09"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "2027 Google Cloud Miami E Prix",
+    "date": "FEBRUARY 20",
+    "headliners": "",
+    "venue": "Miami International Autodrome, Miami Gardens",
+    "categories": [
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.fiaformulae.com/en/miami",
+    "flyerUrl": "https://www.fiaformulae.com/en/miami",
+    "image": "/events/flyer/1518-2027-google-cloud-miami-e-prix.jpg",
+    "alt": "Formula E cars racing under the Miami E Prix gantry at the Miami International Autodrome with a full grandstand",
+    "imageKey": "event-flyers/1518-2027-google-cloud-miami-e-prix.jpg",
+    "endDate": "2027-02-20"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Formula 1 Hard Rock Miami Grand Prix 2027",
+    "date": "APRIL 30 TO MAY 2",
+    "headliners": "",
+    "venue": "Miami International Autodrome, Miami Gardens",
+    "categories": [
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.formula1.com/en/racing/2027/miami",
+    "flyerUrl": "https://f1miamigp.com/",
+    "image": "/events/flyer/1519-formula-1-hard-rock-miami-grand-prix-2027.jpg",
+    "alt": "Formula 1 cars racing at the Miami International Autodrome marina corner with packed grandstands and Hard Rock branding",
+    "imageKey": "event-flyers/1519-formula-1-hard-rock-miami-grand-prix-2027.jpg",
+    "endDate": "2027-05-02"
   }
 ]
