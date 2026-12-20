@@ -14919,5 +14919,43 @@
   "alt": "Formula 1 cars racing at the Miami International Autodrome marina corner with packed grandstands and Hard Rock branding",
   "imageKey": "event-flyers/1519-formula-1-hard-rock-miami-grand-prix-2027.jpg",
   "endDate": "2027-05-02"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Orlando Fire & Flavor Festival",
+  "date": "JANUARY 9, 12 PM TO 9 PM",
+  "headliners": "",
+  "venue": "Festival Park, Orlando",
+  "categories": [
+   "Food",
+   "Festival",
+   "Competition"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/orlando-fire-flavor-festival-tickets-1991726374201",
+  "flyerUrl": "https://www.eventbrite.com/e/orlando-fire-flavor-festival-tickets-1991726374201",
+  "image": "/events/flyer/1520-orlando-fire-and-flavor-festival.jpg",
+  "alt": "Orlando Fire and Flavor Festival flyer for January 9 at Festival Park in Orlando with a spicy pepper mascot and hot sauce vendors",
+  "imageKey": "event-flyers/1520-orlando-fire-and-flavor-festival.jpg",
+  "endDate": "2027-01-09"
+ },
+ {
+  "section": "NOVEMBER",
+  "title": "Daytona Beach Wing Fest",
+  "date": "APRIL 3, 12 PM TO 9 PM",
+  "headliners": "",
+  "venue": "Tanger Outlets Daytona Beach, Daytona Beach",
+  "categories": [
+   "Food",
+   "Festival",
+   "Competition"
+  ],
+  "detailsLabel": "Get Tickets",
+  "detailsUrl": "https://www.eventbrite.com/e/daytona-beach-wing-fest-tickets-2005722795875",
+  "flyerUrl": "https://www.eventbrite.com/e/daytona-beach-wing-fest-tickets-2005722795875",
+  "image": "/events/flyer/1521-daytona-beach-wing-fest.jpg",
+  "alt": "Daytona Beach Wing Fest flyer for April 3 2027 at Tanger Outlets in Daytona Beach with wings and beer art",
+  "imageKey": "event-flyers/1521-daytona-beach-wing-fest.jpg",
+  "endDate": "2027-04-03"
  }
 ]
