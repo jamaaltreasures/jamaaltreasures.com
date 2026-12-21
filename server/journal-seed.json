@@ -1,5 +1,407 @@
 [
  {
+  "slug": "anthropic-claude-opus-blocks-pretraining-research",
+  "title": "Anthropic Will Block the Next Claude Opus From Helping Anyone Build New AI Models",
+  "excerpt": "Anthropic says the next Claude Opus will refuse pretraining research for outside users while its own internal models keep the capability, and the research world is pushing back.",
+  "seoDescription": "Anthropic will block pretraining research on the next Claude Opus and slow public models at AI research. Why it did it, who objected and what it means.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-21T13:14:00.000Z",
+  "updatedAt": "2026-12-21T13:14:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/anthropic-claude-opus-blocks-pretraining-research-hero.webp",
+   "alt": "Benchmark chart from Anthropic showing Claude Fable 5.2 scores with and without its new training restrictions",
+   "subject": "Chart from the Anthropic safeguards post comparing model scores with and without the pretraining research limits",
+   "kind": "photo",
+   "sourceUrl": "https://theloop.techdani.cc/api/media/file/87b71f8af50a4bf6.webp",
+   "credit": "Image: Anthropic, via The Loop. Story sources: The Neuron and Morning Brew, December 21, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The next Opus comes with a locked door",
+    "paragraphs": [
+     "The Neuron and Morning Brew both report the same announcement. Anthropic said on Friday night that the next version of Claude Opus will block outside researchers from using it to study pretraining, the first stage of building a large language model. The block covers pretraining data, tokenizers, model architectures, optimizers and scaling, at every model size.",
+     "Blocked requests will be visible to the user. In the Claude apps, that work falls back automatically to an earlier Claude model, and API developers can opt into the same fallback. Anthropic has also changed how it trains the models it releases, starting with Claude Fable 5.2 in November, so each new public model improves more slowly at AI research itself. The stated goal is to keep released models from advancing substantially beyond Claude Opus 5.5 at that one job."
+    ]
+   },
+   {
+    "heading": "Why Anthropic says it has to slow down",
+    "paragraphs": [
+     "The argument runs through what Anthropic calls compute multipliers, ideas that let a team train a model to the same level with far fewer chips. A medium sized multiplier might halve the chips a training run needs, and multipliers stack. Anthropic argues that if any team can use Claude to find those shortcuts, powerful models could be built faster than safety testing can keep up, including models with no refusals built in.",
+     "The company is putting its own schedule where its argument is. It delayed its next major pretraining run by at least six weeks, it is testing a 14 day waiting period before new frontier models are used on capabilities research, and it says it would rather see waiting periods of 60 to 90 days written into law for every frontier lab. Responsible Scaling Officer Sam McCandlish admitted some legitimate research will be blocked, and sometimes unrelated work too."
+    ],
+    "bullets": [
+     "The block covers pretraining data, tokenizers, architectures, optimizers and scaling",
+     "Blocked work falls back visibly to an earlier Claude model",
+     "Anthropic delayed its own next pretraining run by at least six weeks"
+    ]
+   },
+   {
+    "heading": "The exemption is the controversy",
+    "paragraphs": [
+     "One sentence in the post is doing most of the damage. Anthropic internal research models do not have these limits. McCandlish answers the objection directly, arguing that when its own models find a multiplier, the company can guard the discovery, test what gets built with it and slow down if needed, which it cannot do for anyone else.",
+     "Critics are not buying the framing. The Neuron reports Nvidia questioned the limits and shared Jensen Huang making the case for open AI models, with Elon Musk replying in agreement. Hugging Face chief executive Clement Delangue argued that putting the strongest research tools in fewer hands could make AI less safe. Epic Games chief executive Tim Sweeney compared the move to Apple style restrictions, and researcher Yann LeCun joined calls for users to walk away from Claude in protest."
+    ]
+   },
+   {
+    "heading": "My take for people who build on these models",
+    "paragraphs": [
+     "Strip away the safety language and one business fact remains. The platform you build on can narrow what it helps you do, by policy, overnight, and it can keep the full capability for itself. That does not make Claude a bad tool. It makes dependence on any single model a real risk that belongs in your planning, the same way you would plan around a payment processor changing its rules.",
+     "For creators and small teams, the practical move is simple. Keep your prompts, your files and your workflows portable, know which parts of your business truly need a frontier model, and test a second provider before you need one. Anthropic may be right that AI building AI needs a slower lane. You should still never let one company hold the only key to yours."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "anthropic",
+    "title": "Anthropic, Expanding our safeguards on AI research, December 18, 2026",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 21, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 21, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "chatgpt-live-can-see-while-it-talks",
+  "title": "ChatGPT Live Can Now See While It Talks and That Changes Voice AI",
+  "excerpt": "OpenAI upgraded ChatGPT Live so it can watch your phone camera or shared screen while you talk, follow side conversations and coach you through tasks in real time.",
+  "seoDescription": "ChatGPT Live now watches your camera or screen while it talks with GPT Live 1.2. What the upgrade does, who gets it and what creators should test first.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-21T13:11:00.000Z",
+  "updatedAt": "2026-12-21T13:11:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/chatgpt-live-can-see-while-it-talks-hero.webp",
+   "alt": "Three iPhone screens showing how to open the plus menu and start screen sharing inside ChatGPT Voice",
+   "subject": "iPhone screens showing the steps to share a screen in ChatGPT Voice with GPT Live 1.2",
+   "kind": "photo",
+   "sourceUrl": "https://www.igeeksblog.com/cdn-cgi/image/width=1600%2Cquality=75%2Cformat=auto%2Cfit=scale-down%2Cmetadata=none%2Conerror=redirect/wp-content/uploads/2026/12/chatgpt-voice-screen-sharing-iphone.jpg",
+   "credit": "Image: iGeeksBlog, showing ChatGPT Voice screen sharing on iPhone. Story source: The Neuron, December 20, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Your AI coworker can follow along now",
+    "paragraphs": [
+     "The Neuron reports that OpenAI upgraded ChatGPT Live on Friday so it can follow your phone camera or your shared screen while you talk. ChatGPT could already accept live video inside a voice chat. The new model, GPT Live 1.2, keeps watching and listening while it works, and it is far better at knowing when you are the one talking.",
+     "The numbers show the jump. In OpenAI testing of side conversations and background speech, the new model scored 94 percent, up from 60 percent for the version before it. Paired with GPT 6.3 Astra in a test of whether voice agents resolve customer requests, Live scored 91.3 percent in English and 88.3 percent on the multilingual test. Developers can also tune how quickly it jumps in, so a language student gets time to finish a thought before the coach answers."
+    ]
+   },
+   {
+    "heading": "Watching changes what voice AI is for",
+    "paragraphs": [
+     "A voice that can see is a different tool from a voice that can only hear. The Neuron describes a blind Be My Eyes tester getting live feedback while applying makeup, the same kind of guidance that could walk someone through a visual interface at work. TechRepublic notes the practical list: coaching through furniture assembly or a tire change while watching, reading a foreign street sign, checking exercise form and talking through a form on a shared screen.",
+     "Access is split by plan. Paid plans including Plus, Pro, Business and Enterprise get live video and screen sharing on iOS and Android, and turning the camera on does not burn the voice allowance any faster. Free and Go users get an audio only version called Quip. OpenAI is clear about the limits too. The model may miss quick movements, misread small text or say you finished a step you actually skipped."
+    ],
+    "bullets": [
+     "GPT Live 1.2 scored 94 percent on handling side conversations, up from 60 percent",
+     "Live video and screen sharing are live now for paid plans on iOS and Android",
+     "OpenAI warns the model can miss quick movements and misread small text"
+    ]
+   },
+   {
+    "heading": "My take for creators and small teams",
+    "paragraphs": [
+     "This is the direction every serious AI assistant is heading. The camera turns a chatbot into a second set of eyes on your set, your screen and your workspace. For a creator, that means talking through an edit while the model watches the timeline, or showing it a lighting setup and asking what looks off before the client ever sees a frame.",
+     "Start with low stakes tasks where a mistake costs nothing. Let it read a menu, coach a setup or follow a tutorial with you, and learn where its eyes fail. The teams that learn those limits now will be ready when this becomes the default way clients expect to work with AI, which after this release looks a lot closer than it did last week."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 20, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "techrepublic",
+    "title": "TechRepublic, ChatGPT Live Video Gets a GPT Live 1.2 Upgrade, December 2026",
+    "url": "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/"
+   },
+   {
+    "id": "igeeksblog",
+    "title": "iGeeksBlog, ChatGPT Voice adds live video with GPT Live 1.2, December 21, 2026",
+    "url": "https://www.igeeksblog.com/chatgpt-voice-gpt-live-1-2-live-video/"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "college-sports-caps-22-million-protect-college-sports-act",
+  "title": "College Sports Finally Get a Playbook and the New Law Is Full of Caps",
+  "excerpt": "Congress passed the Protect College Sports Act with a revenue sharing limit near 22 million dollars per school, agent fees capped at 5 percent and a contested cap on international athletes.",
+  "seoDescription": "The Protect College Sports Act caps school pay near 22 million dollars, agent fees at 5 percent and international rosters at 20 percent. What athletes must know.",
+  "category": "brand-growth",
+  "serviceId": "brand-spot",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-21T13:08:00.000Z",
+  "updatedAt": "2026-12-21T13:08:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/college-sports-caps-22-million-protect-college-sports-act-hero.webp",
+   "alt": "A college football trophy presentation on the field with players and coaches gathered around the trophy",
+   "subject": "Trophy presentation at a college football championship game photographed by Jason Mowry",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/fit=scale-down,format=auto,width=3840,height=2561,trim=0;2;0;2/https://storage.morningbrew.com/image/2026-12-21/image-f864af4280c67b8c46fad92f7797d315da986899-8640x5760-jpg/UniversityofCaliforniaLosAngelesvIndianaUniversityBloomington",
+   "credit": "Image: Jason Mowry, ISI Photos via Getty Images, via Morning Brew. Story source: Morning Brew, December 21, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A national rulebook after years of chaos",
+    "paragraphs": [
+     "Morning Brew reports Congress passed the Protect College Sports Act at 1:45 in the morning, a landmark bill that sets concrete national rules for players, coaches and governing bodies across college sports. USA Today reports the Senate approved it by 71 votes to 27. The bill arrives after years of debate and NCAA lobbying, and after the Supreme Court dismantled the old amateur model in 2021.",
+     "Since then the money has moved fast with no single rulebook. States teased their own laws allowing endorsement deals, the NCAA suspended its ban and let players earn from their name, image and likeness, and starting in 2025 schools could pay players directly. Every program was building its own system. This law replaces that patchwork with one national standard."
+    ]
+   },
+   {
+    "heading": "The caps that matter most",
+    "paragraphs": [
+     "Morning Brew sums the bill up in one line. Much like a Lids outlet, it is full of caps. Player pay is limited through revenue sharing of around 22 million dollars per school. Agent fees cannot exceed 5 percent of endorsement deals. Conferences must stay at 22 teams or fewer, investors are banned from starting super leagues, and contract buyouts when a coach leaves are now limited.",
+     "The most contested piece is the cap on international athletes, who can only account for 20 percent of a team. Morning Brew notes almost 40 percent of NCAA Division I mens hockey players are Canadian, so that single rule reshapes some rosters overnight. Labor groups, coaches associations and many Democrats voted no, raising concerns about salary caps, the NCAA exemption from antitrust laws and the bill staying neutral on whether athletes are school employees, though it does not ban unionizing."
+    ],
+    "bullets": [
+     "Revenue sharing sits near 22 million dollars per school",
+     "Agent fees are capped at 5 percent of endorsement deals",
+     "International athletes are capped at 20 percent of a team roster"
+    ]
+   },
+   {
+    "heading": "What this means for athletes building a brand",
+    "paragraphs": [
+     "If you cover sports, recruit athletes or work with college players on content, read this law as a business document. A cap on school pay makes outside endorsement income more important, not less. The athletes who win under a capped system are the ones with their own audience, their own media and deals that do not depend on a school budget line.",
+     "The 5 percent agent fee cap also changes the math on representation, and it rewards athletes who understand their own contracts. President Trump is expected to sign the bill at an upcoming college football playoff game. When he does, the era of improvised college sports money ends, and the era of structured deals begins. Athletes who already create content and own their audience start that era ahead."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 21, 2026",
+    "url": "https://www.morningbrew.com"
+   },
+   {
+    "id": "morning-brew-college",
+    "title": "Morning Brew, College sports finally get a playbook, December 21, 2026",
+    "url": "https://www.morningbrew.com/stories/college-sports-finally-get-a-playbook"
+   },
+   {
+    "id": "usa-today",
+    "title": "USA Today, Protect College Sports Act gives NCAA sweeping new powers, December 20, 2026",
+    "url": "https://www.usatoday.com/story/sports/college/2026/12/20/what-is-protect-college-sports-act-summary-ncaa-transfer-rules-pcsa/93319377007/"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-spot",
+   "creative-direction-session",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Make my brand spot",
+   "price": 1500,
+   "serviceId": "brand-spot"
+  },
+  "nextClick": {
+   "label": "See brand spot pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "traci-quinn-pink-hats-construction-million-dollar",
+  "title": "Traci Quinn Turned a Prison Sentence Into a Million Dollar Construction Company",
+  "excerpt": "The Hustle profiles Traci Quinn, who served three years for transporting cannabis, then built Pink Hats in Chicago from 125,000 dollars in year one to over 1 million dollars by 2025.",
+  "seoDescription": "Traci Quinn built Pink Hats Construction in Chicago after prison, growing from 125,000 dollars to over 1 million and hiring women who need a second chance.",
+  "category": "brand-growth",
+  "serviceId": "brand-spot",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-21T13:05:00.000Z",
+  "updatedAt": "2026-12-21T13:05:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/traci-quinn-pink-hats-construction-million-dollar-hero.webp",
+   "alt": "Traci Quinn stands in her Chicago warehouse beside pallets of hemp batt insulation",
+   "subject": "Pink Hats founder Traci Quinn in her Chicago warehouse with pallets of hemp insulation",
+   "kind": "photo",
+   "sourceUrl": "https://images.squarespace-cdn.com/content/v1/60462e31eae2d67bc944f474/766d49ad-3916-4da1-a090-9d39c2ee2ff0/tempImagexRfhyr.jpg",
+   "credit": "Image: Courtesy of Traci Quinn, via HempBuild Magazine. Story source: The Hustle, December 21, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A second chance, built from the ground up",
+    "paragraphs": [
+     "The Hustle opens with the line her grandmother might have used. When life hands you a prison sentence for cannabis, turn it into a successful business that uses hemp. Traci Quinn spent 20 years as a nurse and, after seeing how cannabis helped some of her patients, launched a business selling medical cannabis.",
+     "In 2016, after legally purchasing cannabis in California, she was arrested, tried and convicted for transporting the drug through Tennessee. She served a three year sentence. The Hustle reports that while serving it, Quinn was inspired to start a construction business dedicated to redeveloping some of Chicagos poorest communities, a plan she carried home with her."
+    ]
+   },
+   {
+    "heading": "Pink Hats by the numbers",
+    "paragraphs": [
+     "After her release in 2020, Quinn took construction courses and founded Pink Hats, with the goal of building and remodeling homes for women exiting prison and foster care. As a Black woman in a male dominated industry, where women make up only 11 percent of the workforce and Black workers just 6.7 percent, she faced discrimination and unscrupulous subcontractors, and kept going with mentors and nonprofits behind her.",
+     "The results are concrete. Pink Hats earned 125,000 dollars in its first year and rose to over 1 million dollars by 2025. Quinn employs her four daughters and six part time women employees, including graduates of Chicago Women in Trades. Chicago gave the company a 250,000 dollar grant to turn offices into skilled trade classrooms for people leaving prison, and Pink Hats won a multimillion dollar contract as part of the citys 5 billion dollar Red Line extension."
+    ],
+    "bullets": [
+     "First year revenue of 125,000 dollars, rising to over 1 million dollars by 2025",
+     "A 250,000 dollar Chicago grant to build trade classrooms for people leaving prison",
+     "A multimillion dollar contract on the 5 billion dollar Red Line extension"
+    ]
+   },
+   {
+    "heading": "The hemp twist and the real lesson",
+    "paragraphs": [
+     "Pink Hats builds with sustainable materials, including insulation made from hemp, the same plant family that sent Quinn to prison. HempBuild Magazine reports her crew renovated a 30 room former convent on Chicagos West Side into a recovery house for women, insulating it with about 50 pallets of HempWool from Hempitecture. Quinn insisted on hemp when bidding the job because she wanted the healthiest possible building for the women who would live there.",
+     "The lesson for any founder is not the irony, it is the structure. Quinn hired the people her mission was about, trained them, won public contracts and let the work itself become the marketing. She did not wait for the construction industry to make room for her. She built a company that makes room for other women, and the revenue followed the mission. That order of operations is worth copying in any trade."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, From the ground up, December 21, 2026",
+    "url": "https://thehustle.co/news/a-second-chance-and-a-thriving-construction-business"
+   },
+   {
+    "id": "hempbuild",
+    "title": "HempBuild Magazine, Chicago Historic Retrofit to Feature HempWool Insulation",
+    "url": "https://www.hempbuildmag.com/home/chicago-retrofit-hempwool"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-spot",
+   "creative-direction-session",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Make my brand spot",
+   "price": 1500,
+   "serviceId": "brand-spot"
+  },
+  "nextClick": {
+   "label": "See brand spot pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "matcha-brand-125k-first-year-zero-ads",
+  "title": "She Made 125,000 Dollars Selling Matcha With Zero Dollars Spent on Ads",
+  "excerpt": "The Hustle Blower spotlights Rosie Goldwasser, who built More Than Matcha from a 700 square foot apartment with 25,000 dollars of savings and no advertising at all.",
+  "seoDescription": "Rosie Goldwasser built More Than Matcha to 125,000 dollars in year one with zero ad spend, then doubled it. The refill model and lessons for small brands.",
+  "category": "brand-growth",
+  "serviceId": "brand-spot",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-21T13:02:00.000Z",
+  "updatedAt": "2026-12-21T13:02:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/matcha-brand-125k-first-year-zero-ads-hero.webp",
+   "alt": "More Than Matcha product photography showing the brands matcha powder and packaging",
+   "subject": "More Than Matcha products photographed for the Entrepreneur Side Hustle Spotlight",
+   "kind": "photo",
+   "sourceUrl": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/11/PRODUCT-IMAGERY-2.png?w=819",
+   "credit": "Image: More Than Matcha, via Entrepreneur. Story source: The Hustle Blower, December 21, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A cafe habit became a pricing gap",
+    "paragraphs": [
+     "The Hustle Blower leads with simple math. A matcha drink costs about 10 dollars at a cafe and roughly 2 dollars to make at home. Rosie Goldwasser was working at PwC when she built a matcha brand out of her 700 square foot apartment. Entrepreneur reports she was tired of being either exhausted or jittery and anxious from coffee, and found matcha gave her calm, focused energy that lasted.",
+     "Finding a powder worth selling took months. Goldwasser researched growing regions, cultivars and harvesting methods, and settled on a four cultivar blend from Japan. She put in 25,000 dollars of her own savings, with no outside funding, and packed every order herself. The brand, More Than Matcha, officially launched in March 2024."
+    ]
+   },
+   {
+    "heading": "Zero ads, real numbers",
+    "paragraphs": [
+     "The first year generated 125,000 dollars in revenue with zero dollars spent on advertising. In the second year the brand more than doubled that revenue, still growing organically, and Goldwasser left her corporate role in March 2026 to run it full time. The brand is now on track for between 400,000 and 500,000 dollars in revenue in 2026, still fully bootstrapped.",
+     "The Blower points at the structure underneath the story. A one time 45 dollar sale can become 432 dollars in annual subscription revenue, because matcha is a daily ritual that runs out on a schedule. Add monthly collectible recipe cards that reward repeat orders and in person matcha bar activations at brand events, and the marketing is the product experience itself."
+    ],
+    "bullets": [
+     "125,000 dollars in first year revenue with zero advertising spend",
+     "Revenue more than doubled in year two, on track for 400,000 to 500,000 dollars in 2026",
+     "Started with 25,000 dollars of savings and no outside funding"
+    ]
+   },
+   {
+    "heading": "The crisis that built the community",
+    "paragraphs": [
+     "The most useful part of the story is the failure. Weeks of teasing went into a new travel collection of single serve matcha sticks. The night before launch, Goldwasser drove to the fulfillment center on a gut feeling and found powder leaking from both ends of the sticks. All 25,000 units were unsellable. She cancelled the launch on launch day.",
+     "Instead of hiding it, she filmed a one take video and told her customers exactly what went wrong. The community rallied, thanking her for refusing to ship a flawed product. My take for small brands is direct. Organic growth is not luck. It is a product people rebuy on a schedule, a founder who shows her face when things break, and a ritual customers want to repeat. Paid ads can rent attention. This brand earned it."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "hustle-blower",
+    "title": "The Hustle Blower newsletter, She made 125k with 0 ads, December 21, 2026",
+    "url": "https://www.thehustle.co"
+   },
+   {
+    "id": "entrepreneur",
+    "title": "Entrepreneur, Side Hustle Spotlight, Rosie Goldwasser of More Than Matcha, November 2026",
+    "url": "https://nationalnewsbrief.com/28-year-olds-side-hustle-hit-125k-in-year-1-more-than-matcha/"
+   }
+  ],
+  "relatedServiceIds": [
+   "brand-spot",
+   "creative-direction-session",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Make my brand spot",
+   "price": 1500,
+   "serviceId": "brand-spot"
+  },
+  "nextClick": {
+   "label": "See brand spot pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "adults-buy-more-toys-than-kids-kidulting-tiktok-shop",
   "title": "Adults Now Buy More Toys Than Kids as Kidulting Reshapes a 46 Billion Dollar Industry",
   "excerpt": "Morning Brew reports childless households drove more than half of toy sales in the first half of 2026, adult toy purchases grew 25 percent, and TikTok Shop became the fourth largest toy retailer in the US.",
