@@ -14940,5 +14940,23 @@
     "alt": "My Chemical Cocktail flyer for the cocktail mix off competition at Emerald Coast Science Center in Fort Walton Beach",
     "imageKey": "event-flyers/1527-my-chemical-cocktail.jpg",
     "endDate": "2027-02-20"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "River Reset: A Dry January Festival",
+    "date": "JANUARY 1 TO 31, 2027",
+    "headliners": "",
+    "venue": "Wekiva Island, Longwood",
+    "categories": [
+      "Wellness",
+      "Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://wekivaisland.com/event/river-reset-dry-january-festival/",
+    "flyerUrl": "https://wekivaisland.com/event/river-reset-dry-january-festival/",
+    "image": "/events/flyer/1528-river-reset-dry-january-festival.jpg",
+    "alt": "River Reset A Dry January Festival flyer for January 1 to 31, 2027 at Wekiva Island in Longwood",
+    "imageKey": "event-flyers/1528-river-reset-dry-january-festival.jpg",
+    "endDate": "2027-01-31"
   }
 ]
