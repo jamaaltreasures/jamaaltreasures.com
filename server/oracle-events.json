@@ -14905,5 +14905,40 @@
     "section": "MAJOR ANNUALS",
     "title": "Bonita Springs Seafood & Music Festival",
     "venue": "28001 Old 41 Road, Bonita Springs"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Rod Stewart, Hollywood Night 2",
+    "date": "MARCH 13, 8 PM",
+    "headliners": "Rod Stewart",
+    "venue": "Hard Rock Live, Hollywood",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://casino.hardrock.com/hollywood/events/rod-stewart",
+    "flyerUrl": "https://casino.hardrock.com/hollywood/newsroom/2026/12/by-popular-demand-second-show-added-for-rod-stewart-at-hard-rock-live-at-seminole-hard-rock-hotel-and-casino-in-hollywood-fla-saturday-march-13-2027-at-8-pm",
+    "image": "/events/flyer/497-rod-stewart-hollywood.jpg",
+    "alt": "Rod Stewart One More Time key art for the second show at Hard Rock Live in Hollywood",
+    "imageKey": "event-flyers/497-rod-stewart-hollywood.jpg",
+    "endDate": "2027-03-13"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "My Chemical Cocktail",
+    "date": "FEBRUARY 20, 6 PM TO 9 PM",
+    "headliners": "",
+    "venue": "Emerald Coast Science Center, Fort Walton Beach",
+    "categories": [
+      "Food",
+      "Competition"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ecscience.org/events-1/my-chemical-cocktail-5",
+    "flyerUrl": "https://www.ecscience.org/events-1/my-chemical-cocktail-5",
+    "image": "/events/flyer/1527-my-chemical-cocktail.jpg",
+    "alt": "My Chemical Cocktail flyer for the cocktail mix off competition at Emerald Coast Science Center in Fort Walton Beach",
+    "imageKey": "event-flyers/1527-my-chemical-cocktail.jpg",
+    "endDate": "2027-02-20"
   }
 ]
