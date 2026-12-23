@@ -1,5 +1,242 @@
 [
  {
+  "slug": "ai-agents-built-language-model-without-training",
+  "title": "200 AI Agents Built a Language Model Without Training It",
+  "excerpt": "Vals AI researcher Geby Jaff gave 200 GPT Ada agents an impossible sounding job. Build a language model, but do not train it. In 73 hours they built one that could do math and recommend movies.",
+  "seoDescription": "200 GPT Ada agents built a working language model in 73 hours without training it. How they did it, where it failed, and what it means for builders.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-23T13:14:00.000Z",
+  "updatedAt": "2026-12-23T13:14:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/ai-agents-built-language-model-without-training-hero.webp",
+   "alt": "The Neuron cover art showing small robots assembling a larger robot beneath the words 200 AI agents built a model without training it",
+   "subject": "The Neuron cover art for the 200 AI agents model story",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/68471afb-0c6b-46b0-93f9-599dc2fb326e/upload_7968a09e419ae146.png?t=1797970513",
+   "credit": "Image: The Neuron, December 23, 2026. Story source: The Neuron, December 23, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The assignment sounded like a trick question",
+    "paragraphs": [
+     "Training is how a language model normally learns. Show it text, let it guess the next word, measure how wrong the guess was, and adjust its internal numbers, called weights, until the guesses improve. Vals AI researcher Geby Jaff asked a team of AI agents to skip all of that. The Neuron reports that Jaff told the agents to build a language model without training it, and without even counting how often words appear together in text.",
+     "What the agents could use was what they already knew. By the end of the experiment, 200 of them were at work, running GPT Ada, a model OpenAI is offering to select companies and researchers through a program called Voyager. Instead of one model learning from data, a small crowd of already capable agents tried to write the knowledge of a model by hand, piece by piece, like a crew building a machine from memory."
+    ]
+   },
+   {
+    "heading": "Each agent took a piece of the machine",
+    "paragraphs": [
+     "The division of labor is the most useful part of this story. Some agents wrote rules to help the model work out who owns what in a word problem. Others built a small calculator directly into the model, so arithmetic did not have to be guessed. One agent spent its time cataloging movies, and by the time another agent checked, the catalog held 6,149 titles sorted by decade and genre.",
+     "That movie catalog sounds like a distraction until you see what it powered. On a test that asked the model to recommend a movie based on other films someone liked, the hand built model went from zero correct answers out of 40 to 38 correct. A lookup table, built patiently by one agent doing one narrow job, became a real capability the finished model could use."
+    ],
+    "bullets": [
+     "200 GPT Ada agents worked on the model at the peak of the experiment",
+     "The experiment ran for 73 hours before Jaff stopped it",
+     "A catalog of 6,149 movies lifted recommendation scores from 0 of 40 to 38 of 40",
+     "The finished model added numbers up to 120 digits long"
+    ]
+   },
+   {
+    "heading": "The results were real, and so were the limits",
+    "paragraphs": [
+     "After 73 hours, Jaff stopped the build and wrote 40 new grade school math problems. The model solved 32 of them. It could add numbers up to 120 digits long, which is a striking result for a system whose weights were written by committee instead of learned from training runs.",
+     "Then comes the honest part, and The Neuron does not hide it. On a separate set of grade school math problems, the same model scored just 28.4 percent. The agents doing the building had themselves been trained, at great expense, so this is not a way to skip training altogether. It is a demonstration that trained agents can assemble smaller, specialized systems by hand, with uneven results that depend heavily on the test you choose."
+    ]
+   },
+   {
+    "heading": "My take for creators and builders",
+    "paragraphs": [
+     "Read this as a workflow story, not a magic story. The win did not come from one brilliant agent. It came from clear roles, narrow jobs, and shared artifacts that other agents could build on, exactly the way a good production crew works. One person catalogs, one person builds the calculator, one person writes the rules, and the editor in chief knows when to stop the clock and test the result.",
+     "That is how I would use agents on a real project today. Give each agent one verifiable job, make it leave behind something the next agent can check, and test the assembled work against fresh problems it has never seen. The 28.4 percent score is the lesson that keeps you honest. A demo that shines on one test can still fall apart on the next, and the builders who admit that early are the ones whose systems survive contact with real clients."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 23, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "gen-z-rejects-ai-content-bain-survey",
+  "title": "Gen Z Is Rejecting AI Content and Creators Should Pay Attention",
+  "excerpt": "A Bain and Company survey found 53 percent of Americans aged 18 to 24 now refuse to engage with AI generated content, up from 43 percent last year. Audiences are not anti tool. They are anti slop.",
+  "seoDescription": "53 percent of young Americans refuse AI generated content in a new Bain survey. What audiences accept, what they punish, and how creators should adapt.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-23T13:11:00.000Z",
+  "updatedAt": "2026-12-23T13:11:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/gen-z-rejects-ai-content-bain-survey-hero.webp",
+   "alt": "Illustration by Nick Iluzada showing a young person turning away from an AI chip and smiling at a camera and a pencil",
+   "subject": "Morning Brew illustration for the Gen Z AI content backlash story by Nick Iluzada",
+   "kind": "photo",
+   "sourceUrl": "https://morningbrew.com/cdn-cgi/image/width=1336,format=auto/https://storage.morningbrew.com/image/2026-12-22/image-282027924e013371cff89f5773c9f3d1d4226d66-3000x2000-png/IMG_8267.png",
+   "credit": "Image: Nick Iluzada for Morning Brew, December 23, 2026. Story source: Morning Brew, December 23, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The youngest audience is drawing the hardest line",
+    "paragraphs": [
+     "Morning Brew led its December 23 issue with a number every creator should sit with. A 2026 year end survey from Bain and Company found that 53 percent of United States respondents between the ages of 18 and 24 refused to engage with AI generated content. That is up from 43 percent last year, a ten point jump in a single year, from the very generation that grew up with these tools closest at hand.",
+     "The refusal is not limited to the young, and it is not limited to one format. The share of all United States respondents who wanted nothing to do with AI generated work rose across every form of media Bain measured, and the numbers are highest exactly where craft matters most to people."
+    ]
+   },
+   {
+    "heading": "What audiences refuse, category by category",
+    "paragraphs": [
+     "Bain found refusal strongest for print and electronic books at 52 percent, followed by music at 46 percent and news at 45 percent. Podcasts drew 40 percent, long form video drew 36 percent, and social text and photos drew 35 percent. The pattern tells its own story. The closer a format sits to personal expression, the less patience audiences have for a machine doing the expressing.",
+     "The survey put the creator penalty in plain terms. On average, 50 percent of United States consumers and 43 percent of United Kingdom consumers penalize creators for using AI in tasks that are viewed as the heart of the production and creation process. In other words, half your potential audience is not just skipping the work. They are marking down the person who made it."
+    ],
+    "bullets": [
+     "53 percent of Americans aged 18 to 24 refuse AI generated content, up from 43 percent",
+     "Refusal runs at 52 percent for books, 46 percent for music and 45 percent for news",
+     "About half of United States consumers penalize creators for AI use at the creative core",
+     "Only 30 percent object to AI help with research, fact checking and production support"
+    ]
+   },
+   {
+    "heading": "There is a clear line, and it is backstage versus onstage",
+    "paragraphs": [
+     "The same survey shows where audiences grant leeway, and the line is consistent. When AI is used for research, fact checking, ideation and production support, only 30 percent of respondents objected. Audiences are far more accepting of a tool that helps a human prepare than of a tool that replaces the human at the moment of creation.",
+     "Bain's advice to media companies follows from that line. Empower creatives to stay away from slop, and be clear about AI use with both employees and consumers. Transparency is part of the product now. Morning Brew summed the mood up in its headline phrase, low key giving slop, which is exactly how a young audience talks about work that feels generated, generic and unlived in."
+    ]
+   },
+   {
+    "heading": "My take for anyone who posts for a living",
+    "paragraphs": [
+     "I use AI tools in my own work, and this survey does not scare me, because it is not a rejection of tools. It is a rejection of fingerprints being wiped off the work. Your face, your voice, your taste and your judgment are the parts an audience follows you for. Outsource the scheduling, the transcription, the research and the rough sorting to the machine. Keep the performance, the opinion and the final call unmistakably yours.",
+     "The practical move is simple. Say what the tool did and what you did, show the real process when you can, and never publish a first draft a model handed you. Audiences in 2027 will assume AI is somewhere in every workflow. The creators who win will be the ones who can prove a person was driving, especially the youngest viewers, who are already voting with their attention."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, December 23, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-film",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "broadway-subscriptions-startups-prioritix",
+  "title": "Broadway Musicals Are Losing Money and Startups Want Subscriptions to Save Them",
+  "excerpt": "Since the pandemic, 52 new Broadway musicals have opened at a cost of about 800 million dollars, and only six turned a profit. A startup called prioriTIX is betting season subscriptions can steady the box office.",
+  "seoDescription": "Only six of 52 new Broadway musicals since the pandemic have been profitable. How prioriTIX and other startups use subscriptions to steady ticket sales.",
+  "category": "events",
+  "serviceId": "event-coverage",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-23T13:08:00.000Z",
+  "updatedAt": "2026-12-23T13:08:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/broadway-subscriptions-startups-prioritix-hero.webp",
+   "alt": "Street signs for Broadway and West 43rd Street in front of theater marquees in New York",
+   "subject": "Broadway and West 43rd Street signs from The Hustle story art",
+   "kind": "photo",
+   "sourceUrl": "https://thehustle.co/hs-fs/hubfs/Daily%20Templates%20-%202026%20Refresh%20(2)%20copy%205-1.png?width=1120&upscale=true&name=Daily%20Templates%20-%202026%20Refresh%20(2)%20copy%205-1.png",
+   "credit": "Image: The Hustle, December 23, 2026. Story source: The Hustle, December 23, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The math of a new musical no longer works",
+    "paragraphs": [
+     "Broadway looks booming from the outside, between hit films and packed houses for familiar titles. The Hustle reports that insiders tell a different story. A new musical can cost 10 million to 20 million dollars to open and 200,000 to 500,000 dollars a week to run, and many close before they earn that money back.",
+     "Since the pandemic, 52 new musicals have opened at a combined cost of about 800 million dollars, and only six have been profitable. Last year only about 10 percent of musicals made money, roughly half the historical average, and only six new musicals opened this past season, half as many as in the previous two years. Every input has climbed at once, from labor for actors, musicians and stagehands to lumber and steel for sets, rent paid to theater owners and fees paid to vendors."
+    ]
+   },
+   {
+    "heading": "Plays are filling seats while musicals slip",
+    "paragraphs": [
+     "Audiences have not stopped coming to the theater. This past season, attendance at plays rose by almost 14 percent, helped by limited runs built around Hollywood names, while attendance at musicals dropped 4.7 percent. The average Broadway ticket cost 131 dollars this past season, with top tickets selling between 300 dollars and more than 1,000 dollars each.",
+     "That leaves producers with a timing problem as much as a demand problem. Fewer theatergoers buy tickets months in advance, so a show can open to strong reviews and still run out of cash before word of mouth does its work. Advance revenue is what keeps a production alive long enough to become a hit."
+    ],
+    "bullets": [
+     "New musicals cost 10 million to 20 million dollars to open",
+     "Only six of 52 post pandemic musicals have turned a profit",
+     "Musical attendance fell 4.7 percent while play attendance rose almost 14 percent",
+     "About 65 percent of Broadway tickets are sold to tourists"
+    ]
+   },
+   {
+    "heading": "prioriTIX brings the season ticket to Broadway",
+    "paragraphs": [
+     "Regional theaters have long relied on subscriptions, the season ticket model that gives a house predictable revenue and a base of seats sold before opening night. Broadway never used that model, in part because about 65 percent of its tickets go to tourists. A startup founded by Nellie Beavers is now testing it. prioriTIX is, per Broadway World reporting cited by The Hustle, the first app to offer monthly Broadway subscriptions.",
+     "Subscribers pick specific shows or curated collections built around a theme, choose a recurring date that suits them, and set seating preferences. prioriTIX then sequences the season to find the best prices for each show and handles the purchasing. Subscriptions run from 89 dollars to 500 dollars a month depending on shows and seats. For audiences, that means stable pricing and no repeated ticket hunt. For productions, it means advance sales that can cover operating costs and prevent an early closing. Other startups are pushing from different angles, including Theatr for last minute tickets and TodayTix for audience discovery, alongside accelerator programs backing theater technology and new work."
+    ]
+   },
+   {
+    "heading": "My take for event producers in Florida and beyond",
+    "paragraphs": [
+     "Strip away the marquees and this is a lesson for anyone who sells a live room. A single ticket sale is a gamble you have to win again every week. A subscription, a season pass or a membership is revenue you can plan a production around, and it turns your best buyers into a base instead of a series of one time transactions.",
+     "Broadway supports more than 114,000 jobs and contributes about 21 billion dollars to the New York economy, so the stakes of getting this right are large. The producers who survive this stretch will be the ones who sell certainty early, package shows together, and give loyal audiences a reason to commit before opening night. That playbook works at every scale, from a Broadway house to a Florida festival building its second year."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 23, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "event-coverage",
+   "photography",
+   "brand-spot"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Cover my event",
+   "price": 2000,
+   "serviceId": "event-coverage"
+  },
+  "nextClick": {
+   "label": "See coverage pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "anthropic-claude-opus-56-sonnet-56-3d-builds",
   "title": "Claude Opus 5.6 and Sonnet 5.6 Can Now Build 3D Objects From a Sentence",
   "excerpt": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with stronger coding, vision and spatial work, a new 3D Builds tool, the same prices and double holiday usage limits.",
