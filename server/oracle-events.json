@@ -15043,5 +15043,77 @@
     "section": "NOVEMBER",
     "title": "for KING + COUNTRY, West Palm Beach",
     "venue": "iTHINK Financial Amphitheatre, West Palm Beach"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "2nd Annual Blue Crabs & R&B Festival",
+    "date": "JANUARY 16, 11 AM TO 6 PM",
+    "headliners": "",
+    "venue": "Lakeland Square Mall, Lakeland",
+    "categories": [
+      "Food",
+      "Music"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.saturdayshoppes.com/event/1-16-27/",
+    "flyerUrl": "https://www.saturdayshoppes.com/event/1-16-27/",
+    "image": "/events/flyer/1532-blue-crabs-and-rnb-festival.jpg",
+    "alt": "2nd Annual Blue Crabs and R&B Festival flyer with the 500 dollar Crab Cookoff on January 16 at Lakeland Square Mall in Lakeland",
+    "imageKey": "event-flyers/1532-blue-crabs-and-rnb-festival.jpg",
+    "endDate": "2027-01-16"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Crab, Conch, & Crawfish Festival",
+    "date": "FEBRUARY 6, 12 PM TO 6 PM",
+    "headliners": "",
+    "venue": "SPC Clearwater, Clearwater",
+    "categories": [
+      "Food",
+      "Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.saturdayshoppes.com/event/2-6-27/",
+    "flyerUrl": "https://www.saturdayshoppes.com/event/2-6-27/",
+    "image": "/events/flyer/1533-crab-conch-and-crawfish-festival.jpg",
+    "alt": "Crab, Conch, and Crawfish Festival flyer on February 6 at SPC Clearwater in Clearwater",
+    "imageKey": "event-flyers/1533-crab-conch-and-crawfish-festival.jpg",
+    "endDate": "2027-02-06"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "February Food Truck Festival, Gainesville",
+    "date": "FEBRUARY 13 TO 14, 12 PM TO 8 PM",
+    "headliners": "",
+    "venue": "Oaks Mall, Gainesville",
+    "categories": [
+      "Food",
+      "Festival"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.saturdayshoppes.com/event/10-10-26/",
+    "flyerUrl": "https://www.saturdayshoppes.com/event/10-10-26/",
+    "image": "/events/flyer/1534-february-food-truck-festival-gainesville.jpg",
+    "alt": "February Food Truck Festival flyer on February 13 and 14 at Oaks Mall in Gainesville",
+    "imageKey": "event-flyers/1534-february-food-truck-festival-gainesville.jpg",
+    "endDate": "2027-02-14"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "R&B and Blue Crab Street Fest",
+    "date": "MARCH 20, 12 PM TO 6 PM",
+    "headliners": "",
+    "venue": "Deuces Park, St. Petersburg",
+    "categories": [
+      "Food",
+      "Music"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.saturdayshoppes.com/event/3-20-27/",
+    "flyerUrl": "https://www.saturdayshoppes.com/event/3-20-27/",
+    "image": "/events/flyer/1535-rnb-and-blue-crab-street-fest.jpg",
+    "alt": "R&B and Blue Crab Street Fest flyer hosted by Jay Riches on March 20 at Deuces Park in St. Petersburg",
+    "imageKey": "event-flyers/1535-rnb-and-blue-crab-street-fest.jpg",
+    "endDate": "2027-03-20"
   }
 ]
