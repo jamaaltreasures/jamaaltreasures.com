@@ -15301,5 +15301,23 @@
     "alt": "DJ Pauly D at DAER Dayclub event flyer",
     "imageKey": "event-flyers/1546-dj-pauly-d-at-daer-dayclub.jpg",
     "endDate": "2027-03-06"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "DJ Diesel at The Ritz Ybor",
+    "date": "FEBRUARY 5, 10 PM TO 2:45 AM",
+    "headliners": "DJ Diesel",
+    "venue": "The Ritz Ybor, Tampa",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.ticketmaster.com/event/0D006473F48D95B5",
+    "flyerUrl": "https://www.theritzybor.com/event/dj-diesel-2027-02-05/",
+    "image": "/events/flyer/1547-dj-diesel-at-the-ritz-ybor.jpg",
+    "alt": "DJ Diesel at The Ritz Ybor event flyer",
+    "imageKey": "event-flyers/1547-dj-diesel-at-the-ritz-ybor.jpg",
+    "endDate": "2027-02-06"
   }
 ]
