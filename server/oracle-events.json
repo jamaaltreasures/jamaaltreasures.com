@@ -15115,5 +15115,137 @@
     "alt": "R&B and Blue Crab Street Fest flyer hosted by Jay Riches on March 20 at Deuces Park in St. Petersburg",
     "imageKey": "event-flyers/1535-rnb-and-blue-crab-street-fest.jpg",
     "endDate": "2027-03-20"
+  },
+  {
+    "alt": "30th Anniversary Downtown Dunedin Art Festival with Craft Marketplace flyer for January 9 and 10 at 271 Main Street in Dunedin",
+    "categories": [
+      "Arts",
+      "Festival"
+    ],
+    "date": "JANUARY 9 TO 10, 10 AM TO 5 PM",
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.eventbrite.com/e/30th-anniversary-downtown-dunedin-art-festival-with-craft-marketplace-tickets-2005155253340",
+    "endDate": "2027-01-10",
+    "flyerUrl": "https://www.eventbrite.com/e/30th-anniversary-downtown-dunedin-art-festival-with-craft-marketplace-tickets-2005155253340",
+    "headliners": "",
+    "image": "/events/flyer/1536-dunedin-art-festival.jpg",
+    "imageKey": "event-flyers/1536-dunedin-art-festival.jpg",
+    "section": "MAJOR ANNUALS",
+    "title": "30th Anniversary Downtown Dunedin Art Festival with Craft Marketplace",
+    "venue": "271 Main Street, Dunedin"
+  },
+  {
+    "alt": "3rd Annual Black Heritage Festival of Pasco flyer for February 6 at Wesley Chapel District Park in Wesley Chapel",
+    "categories": [
+      "Culture",
+      "Festival",
+      "Community"
+    ],
+    "date": "FEBRUARY 6, 11 AM TO 4 PM",
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.eventbrite.com/e/2027-black-heritage-festival-vendor-registration-tickets-2002980105414",
+    "endDate": "2027-02-06",
+    "flyerUrl": "https://www.eventbrite.com/e/2027-black-heritage-festival-vendor-registration-tickets-2002980105414",
+    "headliners": "",
+    "image": "/events/flyer/1537-black-heritage-festival-pasco.jpg",
+    "imageKey": "event-flyers/1537-black-heritage-festival-pasco.jpg",
+    "section": "MAJOR ANNUALS",
+    "title": "3rd Annual Black Heritage Festival of Pasco",
+    "venue": "Wesley Chapel District Park, Wesley Chapel"
+  },
+  {
+    "alt": "SOCA CITY All White Paradise flyer for Friday March 19 in Miami for Miami Soca Weekend",
+    "categories": [
+      "Culture",
+      "Music",
+      "Nightlife"
+    ],
+    "date": "MARCH 19, 5 PM TO 11 PM",
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/soca-city-miami-soca-weekend-tickets-2004804507249",
+    "endDate": "2027-03-19",
+    "flyerUrl": "https://www.eventbrite.com/e/soca-city-miami-soca-weekend-tickets-2004804507249",
+    "headliners": "DJ Sinistar",
+    "image": "/events/flyer/1538-soca-city.jpg",
+    "imageKey": "event-flyers/1538-soca-city.jpg",
+    "section": "NOVEMBER",
+    "title": "SOCA CITY (Miami Soca Weekend)",
+    "venue": "MIAMI, Miami"
+  },
+  {
+    "alt": "BONJOUR the Ultimate Sunrise Fete flyer for Saturday March 20 in Miami for Miami Soca Weekend",
+    "categories": [
+      "Culture",
+      "Music",
+      "Nightlife"
+    ],
+    "date": "MARCH 20, 6 AM TO 12 PM",
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/bonjour-sunrise-fete-miami-soca-weekend-tickets-2004804889392",
+    "endDate": "2027-03-20",
+    "flyerUrl": "https://www.eventbrite.com/e/bonjour-sunrise-fete-miami-soca-weekend-tickets-2004804889392",
+    "headliners": "DJ Sinistar",
+    "image": "/events/flyer/1539-bonjour-sunrise-fete.jpg",
+    "imageKey": "event-flyers/1539-bonjour-sunrise-fete.jpg",
+    "section": "NOVEMBER",
+    "title": "BONJOUR Sunrise Fete (Miami Soca Weekend)",
+    "venue": "MIAMI, Miami"
+  },
+  {
+    "alt": "FLAG FRENZY Islands United flyer for Saturday March 20 in Miami for Miami Soca Weekend",
+    "categories": [
+      "Culture",
+      "Music",
+      "Nightlife"
+    ],
+    "date": "MARCH 20, 5 PM TO 11 PM",
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/flag-frenzy-miami-soca-weekend-tickets-2004815601432",
+    "endDate": "2027-03-20",
+    "flyerUrl": "https://www.eventbrite.com/e/flag-frenzy-miami-soca-weekend-tickets-2004815601432",
+    "headliners": "DJ Sinistar",
+    "image": "/events/flyer/1540-flag-frenzy.jpg",
+    "imageKey": "event-flyers/1540-flag-frenzy.jpg",
+    "section": "NOVEMBER",
+    "title": "FLAG FRENZY (Miami Soca Weekend)",
+    "venue": "MIAMI, Miami"
+  },
+  {
+    "alt": "Paintopia Jouvert flyer for Sunday March 21 in Miami for Miami Soca Weekend",
+    "categories": [
+      "Culture",
+      "Music",
+      "Nightlife"
+    ],
+    "date": "MARCH 21, 6 AM TO 12 PM",
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/paintopia-red-antz-jouvert-miami-soca-weekend-tickets-2004805312658",
+    "endDate": "2027-03-21",
+    "flyerUrl": "https://www.eventbrite.com/e/paintopia-red-antz-jouvert-miami-soca-weekend-tickets-2004805312658",
+    "headliners": "DJ Sinistar",
+    "image": "/events/flyer/1541-paintopia-red-antz-jouvert.jpg",
+    "imageKey": "event-flyers/1541-paintopia-red-antz-jouvert.jpg",
+    "section": "NOVEMBER",
+    "title": "Paintopia Red Antz Jouvert (Miami Soca Weekend)",
+    "venue": "MIAMI, Miami"
+  },
+  {
+    "alt": "ENDLESS JAM flyer for Sunday March 21 in Miami, the Miami Soca Weekend finale",
+    "categories": [
+      "Culture",
+      "Music",
+      "Nightlife"
+    ],
+    "date": "MARCH 21, 8 PM TO 2 AM",
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/endless-jam-miami-soca-wknd-tickets-2004805336730",
+    "endDate": "2027-03-22",
+    "flyerUrl": "https://www.eventbrite.com/e/endless-jam-miami-soca-wknd-tickets-2004805336730",
+    "headliners": "DJ Sinistar",
+    "image": "/events/flyer/1542-endless-jam.jpg",
+    "imageKey": "event-flyers/1542-endless-jam.jpg",
+    "section": "NOVEMBER",
+    "title": "ENDLESS JAM (Miami Soca Wknd)",
+    "venue": "MIAMI, Miami"
   }
 ]
