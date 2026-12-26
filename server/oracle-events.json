@@ -15319,5 +15319,61 @@
     "alt": "Macy Gray and Allen Stone Fort Mose Jazz and Blues Series 2027 official lineup poster",
     "imageKey": "event-flyers/1548-macy-gray-and-allen-stone-fort-mose.jpg",
     "endDate": "2027-02-05"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Tasha Cobbs Leonard at Busch Gardens Tampa Bay",
+    "date": "MAY 22, 7 PM",
+    "headliners": "Tasha Cobbs Leonard",
+    "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://buschgardens.com/tampa/events/concert-series",
+    "flyerUrl": "https://www.instagram.com/p/Df7rPVaF1Zu/",
+    "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "alt": "Tasha Cobbs Leonard on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
+    "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "endDate": "2027-05-22"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Flyleaf with Lacey Sturm at Busch Gardens Tampa Bay",
+    "date": "MAY 23, 6 PM",
+    "headliners": "Flyleaf with Lacey Sturm",
+    "venue": "Festival Field at Busch Gardens Tampa Bay, Tampa",
+    "categories": [
+      "Music",
+      "Festival"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://buschgardens.com/tampa/events/concert-series",
+    "flyerUrl": "https://www.instagram.com/p/Df7rPVaF1Zu/",
+    "image": "/events/flyer/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "alt": "Flyleaf with Lacey Sturm on the Busch Gardens Tampa Bay Food and Wine Music Festival concert series lineup poster",
+    "imageKey": "event-flyers/1083-busch-gardens-tampa-food-wine-lineup.jpg",
+    "endDate": "2027-05-23"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "13th Annual Habitat Ocala Strawberry Festival",
+    "date": "MARCH 6, 9 AM TO 5 PM",
+    "headliners": "",
+    "venue": "McPherson Complex, Ocala",
+    "categories": [
+      "Food",
+      "Music",
+      "Arts",
+      "Community"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://habitatocala.org/strawberry/",
+    "flyerUrl": "https://habitatocala.org/strawberry/",
+    "image": "/events/flyer/1549-habitat-ocala-strawberry-festival.jpg",
+    "alt": "13th Annual Habitat Ocala Strawberry Festival flyer",
+    "imageKey": "event-flyers/1549-habitat-ocala-strawberry-festival.jpg",
+    "endDate": "2027-03-06"
   }
 ]
