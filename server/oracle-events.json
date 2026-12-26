@@ -15375,5 +15375,22 @@
     "alt": "13th Annual Habitat Ocala Strawberry Festival flyer",
     "imageKey": "event-flyers/1549-habitat-ocala-strawberry-festival.jpg",
     "endDate": "2027-03-06"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Charlie Wilson: Florida Strawberry Festival, Plant City",
+    "date": "MARCH 11, 7:30 PM",
+    "headliners": "Charlie Wilson",
+    "venue": "Wish Farms Soundstage, Plant City",
+    "categories": [
+      "Music"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://flstrawberryfestival.com/2027-headline-entertainment/",
+    "flyerUrl": "https://flstrawberryfestival.com/2027-headline-entertainment/",
+    "image": "/events/flyer/1550-charlie-wilson-plant-city.jpg",
+    "alt": "Charlie Wilson portrait used by the Florida Strawberry Festival for his headline concert on Thursday March 11 2027 at Wish Farms Soundstage in Plant City Florida",
+    "imageKey": "event-flyers/1550-charlie-wilson-plant-city.jpg",
+    "endDate": "2027-03-11"
   }
 ]
