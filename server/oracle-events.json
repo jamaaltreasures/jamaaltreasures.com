@@ -13394,26 +13394,6 @@
   },
   {
     "section": "MAJOR ANNUALS",
-    "title": "Chaka Khan: Fort Mose Jazz and Blues Series, St. Augustine",
-    "date": "FEBRUARY 5, 2027, 7 PM",
-    "headliners": "Chaka Khan",
-    "venue": "Fort Mose Historic State Park, St. Augustine",
-    "categories": [
-      "Music",
-      "Concert",
-      "R&B",
-      "Soul"
-    ],
-    "detailsLabel": "Get Tickets",
-    "detailsUrl": "https://discoverfortmose.com/the-lineup-2027/chaka-khan/",
-    "flyerUrl": "https://discoverfortmose.com/wp-content/uploads/2026/12/fort-mose_2027_LINEUP_1080x1350-2-1.jpg",
-    "image": "/events/flyer/1452-fort-mose-jazz-and-blues-series-2027.jpg",
-    "alt": "Fort Mose Jazz and Blues Series 2027 official lineup poster",
-    "imageKey": "event-flyers/1452-fort-mose-jazz-and-blues-series-2027.jpg",
-    "endDate": "2027-02-05"
-  },
-  {
-    "section": "MAJOR ANNUALS",
     "title": "G. Love and Robert Randolph: Fort Mose Jazz and Blues Series, St. Augustine",
     "date": "FEBRUARY 6, 2027, 7 PM",
     "headliners": "G. Love, Robert Randolph",
@@ -15319,5 +15299,25 @@
     "alt": "DJ Diesel at The Ritz Ybor event flyer",
     "imageKey": "event-flyers/1547-dj-diesel-at-the-ritz-ybor.jpg",
     "endDate": "2027-02-06"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "Macy Gray and Allen Stone: Fort Mose Jazz and Blues Series, St. Augustine",
+    "date": "FEBRUARY 5, 2027, 7 PM",
+    "headliners": "Macy Gray, Allen Stone",
+    "venue": "Fort Mose Historic State Park, St. Augustine",
+    "categories": [
+      "Music",
+      "Concert",
+      "R&B",
+      "Soul"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://discoverfortmose.com/the-lineup-2027/macy-gray-and-allen-stone/",
+    "flyerUrl": "https://discoverfortmose.com/wp-content/uploads/2026/12/fort-mose_2027_LINEUP_1080x1080_V3.jpg",
+    "image": "/events/flyer/1548-macy-gray-and-allen-stone-fort-mose.jpg",
+    "alt": "Macy Gray and Allen Stone Fort Mose Jazz and Blues Series 2027 official lineup poster",
+    "imageKey": "event-flyers/1548-macy-gray-and-allen-stone-fort-mose.jpg",
+    "endDate": "2027-02-05"
   }
 ]
