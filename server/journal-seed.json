@@ -1,5 +1,161 @@
 [
  {
+  "slug": "jensen-huang-nvidia-business-story-of-the-year",
+  "title": "Jensen Huang Was Voted Business Story of the Year After Losing and Regaining Nvidia in Eleven Days",
+  "excerpt": "Morning Brew readers voted Jensen Huang the business story of 2026. The Nvidia chief resigned in November under scandal pressure and returned eleven days later.",
+  "seoDescription": "Morning Brew readers voted Jensen Huang the business story of 2026 after his Nvidia resignation and return eleven days later. The founder lesson inside it.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-26T13:11:00.000Z",
+  "updatedAt": "2026-12-26T13:11:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/jensen-huang-nvidia-business-story-of-the-year-hero.webp",
+   "alt": "Nvidia chief Jensen Huang waving on a dark stage beneath a giant green and white Nvidia logo in front of a crowd",
+   "subject": "Jensen Huang on stage at an Nvidia event",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-12-21/image-d3b6c30e7686ecbb05a4e3b6fc7cad99d35d1188-1500x1000-jpg/MBD_Editorial_Nvidia_GettyImages_031825.jpg",
+   "credit": "Image: Josh Edleson, Getty Images via Morning Brew. Story source: Morning Brew, December 26, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The readers did not pick a company. They picked a person",
+    "paragraphs": [
+     "Morning Brew asked its readers to name the biggest business story of 2026, and the winning answer was not a product, a merger or a market crash. Quoting the vote itself, the answer was Jensen Huang. Just Jensen Huang. The Nvidia cofounder spent the year as the human face of the artificial intelligence economy, and then he spent part of it out of the job he had held since he founded the company in 1993.",
+     "The scale around him explains the vote. Morning Brew notes that Nvidia designs the chips that power the AI boom, holding anywhere from 70 percent to 95 percent of the market by analyst estimates, and funding a good part of the industry around it. Huang was the center of that center, a chief executive with at least 36 direct reports, no named successor, and regular phone calls with President Trump."
+    ]
+   },
+   {
+    "heading": "Eleven days out of the chair",
+    "paragraphs": [
+     "The fall came fast. In January, Huang told a CES keynote audience that Nvidia was building frontier AI in the open so every company, industry and country could join the revolution. By late October, a run of scandal reports centered on his personal conduct had broken into the open, and the pressure built until the Nvidia board met overnight on November 11 to discuss removing him. His resignation was announced the next morning, and finance chief Colette Kress took the top role.",
+     "She held it for eleven days. Morning Brew reports that President Trump and Vice President JD Vance played major roles behind the scenes in bringing Huang back, viewing him as essential to the United States winning the AI race and to a buoyant stock market. On November 23 the same board that accepted his resignation unanimously endorsed his return. Huang agreed to cut his annual base salary to one dollar, returned to cheers from employees, and then faced hard congressional hearings in December. Scrutiny, Morning Brew says, is likely to continue."
+    ],
+    "bullets": [
+     "Resignation announced November 12 after an overnight board meeting",
+     "Finance chief Colette Kress led the company for eleven days",
+     "Huang returned November 23 with a unanimous board endorsement",
+     "His new annual base salary is one dollar"
+    ]
+   },
+   {
+    "heading": "The runners up show the year he beat",
+    "paragraphs": [
+     "Second place in the reader vote went to the rolling wave of tech outages that hit services like Microsoft Outlook, United Airlines and major banks all at once. Third place went to an end of era story, with Jerome Powell stepping down as Fed chair, Tim Cook handing over Apple, and Warren Buffett passing away. Huang outranked all of it, because his story contained the whole year in one career. AI dominance, politics, money, scandal and a boardroom reversal, twice."
+    ]
+   },
+   {
+    "heading": "My take for founders building around one face",
+    "paragraphs": [
+     "Most of us will never run a chip empire, but the structure of this story is the structure of almost every creator business I know. One person is the product, the salesperson, the quality control and the reason clients call. That is a strength right up to the week that person gets sick, gets tired or gets in trouble, and then it is the whole risk register in a single name.",
+     "Build the bench before you need it. Document how decisions get made, let other faces carry real trust with your audience, and make sure the work can ship for eleven days without you in the chair. Nvidia could summon a board, a finance chief and two heads of government to solve its succession problem in under two weeks. Your business gets no such rescue party. The time to make yourself replaceable in the operations, while staying irreplaceable in the vision, is while nobody is asking you to resign."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, Golden Mug Awards, December 26, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "event-coverage"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "knicks-in-four-viral-moment-of-the-year",
+  "title": "Knicks in Four Became Knicks in Five and Took the Viral Moment of the Year",
+  "excerpt": "Morning Brew readers voted the Knicks in Four chant the viral moment of 2026. One fan clip after Game 1 of the Finals became a chant the whole country could remix.",
+  "seoDescription": "Morning Brew readers voted Knicks in Four the viral moment of 2026. How one fan chant adapted into Knicks in Five and what creators can steal from it.",
+  "category": "brand-growth",
+  "serviceId": "event-coverage",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-26T13:08:00.000Z",
+  "updatedAt": "2026-12-26T13:08:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/knicks-in-four-viral-moment-of-the-year-hero.webp",
+   "alt": "Four panels of Knicks fan MD Ahnaf Hossain chanting into a microphone with captions reading My mayor Muslim, My bagel Jewish, My Christian Dior, Knicks in four",
+   "subject": "MD Ahnaf Hossain performing the Knicks in Four chant",
+   "kind": "photo",
+   "sourceUrl": "https://storage.morningbrew.com/image/2026-06-10/image-064955fec27b4888047ac04d813f2de613bcef7c-1500x1000-jpg/MBD_KnicksFan_SM_06102026.jpg",
+   "credit": "Image: Screenshots via Kalshi on Instagram, via Morning Brew. Story source: Morning Brew, December 26, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Four lines, one microphone, total liftoff",
+    "paragraphs": [
+     "Morning Brew readers voted the viral moment of 2026, and the winner was not a brand campaign or a celebrity post. It was a fan with a microphone. After Game 1 of the 2026 NBA Finals, when the New York Knicks beat the San Antonio Spurs, fan MD Ahnaf Hossain performed a short chant in a clip that spread everywhere. My mayor Muslim. My bagel Jewish. My Christian Dior. Knicks in four.",
+     "The lines worked because they were pure New York in four breaths. Faith, food, fashion and basketball, stacked in a rhythm anyone could copy after hearing it once. Morning Brew says soon it seemed everyone was saying some version of it, which is the real definition of a viral moment. The audience stopped watching the clip and started performing it."
+    ]
+   },
+   {
+    "heading": "The chant survived being wrong",
+    "paragraphs": [
+     "Then the series refused to follow the script. San Antonio won Game 3, which made a four game sweep impossible, and a lesser chant would have died right there as a bad prediction. This one adapted. The crowd rewrote the ending in real time, folding in new references, including a nod to Pope Leo seemingly backing the Knicks, and the chant came back as Knicks in five.",
+     "It landed. New York won Game 5 in San Antonio by a score of 94 to 90 and took its first championship since 1973. The prediction had been wrong in its details and right in its spirit, and the remix is a big reason it survived long enough to be proven right. Even the runner up in the Morning Brew vote kept the New York theme, with readers placing the July 3 wedding of Taylor Swift and Travis Kelce at Madison Square Garden second."
+    ],
+    "bullets": [
+     "The original chant followed Game 1 of the 2026 NBA Finals",
+     "A San Antonio win in Game 3 killed the four game prediction",
+     "Fans remixed the ending into Knicks in five",
+     "New York won Game 5 by 94 to 90 for its first title since 1973"
+    ]
+   },
+   {
+    "heading": "What creators should steal from a fan chant",
+    "paragraphs": [
+     "Study the mechanics, because they are the mechanics of every piece of content that travels. It was short enough to memorize in one hearing. It had a structure with open slots, so anyone could swap in their own city, their own team or their own joke and keep the rhythm. And it was unfinished by design. The crowd did not just share the chant. The crowd got to write the next version of it.",
+     "That is the brief for your next event recap, your next series or your next campaign line. Give people a phrase they can finish. Keep it under one breath. Leave a slot open for their version, and when the facts change, let the audience remix instead of pretending the first version was perfect. Campaigns beg for attention. Chants recruit carriers."
+    ]
+   },
+   {
+    "heading": "My take from behind the camera",
+    "paragraphs": [
+     "I shoot rooms for a living, and I can tell you the moment a crowd takes over a line is the moment an event becomes a story people retell without you. Your job is to be ready for it. Film the fans, not just the stage. Keep the raw audio. Post the version the crowd improved, not only the one you scripted. The most valuable clip of the 2026 Finals, by reader vote, belonged to a fan. The smartest creators in 2027 will plan for that instead of competing with it."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "morning-brew",
+    "title": "Morning Brew newsletter, Golden Mug Awards, December 26, 2026",
+    "url": "https://www.morningbrew.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "event-coverage",
+   "brand-spot",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Cover my event",
+   "price": 2000,
+   "serviceId": "event-coverage"
+  },
+  "nextClick": {
+   "label": "See event coverage",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "laptop-ai-could-match-fable-next-year",
   "title": "Your Laptop Could Run AI as Powerful as Claude Fable 5 Next Year",
   "excerpt": "New research from Epoch AI says a downloadable model that fits on a 48GB MacBook Pro could match Claude Fable 5 by the middle of 2027. The gap between cloud AI and laptop AI is closing fast.",
