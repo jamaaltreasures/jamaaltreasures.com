@@ -1,5 +1,161 @@
 [
  {
+  "slug": "ai-is-about-to-start-prompting-you",
+  "title": "Your AI Assistant Is About to Start Prompting You",
+  "excerpt": "Microsoft Copilot chief Jacob Andreou predicts 2026 was the last year people only got value from AI when they wrote a prompt to it first.",
+  "seoDescription": "Proactive AI arrives in 2027 as Copilot drafts forgotten follow ups before you log in. What creators should teach AI about their attention.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-28T13:09:00.000Z",
+  "updatedAt": "2026-12-28T13:09:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/ai-is-about-to-start-prompting-you-hero.webp",
+   "alt": "Portrait of Jacob Andreou in a black blazer and black shirt against a warm tan background, looking at the camera with a slight smile",
+   "subject": "Jacob Andreou, Microsoft Copilot chief",
+   "kind": "photo",
+   "sourceUrl": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/10/i-91607730-microsoft-ai-copilot-autopilot-kevin-scott-charles-lamanna-mustafa-suleyman-Jacob-Andreou-2026-.jpg",
+   "credit": "Image: Fast Company portrait of Jacob Andreou. Story source: The Neuron, December 28, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The prediction from the Copilot chief",
+    "paragraphs": [
+     "Jacob Andreou leads Copilot at Microsoft, and The Neuron leads its December 28 issue with his prediction for the year ahead. He says 2026 will be remembered as the last year that we only got value from AI when we wrote something to it. For four years the whole skill was learning how to prompt. His claim is that the prompt is about to start coming from the other direction.",
+     "The shift has a name in the story. Proactive AI means your assistant watches what is happening in your work and your life, anticipates what you need, and gets started before you ask. Something happening in your life becomes the prompt. A missed follow up, a rough night of sleep, a client call going sideways. The assistant notices first and brings you a draft, a suggestion, or a finished task."
+    ]
+   },
+   {
+    "heading": "It is already showing up in real products",
+    "paragraphs": [
+     "Microsoft is already giving people a glimpse. Its new Copilot Today feature, now in private preview, can spot a forgotten follow up across your email, meetings, and Teams chats and draft the reply before you log in on Monday morning. The Neuron points to the same pattern spreading well beyond the inbox, into calls, health, and home life."
+    ],
+    "bullets": [
+     "Copilot Today can draft a forgotten follow up before you log in Monday morning",
+     "Otter Live Assist can privately suggest a reply while a client mentions a competitor on a call",
+     "WHOOP can check in based on your sleep data and your personal goals",
+     "Meta Muse can suggest a dinner menu before the invitations even go out"
+    ]
+   },
+   {
+    "heading": "The hard part is knowing when to stay quiet",
+    "paragraphs": [
+     "The evidence says the work itself is getting more reliable. The Neuron cites Anthropic finding that over four months its employees intervened 39 percent less often during Claude Code sessions, while the success rate on their most challenging tasks doubled. An assistant that needs less correction earns the right to act earlier and with less supervision.",
+     "Judgment is still the gap. University of Washington researchers found that AI jumped into group chats before anyone wanted it there nearly half the time. An assistant that speaks too often becomes noise, and noise trains people to ignore it. The Neuron puts it plainly. The skill AI still needs to master is knowing when to stay quiet, and knowing which message deserves your attention right now and which one can wait until tomorrow."
+    ]
+   },
+   {
+    "heading": "What creators should teach their AI now",
+    "paragraphs": [
+     "Think about what makes a great executive assistant. They know which meeting you can skip, which email can wait, and which phone call is worth interrupting a vacation for. That knowledge is personal. It comes from your habits, your clients, and your priorities, not from a bigger model. The Neuron argues a personalized AI could become more valuable to you even if the underlying model never gets any smarter, because switching would mean teaching a new assistant everything you already taught this one.",
+     "For a creator or a small studio, the move this week is to write the attention rules down while the tools still ask first. Which clients can interrupt you. What counts as an emergency. What the assistant may draft but never send without your eyes on it. What it should simply handle and report later. Studios that set those rules early will get an assistant that protects their focus. Everyone else will get one more voice competing for it, arriving right on time, every time, whether they asked or not."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 28, 2026",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "rodinia-microfactories-make-only-what-sells",
+  "title": "This Startup Builds Tiny Factories That Make Only the Clothes That Sell",
+  "excerpt": "Fast fashion makes about 100 billion garments a year and about 20 billion never sell. Rodinia Generation builds microfactories that make garments in 48 hours.",
+  "seoDescription": "Rodinia Generation secured 4.4 million dollars for a commercial microfactory in Portugal. How making only what sells fights fast fashion waste.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-28T13:06:00.000Z",
+  "updatedAt": "2026-12-28T13:06:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/rodinia-microfactories-make-only-what-sells-hero.webp",
+   "alt": "Founder Trine Young in a beige coat standing with arms crossed in front of a glass walled Rodinia Generation microfactory with a fabric cutting table and colorful garments inside",
+   "subject": "Trine Young at a Rodinia Generation microfactory",
+   "kind": "photo",
+   "sourceUrl": "https://cdn.tech.eu/uploads/2024/04/download-30-308.jpg",
+   "credit": "Image: Tech.eu, Rodinia Generation microfactory. Story source: The Hustle, December 28, 2026"
+  },
+  "sections": [
+   {
+    "heading": "The waste built into fast fashion",
+    "paragraphs": [
+     "The Hustle opens its December 28 Big Idea with a simple question. Can fashion be fast and sustainable at the same time? The numbers behind the question are rough. The fast fashion market was valued at 162 billion dollars in 2025 and is projected to reach 178 billion dollars by 2034. New designs hit store shelves in 10 to 15 days, and some brands now produce up to 40 seasons a year.",
+     "Speed creates a pile nobody wears. About 100 billion garments are produced every year, and about 20 billion of them never sell. Unsold clothing is typically dumped, destroyed, or burned. Americans alone toss 17 million tons of clothing each year, the industry accounts for about 8 percent of global greenhouse gas emissions, and 60 percent of textiles contain microplastics that leach from landfills into soil and water. Zara, the pioneer of the model, produces about 840 million garments a year, and Americans buy 40 percent more clothes than they did 25 years ago."
+    ]
+   },
+   {
+    "heading": "A factory that waits for the sale",
+    "paragraphs": [
+     "Danish startup Rodinia Generation, founded by Trine Young, is betting the answer is to make the garment after the need is proven. The company builds automated, software driven microfactories it calls O Factories, designed for on demand local manufacturing. A garment can be produced as quickly as 48 hours, which removes the guesswork that creates overproduction in the first place.",
+     "The scale is not a hobby setup. A factory of about 2,000 square feet can produce up to 700,000 garments a year and handle up to 80 percent of clothing categories. The company says the model reduces carbon dioxide emissions by 40 percent and saves about 60 billion gallons of water a year. Rodinia has produced for brands since 2021, and it has now secured 4.4 million dollars to finance a commercial scale facility in Portugal for 2027."
+    ]
+   },
+   {
+    "heading": "A whole bench is attacking the same pile",
+    "paragraphs": [
+     "Rodinia is not working alone, and The Hustle lists the rest of the bench. Sparxell raised 5 million dollars for biodegradable plant based dyes. Epoch BioDesign recycles textile waste using enzymes. Salt and Fiber turns seagrass into high quality fiber for textiles. Syntetica raised 30 million dollars to recycle nylon from textile waste into pellets that can become yarn again. Each company attacks a different step, from color to fiber to the garment itself."
+    ],
+    "bullets": [
+     "Rodinia Generation makes garments on demand in as little as 48 hours",
+     "One small factory can produce up to 700,000 garments a year",
+     "The company secured 4.4 million dollars for a Portugal facility opening in 2027",
+     "Sparxell, Epoch BioDesign, Salt and Fiber, and Syntetica attack dyes, waste, and fiber"
+    ]
+   },
+   {
+    "heading": "The lesson travels far beyond clothing",
+    "paragraphs": [
+     "Every creator business has a version of the unsold garment pile. Merch printed before anyone asked for it. Content produced for months without proof anyone wants it. Services packaged and priced before a single client conversation. Inventory, in any form, is a bet you pay for up front and learn about later. Rodinia flipped the order. Prove the sale, then produce, fast enough that the customer never feels the wait.",
+     "That flip is available to small brands right now. Print on demand instead of bulk runs. Presell the workshop before you build the full course. Shoot the pilot before the series. The technology story here is impressive, but the business story is older and simpler. The companies wasting the least are not the ones predicting demand best. They are the ones who arranged their work so they never had to predict it at all."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 28, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "tim-cook-steps-down-john-ternus-apple",
   "title": "Tim Cook Stepped Down at Apple and a Hardware Engineer Took the Top Job",
   "excerpt": "Morning Brew readers mostly said Tim Cook would stay at Apple in 2026. He stepped down on September 1 and hardware chief John Ternus took over.",
