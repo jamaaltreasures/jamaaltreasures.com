@@ -1,5 +1,317 @@
 [
  {
+  "slug": "claude-desktop-hidden-device-check-umber-finch",
+  "title": "Claude Desktop Was Quietly Checking Your Computer",
+  "excerpt": "A hidden component called Umber Finch ran 153 system queries inside Claude Desktop. Anthropic has removed it, and the story is a lesson in AI trust.",
+  "seoDescription": "Claude Desktop hid a device check called Umber Finch that ran 153 system queries. Anthropic removed it. What creators should audit now.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-29T13:09:00.000Z",
+  "updatedAt": "2026-12-29T13:09:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/claude-desktop-hidden-device-check-umber-finch-hero.webp",
+   "alt": "The Neuron illustration of its orange cat mascot Ollie lifting a keyboard key to find a tiny finch holding a magnifying glass hiding underneath",
+   "subject": "Umber Finch, the hidden device check found inside Claude Desktop",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/ddb959e8-dc80-4a17-ae6e-70ed7f2793ad/upload_c6ff924eef07dec6.png?t=1798480430",
+   "credit": "Image: The Neuron illustration for its December 29, 2026 issue. Story source: The Neuron, December 29, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A chatbot gave your computer a physical",
+    "paragraphs": [
+     "If you installed Claude Desktop, you probably assumed Anthropic knew what kind of computer you were using. Over Christmas weekend a developer revealed an encrypted component hidden inside the app called Umber Finch, and it went well beyond a hardware check. When researchers tested it offline on Windows, it ran 153 system queries and compiled a report with 136 data fields.",
+     "The Neuron walks through what that report could include, and the list reads like a full physical for a machine that only asked for a chatbot."
+    ]
+   },
+   {
+    "heading": "What Umber Finch could look at",
+    "paragraphs": [
+     "Among the things the component could check:"
+    ],
+    "bullets": [
+     "Your username and unique hardware identifiers",
+     "Your antivirus, firewall and disk encryption settings",
+     "Whether you were using a remote desktop",
+     "How frequently you clicked and typed inside Claude"
+    ]
+   },
+   {
+    "heading": "Two caveats and one explanation",
+    "paragraphs": [
+     "Two caveats matter. The component counted keyboard activity without recording what anyone typed, and researchers have not established how much of the collected information actually made it back to Anthropic. The Rundown adds that Anthropic now says the test reached under 10 percent of personal accounts between December 15 and December 27, and that the data is being deleted.",
+     "Anthropic engineer Addy Osmani explained on Sunday that the company was testing ways to catch account farms and people reselling Claude subscriptions. He said the experiment ran on some accounts, did not read user conversations, and had been switched off. His explanation then picked up a Community Note on X pointing out that collecting device information without consent fits a common definition of spyware."
+    ]
+   },
+   {
+    "heading": "Removed in the update, and the audit to run now",
+    "paragraphs": [
+     "Researchers confirmed on Monday that Claude Desktop version 20.3155.2 removed Umber Finch from both Windows and Mac, so updating the app closes this chapter. The wider lesson is the one The Neuron lands on. Anthropic has spent years presenting itself as the responsible adult in AI, while asking users to give Claude ever more intimate access to files, computers and working lives. An inspection of your security setup is a different conversation from organizing your Downloads folder, and it should happen before the experiment, not after.",
+     "For creators and small studios, the practical move is the year end audit The Neuron recommends. Open the settings of every AI assistant you use, list each connected app and account, and disconnect anything you no longer use or cannot explain. Your tools hold client files, unreleased work and private messages. Knowing exactly what each one can see is now part of the job."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 29, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 29, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "ai-cracked-math-hardest-problems-2026",
+  "title": "AI Spent 2026 Cracking the Hardest Problems in Math",
+  "excerpt": "AI went from acing math olympiads to claiming proofs for million dollar Millennium Prize problems. The Rundown recaps a year mathematicians are still debating.",
+  "seoDescription": "In 2026 AI claimed proofs for Millennium Prize problems and solved open Erdős questions. Why math is the leading indicator for creative work.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-29T13:07:00.000Z",
+  "updatedAt": "2026-12-29T13:07:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/ai-cracked-math-hardest-problems-2026-hero.webp",
+   "alt": "A glass torus wrapped in a glowing purple network of lines and dots floats above graph paper with a sketched infinity loop",
+   "subject": "A glass torus illustrating the year AI took on maths hardest problems",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/f708d497-63ed-41e0-a2b3-e24b845e0712/48545a18-1277-4256-9d82-f6597f001ba1.jpg?t=1798533205",
+   "credit": "Image: GPT Images 2.6 illustration via The Rundown AI. Story source: The Rundown AI, December 29, 2026"
+  },
+  "sections": [
+   {
+    "heading": "From olympiad gold to million dollar questions",
+    "paragraphs": [
+     "The toughest questions in math used to belong to brilliant people with chalk and years to spare. The Rundown closes its year end rewind with the arena that moved faster than almost anyone expected. In 2026 AI went from acing math olympiads to cracking problems that had stumped mathematicians for decades, with OpenAI, Anthropic and Google racing through famous conjectures, including Millennium Prize problems that carry million dollar awards."
+    ]
+   },
+   {
+    "heading": "The biggest claims of the year",
+    "paragraphs": [
+     "The Rundown lists the breakthroughs the labs are claiming:"
+    ],
+    "bullets": [
+     "Computer checked proofs landed for three Millennium Prize problems, covering Navier Stokes and Birch and Swinnerton Dyer from an unreleased OpenAI model, and the Riemann hypothesis from Claude",
+     "Claude Fable 5 broke the Jacobian conjecture, an 87 year old algebra rule, with a one line formula that fit in a single X post",
+     "An OpenAI model disproved an 80 year old belief tied to the Erdős unit distance problem, and a day later a Google AI system solved nine open Erdős problems",
+     "OpenAI model Astra solved 10 long open problems across geometry, group theory and quantum complexity, alongside a release of 722 papers of claimed new results",
+     "Startup Axiom sent AI agents to spend 24 days machine checking the longest proof in math history, a result of about 15 thousand pages built by more than 100 mathematicians over decades, and the agents caught and fixed a flawed step"
+    ]
+   },
+   {
+    "heading": "Why mathematicians are both thrilled and careful",
+    "paragraphs": [
+     "The Rundown is clear that many mathematicians are still debating proofs that no human fully understands yet. That tension is the real story. Math is unusual because a proof can be checked by a machine line by line, so a claim can be verified in a way that a brilliant essay or a stunning image cannot. Even so, labs are announcing results from models the public cannot use, which means the strongest claims of the year are also the hardest for outsiders to test.",
+     "OpenAI researcher Alex Wei calls math a leading indicator of what is to come, and 2026 backed him up. Problems that stood for decades fell in months, and the labs say even stronger unreleased models are already waiting."
+    ]
+   },
+   {
+    "heading": "The skill this teaches everyone else",
+    "paragraphs": [
+     "For creators and founders, the lesson is not about algebra. It is about where human value moves when a machine can produce expert level first drafts in minutes. The value moves to checking. Axiom agents earned their keep by finding one flawed step in fifteen thousand pages. That is the job description forming in every field at once: direct the work, then verify it like your name is on it, because it is.",
+     "Studios that build real checking habits now, sourcing every claim, testing every render, reading every number twice, will be ready for the stronger models arriving in 2027. Everyone else will be publishing first drafts and calling them finished."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 29, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "ai-buzzwords-that-defined-2026",
+  "title": "The AI Buzzwords That Defined 2026",
+  "excerpt": "Oxford crowned slopaganda its word of the year and Wall Street coined SaaSpocalypse. The Rundown rounds up the vocabulary that ran the AI year.",
+  "seoDescription": "Slopaganda, tokenmaxxing, SaaSpocalypse and selfware. The AI buzzwords of 2026, what they really mean, and why plain language wins clients.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-29T13:05:00.000Z",
+  "updatedAt": "2026-12-29T13:05:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/ai-buzzwords-that-defined-2026-hero.webp",
+   "alt": "A tarot style illustration of a single eye above two ornate chalices pouring streams of water under a starry deep blue sky",
+   "subject": "Tarot style illustration for the year in AI buzzwords",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b962595e-4a77-49b5-bf5f-46df57b2902e/0f024817e64c926b-w1672.jpg?t=1798466485",
+   "credit": "Image: Oxford University Press via The Rundown AI. Story source: The Rundown AI, December 29, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A whole new language grew up around the work",
+    "paragraphs": [
+     "AI spent 2026 coining words almost as fast as it burned tokens. The Rundown closes the year with the vocabulary that came with it. Oxford crowned slopaganda its word of the year after usage jumped 1300 percent in 12 months, and Wall Street coined SaaSpocalypse for the February software stock rout. Last year the winning words were slop and vibe coding. This year Cambridge picked the word human, which tells you where the anxiety sits."
+    ]
+   },
+   {
+    "heading": "The words you will hear in every meeting",
+    "paragraphs": [
+     "The Rundown offers a field guide, translated into plain speech:"
+    ],
+    "bullets": [
+     "Slop grenade: the 30 page AI generated strategy memo a colleague attaches to a note asking for a quick read, which nobody involved has actually read",
+     "Tokenmaxxing: burning through AI tokens at work to look productive, named after a leaderboard at Meta that crowned heavy users as Token Legends",
+     "SaaSpocalypse: the software selloff driven by a simple fear, that if AI agents let one employee do the work of ten, software priced per user needs far fewer users",
+     "Harness engineering: giving a coding agent the tools to run a test, the logs to learn why it failed, and just enough permission that it cannot simply delete the test",
+     "Selfware: software you build with AI purely for yourself, a tool of one",
+     "Neuralese: the shorthand AI systems use to communicate and reason in ways humans struggle to follow",
+     "P(doom): your personal estimate of the odds that AI brings down civilization, now an entry in the Collins English Dictionary"
+    ]
+   },
+   {
+    "heading": "Funny words, serious warning",
+    "paragraphs": [
+     "The Rundown also points to a Simon Fraser University study that examined 30 of the biggest buzzwords in the industry and warned that the jargon may be distorting how the public understands AI. That is the double edge of a shared vocabulary. The words help insiders move fast, and they help everyone else feel locked out of a conversation that is reshaping their work."
+    ]
+   },
+   {
+    "heading": "How creators should use this list",
+    "paragraphs": [
+     "Read the list as a map of where money and worry moved this year. Clients fear paying per seat for work agents now do. Teams compete on visible AI usage. Individuals quietly build their own tools instead of waiting for a vendor. If your work touches any of that, you already have your talking points for January.",
+     "And take the study warning as a sales rule. The person who explains slopaganda, harnesses and selfware in one clear sentence each will sound smarter than the person who uses all three in one pitch. Plain language is becoming the premium product. Sell that."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 29, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "improv-team-building-manager-engagement-improve-it",
+  "title": "Team Building Fails When the Boss Checks Out",
+  "excerpt": "Gallup says managers drive 70 percent of team engagement, and engagement just hit a five year low. An improv founder shows what the leader in the room changes.",
+  "seoDescription": "Employee engagement hit a five year low and managers drive 70 percent of it. What improv founder Erin Diehl teaches leaders about showing up.",
+  "category": "brand-growth",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-29T13:03:00.000Z",
+  "updatedAt": "2026-12-29T13:03:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/improv-team-building-manager-engagement-improve-it-hero.webp",
+   "alt": "Coworkers photographed from above stacking their hands together in the middle of a circle against a bright orange background",
+   "subject": "Coworkers stacking hands in a team huddle",
+   "kind": "photo",
+   "sourceUrl": "https://thehustle.co/hs-fs/hubfs/Daily%20Templates%20-%202026%20Refresh%20(2)%20copy%2013-1.png?width=1120&upscale=true&name=Daily%20Templates%20-%202026%20Refresh%20(2)%20copy%2013-1.png",
+   "credit": "Image: The Hustle, December 29, 2026. Story source: The Hustle, December 29, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Engagement just hit a five year low",
+    "paragraphs": [
+     "You may not be getting that pizza party your manager promised. The Hustle opens with Gallup numbers that explain a lot of quiet quitting: United States employee engagement has hit a five year low. In 2025 only 31 percent of employees were engaged, while 17 percent were actively disengaged. The most engaged teams are up to 18 percent more productive and 23 percent more profitable than the least engaged.",
+     "The number that should run every planning meeting is this one. Managers account for 70 percent of the variance in team engagement, and manager engagement itself has fallen to 22 percent globally. Companies respond by buying team building. The research says the purchase only works if the boss shows up in spirit as well as in person."
+    ]
+   },
+   {
+    "heading": "The improv founder who reads the room",
+    "paragraphs": [
+     "Erin Diehl founded improve it!, a talent development company that teaches team building through improv, and she has spent years watching leaders set the tone before a word of the workshop lands. In one session the leader sat rolling her eyes, visibly disengaged, and the whole room picked up on it. Diehl named the moment out loud, told the group she knew some of them did not want to be there, and asked for one hour of real energy. It worked.",
+     "The economics back her up. Gallup estimated in 2015 that disengaged managers cost the United States between 77 billion and 96 billion dollars a year through their effect on the people under them. When managers are trained to coach others, their teams see engagement rise 18 percent on average."
+    ]
+   },
+   {
+    "heading": "Bootstrapped with five thousand dollars and a night class",
+    "paragraphs": [
+     "Diehl started the company in 2014 after noticing her nighttime Chicago improv classes were making her better at her day job. She piloted the idea with a United Airlines team, bootstrapped the business with 5000 dollars and no investors or loans, and has now run more than 1000 events for 465 clients, including the Obama Foundation, Walgreens, LinkedIn and Amazon. Her line on why it works is simple. There is something powerful about everyone doing something silly together, including your boss."
+    ]
+   },
+   {
+    "heading": "Human skills are the line item that survives",
+    "paragraphs": [
+     "Budgets are the headwind. Large companies spent 1.6 million dollars less on training in 2025 than the year before, and AI is the excuse in many of those cuts. Yet overall United States training spending rose 4.9 percent to 102.8 billion dollars, and spending on outside services like improve it! rose 29 percent to 16 billion dollars. The market is paying for exactly the skills software cannot supply.",
+     "Anyone who runs a crew can steal the lesson. On a production set, at an event, in a small studio, the leader energy arrives before the leader instructions do. Participation is the message. If you want a team that brings ideas, risks a joke and covers for each other under pressure, go first, out loud, where everyone can see it."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 29, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "ai-is-about-to-start-prompting-you",
   "title": "Your AI Assistant Is About to Start Prompting You",
   "excerpt": "Microsoft Copilot chief Jacob Andreou predicts 2026 was the last year people only got value from AI when they wrote a prompt to it first.",
