@@ -1,5 +1,316 @@
 [
  {
+  "slug": "google-gemini-christmas-hack-code-stolen",
+  "title": "A Hacker Stole Gemini Code Over Christmas",
+  "excerpt": "Google says a hacker broke into a test system over Christmas and copied code for two Gemini 4 models. The open question is whether the weights went too.",
+  "seoDescription": "A hacker copied Gemini 4 code from a Google test system over Christmas. Why the missing word weights decides how serious this theft really is.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-30T13:09:00.000Z",
+  "updatedAt": "2026-12-30T13:09:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/google-gemini-christmas-hack-code-stolen-hero.webp",
+   "alt": "The Neuron illustration of its orange cat detective Ollie holding a magnifying glass while a gloved hand lifts a sheet of code out of a folder marked with the Gemini sparkle",
+   "subject": "The Neuron detective cat illustration for the stolen Gemini code story",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/91e33fa6-052b-473a-83fd-4e63d212f20d/upload_74d2e4cbce556834.png?t=1798564120",
+   "credit": "Image: The Neuron illustration for its December 30, 2026 issue. Story sources: The Neuron and The Rundown AI, December 30, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Someone stole Gemini code for Christmas",
+    "paragraphs": [
+     "While most of the tech world was on holiday, someone broke into one of Google cloud testing environments and stole code from two Gemini 4 models named Hydrogen and Carbon. Google has now disclosed the break in, and both The Neuron and The Rundown lead their December 30 issues with it. Experts cited by The Rundown call it the first AI theft a major Silicon Valley company has made public.",
+     "Google traced the intrusion to an employee credential flaw. The good news, as The Neuron puts it, is that Google found no evidence the hacker reached user data, customer data or training data, and it says unreleased models were not reached either. The hacker is still unidentified, and the Financial Times reports that the FBI is investigating."
+    ]
+   },
+   {
+    "heading": "The one word missing from the announcement",
+    "paragraphs": [
+     "Both newsletters land on the same gap in Google statement. Google has not said whether the hacker also copied the weights. Weights are the numbers a model adjusts during training, the part that holds what the model actually learned. The Neuron explains it with a chess example. Stealing the code gives you the rules for how the pieces move and how to look ahead. The weights are the file built from millions of games that tells the system whether to grab a pawn or protect its king.",
+     "That distinction decides how serious this is. Code alone would be difficult to turn into a working copy of Gemini, one person familiar with the incident told the Financial Times. A working copy with weights could in theory run on someone else hardware, outside Google control, with safeguards stripped out. Running it would still take serious money. The Neuron notes the compute involved runs well into seven figures."
+    ]
+   },
+   {
+    "heading": "Why Google filed it as material",
+    "paragraphs": [
+     "Alphabet, Google parent company, labeled the hack material in a same day SEC filing, meaning serious enough that investors should know. The Rundown notes that is a first for Alphabet. One of the two models adds another layer. Carbon is the Gemini model Google built to find security vulnerabilities, exploit them and suggest fixes, and access to its specialized cyber version requires defenders to apply. Neither newsletter says which version of Carbon the hacker reached.",
+     "French rival Mistral announced a security incident of its own two days before Google disclosure, though it is unclear whether the two cases are connected."
+    ]
+   },
+   {
+    "heading": "What small teams should take from this",
+    "paragraphs": [
+     "You do not need a frontier model to learn from this story. The entry point was not exotic math. It was an employee credential. The same class of flaw opens most small studio accounts too, through reused passwords, old team logins and AI tools connected months ago and forgotten.",
+     "So start January with the boring audit. Turn on two factor sign in everywhere it exists, remove people who no longer need access, and list every AI tool connected to your files, email and client work. The labs are learning in public that model security is now product security. Creators who hold unreleased client work should treat their own stack the same way."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, December 30, 2026",
+    "url": "https://www.theneurondaily.com"
+   },
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 30, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "grading-2026-ai-predictions-rundown",
+  "title": "Grading the 2026 AI Predictions",
+  "excerpt": "The Rundown put its January AI predictions on the record, then graded them in public. Google rise, an AGI era claim and an AI drug all made the report card.",
+  "seoDescription": "The Rundown graded its own 2026 AI predictions. Google hit a billion users, an AGI era was declared and an AI drug reached Phase 3 trials.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-30T13:07:00.000Z",
+  "updatedAt": "2026-12-30T13:07:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/grading-2026-ai-predictions-rundown-hero.webp",
+   "alt": "A purple collage showing a phone with the Gemini and ChatGPT app icons, a classical marble statue head opened to reveal a computer chip, and an open capsule spilling a molecule model",
+   "subject": "Collage for The Rundown report card on its 2026 AI predictions",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/7af2cfbd-4c52-487e-b200-04371c2cda78/download__56_.jpeg?t=1798560611",
+   "credit": "Image: Images 2.6 via The Rundown AI. Story source: The Rundown AI, December 30, 2026"
+  },
+  "sections": [
+   {
+    "heading": "A report card, published on purpose",
+    "paragraphs": [
+     "Most prediction content disappears by February. The Rundown did the rarer thing. It went back to the forecasts it put on the record in January, in the first Roundtable of the year, and graded each one in public as the calendar flips. The grades were directionally kind, but the details are more interesting than the letters, because they show which shifts actually arrived and which ones only changed their vocabulary."
+    ]
+   },
+   {
+    "heading": "The three grades that matter",
+    "paragraphs": [
+     "The Rundown scored its own team this way:"
+    ],
+    "bullets": [
+     "Rowan, founder and CEO, graded B plus: he predicted Google would finally nail AI across its products and start beating OpenAI on total users, with ChatGPT still the top chatbot",
+     "Zach, editor in chief, graded B plus with a grimace: he predicted a major Western lab would declare a release AGI while everyone kept arguing over definitions",
+     "Jason, head of engineering, graded A: he predicted the first major AI drug moment of 2026, with an AI first candidate hitting Phase 3 trials"
+    ]
+   },
+   {
+    "heading": "What the evidence actually showed",
+    "paragraphs": [
+     "On Google, the call landed late but it landed. Gemini is now integrated across the Google ecosystem and even helps power Apple Siri, with questionable success, and both the Gemini app and AI Mode passed one billion monthly users. ChatGPT, though, hit one billion weekly users by summer, so on a like for like count the chatbot crown stayed with OpenAI.",
+     "On AGI, the declaration sort of happened. OpenAI Greg Brockman greeted GPT 6 Astra with the words Welcome to the AGI era, though OpenAI stopped short of a formal declaration and the ARC Prize team said it was not calling it AGI. The argument simply moved on, with ASI and self improving models taking over as the hot new terms.",
+     "On drugs, the call was clean. Insilico dosed the first patient in a Phase 3 trial of rentosertib in September, a lung fibrosis drug the company says was discovered and developed with AI."
+    ]
+   },
+   {
+    "heading": "Why creators should grade their own calls",
+    "paragraphs": [
+     "There is a practical habit hiding in this exercise. Write your predictions down where clients and collaborators can see them, then revisit them on a date you set in advance. It does two things at once. It forces your January thinking to be specific enough to test, and it turns December into proof that you track outcomes instead of just chasing announcements.",
+     "The pattern across all three grades is worth stealing too. The winning calls were not about a single launch. They were about distribution, language and real world testing. Google won on reach, the AGI debate won on wording, and Insilico won by reaching patients. In 2027, bet on the same three forces, and grade yourself when the year ends."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 30, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "ai-biggest-science-moments-2026",
+  "title": "The Biggest AI Science Moments of 2026",
+  "excerpt": "AI spent 2026 finding hidden planets, flagging a possible new gene editor and picking cancer drug leads. The Rundown rounds up the science year.",
+  "seoDescription": "Hidden planets, a possible gene editor, AI written virus genomes and a cancer lead. The biggest AI science moments of 2026 and what they signal.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-30T13:05:00.000Z",
+  "updatedAt": "2026-12-30T13:05:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/ai-biggest-science-moments-2026-hero.webp",
+   "alt": "A collage of three framed photos showing a gloved hand holding a lab vial, two researchers looking at a colorful protein model on a monitor, and dark planets crossing in front of a bright star",
+   "subject": "Collage of lab work, protein research and exoplanets for the AI science year",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/c6e839ba-a240-4610-a16a-26d38af991c2/download__57_.jpeg?t=1798563857",
+   "credit": "Image: Anthropic, Stanford Engineering and NASA via The Rundown AI. Story source: The Rundown AI, December 30, 2026"
+  },
+  "sections": [
+   {
+    "heading": "AI stopped answering questions and started making finds",
+    "paragraphs": [
+     "The Rundown science recap makes a clean claim about 2026. AI moved from answering science questions to helping make discoveries, turning up hidden planets, a possible gene editor and a promising cancer lead along the way. None of these results is a finished cure or a settled textbook rewrite. Together, they show a new working pattern, where models hand scientists leads faster than scientists can test them."
+    ]
+   },
+   {
+    "heading": "Six moments that define the year",
+    "paragraphs": [
+     "The Rundown picks the breakthroughs that had scientists talking:"
+    ],
+    "bullets": [
+     "OpenAI GPT 5.2 helped show that a particle interaction textbooks had ruled out can actually happen under very specific conditions",
+     "Anthropic Claude agents found a CRISPR like system in viruses that could become a new gene editor, then flagged 270 more leads to test",
+     "Stanford and Arc Institute researchers used AI to write full genomes for new viruses, and a mix of 16 that worked killed E. coli resistant to the natural version",
+     "Google DeepMind CellGemma picked drugs that helped an immune therapy kill lab grown thyroid cancer cells it could not clear on its own",
+     "Zuckerberg backed Biohub released an open protein model it says tops AlphaFold 3, then helped rally 1.8 billion dollars to teach AI to simulate human cells",
+     "The University of Warwick RAVEN AI confirmed 118 planets in NASA telescope data, including 31 that no one had spotted before"
+    ]
+   },
+   {
+    "heading": "A lab dish is not a medicine cabinet",
+    "paragraphs": [
+     "The Rundown keeps the right caveat in view. Google DeepMind Demis Hassabis said in May that AI could one day help cure any disease, and this year gave that idea early evidence. But a result in a lab dish is still a long way from a medicine cabinet, and a flagged gene editor lead is still a lead until testing does its slow work.",
+     "That gap is not a reason to shrug. It is the actual story. Discovery used to be the bottleneck. Now verification is. When a model can surface 270 leads, the scarce skill becomes deciding which ones deserve years of human attention."
+    ]
+   },
+   {
+    "heading": "The lesson for everyone outside the lab",
+    "paragraphs": [
+     "Creators and founders are living through the same shift at a smaller scale. Your tools can now generate more ideas, drafts, edits and variations in an afternoon than you can judge in a week. Output is no longer the proof of work. Judgment is.",
+     "The Rundown closes with a bonus prediction, that most of these science breakthroughs will look quaint by next December. Whether or not that lands, the working rule travels well into 2027. Build your process around testing and choosing, not just producing, and you will be ready for tools that keep getting faster at the producing part."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, December 30, 2026",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "pet-hospice-business-hard-goodbyes",
+  "title": "The Business of Hard Goodbyes for Pets",
+  "excerpt": "Pet hospice brought in about 235 million dollars in the US in 2025 and is projected to double by 2033. The Hustle looks at the business of saying goodbye well.",
+  "seoDescription": "US pet hospice made about 235 million dollars in 2025 and may double by 2033. Inside the at home end of life care business owners are building.",
+  "category": "brand-growth",
+  "serviceId": "business-website",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2026-12-30T13:03:00.000Z",
+  "updatedAt": "2026-12-30T13:03:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/pet-hospice-business-hard-goodbyes-hero.webp",
+   "alt": "An older black dog with a grey muzzle and an open, relaxed mouth looking up against a dark textured background",
+   "subject": "An older dog, the customer at the center of the pet hospice business",
+   "kind": "photo",
+   "sourceUrl": "https://thehustle.co/hs-fs/hubfs/Daily%20Templates%20-%202026%20Refresh%20(4)%20copy%206.png?width=1120&upscale=true&name=Daily%20Templates%20-%202026%20Refresh%20(4)%20copy%206.png",
+   "credit": "Image: The Hustle, December 30, 2026. Story source: The Hustle, December 30, 2026"
+  },
+  "sections": [
+   {
+    "heading": "Every dog has its doula",
+    "paragraphs": [
+     "The Hustle closes the year with a business built around the moment every pet owner dreads. A cottage industry now offers holistic end of life care for pets, modeled on human hospice care, ending with at home euthanasia. It is funded, as The Hustle puts it, by pet parents willing to break the bank for their furry family members, and the numbers behind that willingness are large and growing."
+    ]
+   },
+   {
+    "heading": "The money behind the tenderness",
+    "paragraphs": [
+     "The Hustle, citing Bloomberg and market research, lays out the scale:"
+    ],
+    "bullets": [
+     "The US pet hospice industry generated about 235 million dollars in revenue in 2025 and is projected to double by 2033, according to Grand View Research",
+     "Pet industry spending rose from 59 billion dollars in 2015 to 158 billion dollars in 2025, according to a 2026 study by the American Pet Products Association",
+     "The pet economy is estimated to reach 253 billion dollars in sales by 2035, per Bloomberg Intelligence",
+     "A 2026 Morgan Stanley study projected inflation worries would suppress spending across pet categories except healthcare"
+    ]
+   },
+   {
+    "heading": "What families are actually buying",
+    "paragraphs": [
+     "Standard euthanasia at a vet costs an average of about 139 dollars in the US. The at home version costs more than three times as much and can reach 750 dollars. Families pay it anyway, because what they are buying is not the procedure. It is an unhurried goodbye at home, guidance through the decision, and care that keeps an ailing animal comfortable in familiar rooms.",
+     "The providers show three ways to build it. Lap of Love, a veterinary network launched in 2009, now has 450 vets covering 40 states, with about 90 percent of its work in final visit appointments and 10 percent in ongoing comfort care, and private equity firm Cortec is now a partner. Pet Doula LA opened in 2008 to guide families through farewell rituals and emotional support. Compassionate Veterinary Hospice in Chicago built its practice on home visits. A 2026 paper in the journal Animals found end of life decisions leave many owners with lasting guilt and regret, which is exactly the pain these services are designed to soften."
+    ]
+   },
+   {
+    "heading": "The lesson for any service business",
+    "paragraphs": [
+     "Strip away the subject matter and this is a pricing lesson. Owners cut back on designer collars before they cut back on care. Spending holds up where the purchase carries real emotional weight and a moment that cannot be redone.",
+     "That is true well beyond pets. Weddings, funerals, final performances and once only family events all share the same economics. If your work documents or serves a moment a client can never stage twice, you are not competing on price. You are competing on trust, calm and proof that you will handle the moment with care. Build your offer, your reviews and your portfolio around that, and the premium explains itself."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-hustle",
+    "title": "The Hustle newsletter, December 30, 2026",
+    "url": "https://thehustle.co"
+   }
+  ],
+  "relatedServiceIds": [
+   "business-website",
+   "brand-spot",
+   "creative-direction-session"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Get a business website",
+   "price": 900,
+   "serviceId": "business-website"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "claude-desktop-hidden-device-check-umber-finch",
   "title": "Claude Desktop Was Quietly Checking Your Computer",
   "excerpt": "A hidden component called Umber Finch ran 153 system queries inside Claude Desktop. Anthropic has removed it, and the story is a lesson in AI trust.",
