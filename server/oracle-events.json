@@ -15200,5 +15200,41 @@
     "alt": "Spirit Fest Orlando flyer for March 6 and 7, 2027 at the National Guard Armory in Orlando",
     "imageKey": "event-flyers/1552-spirit-fest-orlando.jpg",
     "endDate": "2027-03-07"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Sexyy Red at E11EVEN",
+    "date": "JANUARY 15, 2027, DOORS 8 PM",
+    "headliners": "Sexyy Red",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/e11even-miami-friday-night-2027-01-15",
+    "flyerUrl": "https://www.11miami.com/events/e11even-miami-friday-night-2027-01-15",
+    "image": "/events/flyer/1553-sexyy-red-at-e11even.jpg",
+    "alt": "Sexyy Red at E11EVEN Miami event flyer for Friday January 15 2027",
+    "imageKey": "event-flyers/1553-sexyy-red-at-e11even.jpg",
+    "endDate": "2027-01-16"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Rick Ross at E11EVEN",
+    "date": "JANUARY 30, 2027, DOORS 8 PM",
+    "headliners": "Rick Ross",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/e11even-miami-saturday-night-2027-01-30",
+    "flyerUrl": "https://www.11miami.com/events/e11even-miami-saturday-night-2027-01-30",
+    "image": "/events/flyer/1554-rick-ross-at-e11even.jpg",
+    "alt": "Rick Ross at E11EVEN Miami event flyer for Saturday January 30 2027",
+    "imageKey": "event-flyers/1554-rick-ross-at-e11even.jpg",
+    "endDate": "2027-01-31"
   }
 ]
