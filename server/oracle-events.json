@@ -15236,5 +15236,23 @@
     "alt": "Rick Ross at E11EVEN Miami event flyer for Saturday January 30 2027",
     "imageKey": "event-flyers/1554-rick-ross-at-e11even.jpg",
     "endDate": "2027-01-31"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Galantis at Sagamore South Beach",
+    "date": "DECEMBER 31, 8 PM TO 2 AM",
+    "headliners": "Galantis",
+    "venue": "Sagamore Hotel South Beach, Miami Beach",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/new-years-eve-2027-at-sagamore-miami-south-beach-tickets-2006594341692",
+    "flyerUrl": "https://www.sagamoresouthbeach.com/experiences/",
+    "image": "/events/flyer/1555-galantis-at-sagamore-south-beach.jpg",
+    "alt": "Galantis at Sagamore South Beach event flyer",
+    "imageKey": "event-flyers/1555-galantis-at-sagamore-south-beach.jpg",
+    "endDate": "2027-01-01"
   }
 ]
