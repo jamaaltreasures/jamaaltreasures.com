@@ -1,5 +1,241 @@
 [
  {
+  "slug": "voice-mode-thought-partner",
+  "title": "Talk It Out: Voice Mode Is a Thought Partner",
+  "excerpt": "Rowan Cheung beginner tip number five is the button beside the microphone. Voice mode turns ChatGPT or Claude into a thought partner for drives and walks.",
+  "seoDescription": "Use voice mode in ChatGPT or Claude as a thought partner. Rehearse hard talks, learn a language and get lessons on a walk. A creator guide.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2027-01-01T13:03:00.000Z",
+  "updatedAt": "2027-01-01T13:03:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/voice-mode-thought-partner-hero.webp",
+   "alt": "Rowan Cheung in a navy henley shirt gesturing with both hands while talking with another man, both seated on stools in front of blue panels, from a Forbes interview",
+   "subject": "Rowan Cheung talking during a Forbes interview",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/3e4ef3d0-4562-4f7d-b4f4-c66d5f5e727a/Screenshot_2026-11-12_at_1.40.03_PM.png?t=1794508808",
+   "credit": "Image: Forbes interview still via The Rundown AI, January 1, 2027. Story source: The Rundown AI, January 1, 2027"
+  },
+  "sections": [
+   {
+    "heading": "The button next to the microphone",
+    "paragraphs": [
+     "Rowan Cheung opens the year with beginner tip number five, and it sits one tap away from the tip before it. The microphone button lets you ramble context into ChatGPT or Claude. The button right beside it, marked with a sound wave, is voice mode. It lets you hold a full conversation with your AI of choice, much like calling someone on the phone.",
+     "Rowan stresses how much better it has gotten. You can interrupt it mid sentence, change direction, and even have it research things while you are talking. That interrupt matters. A thought partner you cannot cut off is just a lecture with good diction."
+    ]
+   },
+   {
+    "heading": "Built for drives and walks",
+    "paragraphs": [
+     "His own use is the long drive. When an idea shows up on the road and nobody is available to bounce it off, he goes back and forth with AI, hands free, until the idea has a shape. The car becomes a studio with one rule. Nothing gets decided at highway speed. Everything gets talked into the open, where weak parts are easier to hear.",
+     "The same habit works on a walk. Talking out loud forces a half formed plan to become sentences, and sentences expose the gaps that a quiet scroll through notes politely hides. Creators who think in voice notes already know this feeling. Voice mode simply answers back."
+    ]
+   },
+   {
+    "heading": "Three rehearsals worth trying this week",
+    "paragraphs": [
+     "Rowan lists use cases that map cleanly onto a working creator week:"
+    ],
+    "bullets": [
+     "Practicing a difficult conversation before the real one, from a job interview to a sales pitch to a negotiation",
+     "Learning a new language while AI corrects you as you speak, even down to a specific dialect",
+     "Getting a personalized lesson on any topic during a walk, with quizzes mixed in as you go"
+    ]
+   },
+   {
+    "heading": "When the talk turns into action",
+    "paragraphs": [
+     "The tip ends with the step that changes the category. If you have connected your apps, AI can now do things for you while you talk. Rowan had his agent put together a food delivery order on his drive home. Talk stops being only thinking. It becomes a remote control for small jobs.",
+     "Keep one gate on that power, and it is the same gate worth keeping everywhere this year. Let voice mode draft, order, schedule and summarize in the open, where you can hear it happen. Anything that spends real money, signs you up or speaks to a client in your name still gets your eyes before it goes out. A thought partner earns trust in conversation. It should spend that trust slowly, out loud, one approved action at a time."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, January 1, 2027",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "rundown-2027-ai-predictions",
+  "title": "The Rundown Bets on Robots, Cures and One Adobe Moment",
+  "excerpt": "The Rundown team puts its 2027 AI predictions on the record. An Adobe turning point, a lab discovered cure, robotaxis everywhere and robots in living rooms.",
+  "seoDescription": "The Rundown 2027 AI predictions. Adobe faces a turning point, AI hunts a major cure, robotaxis spread and home humanoids arrive. What to watch.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2027-01-01T13:05:00.000Z",
+  "updatedAt": "2027-01-01T13:05:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/rundown-2027-ai-predictions-hero.webp",
+   "alt": "A fabric covered humanoid robot head beside a glass bubble holding a gold concept car with open wing doors, while a gloved hand holds a lab vial nearby",
+   "subject": "A humanoid robot, a concept car and a lab sample, for predictions about robots, robotaxis and medicine",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/6f97ebff-42bb-43f8-b7be-ddffc5061a97/download__58_.jpeg?t=1798734349",
+   "credit": "Image: Images 2.6 for The Rundown AI, January 1, 2027 issue. Story source: The Rundown AI, January 1, 2027"
+  },
+  "sections": [
+   {
+    "heading": "Four people, four very different bets",
+    "paragraphs": [
+     "One day after grading its 2026 predictions, The Rundown team puts the 2027 batch on the record, knowing it will grade these next December too. The four picks share almost nothing except scale. A legacy creative giant faces a turning point, a frontier lab hunts a cure, robotaxis spread city by city, and robots walk into living rooms. For creators, the Adobe bet is the one to read twice."
+    ]
+   },
+   {
+    "heading": "Adobe has to absorb the tools editors actually use",
+    "paragraphs": [
+     "Darren, the director of media, starts with a defense and ends with a warning. Adobe is not going anywhere, he argues, because most editors and animators do not want to learn new software. Premiere and After Effects are pure muscle memory, and After Effects in particular has few true competitors.",
+     "But AI video and motion graphics tools improved far faster than he expected. His prediction is that Adobe rolls out something big in 2027 that builds those tools in seamlessly, with no weekly plugins, no extra connectors and no extra logins. He calls it a possible turning point for the company. Anyone whose income runs through a timeline should hear that clearly. The question for 2027 is not whether AI video enters your edit. It is whether it enters inside the program you already know, or inside a rival you will have to learn under pressure."
+    ]
+   },
+   {
+    "heading": "A cure from a frontier lab",
+    "paragraphs": [
+     "Zach, the editor in chief, makes the boldest call of the four. AI discovers a cure for a major disease, like a type of cancer, and it comes from a frontier lab internal model. His logic is that the wild year AI just had in math now plays out across the other sciences, above all in drug discovery and medicine. That sector is already a major priority for Anthropic, OpenAI and Google.",
+     "He adds a second reason that should sound familiar to anyone who sells anything. A cure is one of the best ways to turn around the public negative view of AI. Breakthroughs people can feel in their own families argue louder than any launch event."
+    ]
+   },
+   {
+    "heading": "Robotaxis spread and home robots get tested",
+    "paragraphs": [
+     "Jennifer, who covers tech and robotics, splits her bet in two. Robotaxis spread to dozens more cities, and the race among Waymo, Tesla and the operators in China comes down to who can expand fastest and run the cheapest fleets without triggering a public relations crisis. Humanoids face the harder test. They shipped by the tens of thousands in 2026. In 2027 they have to work full shifts, day after day, with fewer humans minding them.",
+     "And after 1X delivered its first home humanoids this week, more will reach living rooms. They will be expensive and limited, she writes, and still the first real look at a robot in every home. Jason, the head of engineering, widens the same idea. Embodied AI breaks out, putting far more AI inside cameras, robots and cars, and home robots become real consumer products."
+    ]
+   },
+   {
+    "heading": "What a Florida production team should watch",
+    "paragraphs": [
+     "Read the four bets as a shopping list for attention. Watch Adobe first, because its choice lands directly on edit bays this year. Watch embodied AI second, because smarter cameras change what a small crew can capture and what clients expect in the deliverable. Treat the cure and the robot fleets as the background story that will decide how the public feels about every tool you use on the job.",
+     "Predictions are cheap in January. What makes this batch worth filing is that the people who made it graded their last batch in public, misses included, before making the new one. Keep the list. Next December, we will all know which of these four was early, which was wrong, and which one quietly became the job."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-rundown-ai",
+    "title": "The Rundown AI newsletter, January 1, 2027",
+    "url": "https://www.therundown.ai"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
+  "slug": "personal-ai-agents-2027-predictions",
+  "title": "Personal AI Agents Are the Big Bet for 2027",
+  "excerpt": "The Neuron opens 2027 with 14 predictions. The first one matters most for small teams. Personal agents that watch prices, audit subscriptions and work offline.",
+  "seoDescription": "The Neuron predicts personal AI agents explode in 2027. Price watching, subscription audits, local models and what creators should hand off first.",
+  "category": "ai-tools",
+  "serviceId": "creative-direction-session",
+  "kind": "news",
+  "format": "newsletter-rewrite",
+  "publishedAt": "2027-01-01T13:07:00.000Z",
+  "updatedAt": "2027-01-01T13:07:00.000Z",
+  "readingMinutes": 3,
+  "image": {
+   "src": "/assets/editorial/personal-ai-agents-2027-predictions-hero.webp",
+   "alt": "The Neuron illustration of its orange cat mascot Ollie in a purple party hat, paws on a blue crystal ball with a small smiling robot inside, beside the words My 14 AI predictions for 2027",
+   "subject": "Ollie the cat peering into a crystal ball with a tiny AI agent inside",
+   "kind": "photo",
+   "sourceUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/332cba75-234e-4bde-92c7-ecbea8e522e7/upload_6c7bee78b470753c.png?t=1798761791",
+   "credit": "Image: The Neuron illustration for its January 1, 2027 issue. Story source: The Neuron, January 1, 2027"
+  },
+  "sections": [
+   {
+    "heading": "The skeptic is the one who converts",
+    "paragraphs": [
+     "The Neuron opens the year with Corey Noles laying out 14 predictions for 2027, and his first one is a bet on people, not models. The person most surprised by AI this year, he argues, will be the one who spent three years asking what the big deal is. His own office is the evidence. A mixed group of coworkers, some technical and some not, has been handed personal agents, and he has been watching them figure out what they can hand off.",
+     "His prediction is simple. Personal AI agents absolutely explode in 2027. Not agents demoed on a stage. Agents doing small, watched, useful jobs for one person at a time."
+    ]
+   },
+   {
+    "heading": "The price drop your agent catches for you",
+    "paragraphs": [
+     "His clearest example is a television. Say you buy one for 800 dollars and the store drops the price to 650 dollars a week later. ChatGPT can help you write a lovely email asking for your 150 dollars back, but only if you happen to catch the sale. Almost nobody keeps shopping for a TV after buying one.",
+     "Give a personal agent your receipt and one instruction, watch this price, and the job changes shape. The agent can spot the sale, check the store price match policy and, with your OK, ask for the refund. Corey thinks people get excited about AI the first time it catches something they would have missed. No benchmark can match that."
+    ]
+   },
+   {
+    "heading": "The subscription audit and the local turn",
+    "paragraphs": [
+     "The second prediction cuts at software itself. Most people pay for apps where they would be surprised to learn they use a quarter of the features. So what happens when a coding agent can build the 25 percent you actually use, over a cup of coffee? His example is the Friday sales report. If the only job an app does for you is pulling numbers from a spreadsheet, rearranging them and emailing them to your boss, a small tool you own can do that job without the monthly invoice.",
+     "He also bets local AI goes mainstream, and that many people using it will not know it. That same sales summary can be written by a small model running on your laptop with the WiFi off. You do not need to ship the whole spreadsheet to a distant server just to summarize it. For client files and unreleased work, that distinction is the whole ballgame."
+    ]
+   },
+   {
+    "heading": "Even date night gets two agents",
+    "paragraphs": [
+     "The same issue shows where this is heading in ordinary life. Its skill of the day describes a couple using Meta Muse to scout local events. Each partner marks favorites in a shared Space that Muse builds. When both pick the same event, it counts as a match, and their two agents start planning the night, dinner included, under a set budget. A true crime fan and a train fan might never think to search for a murder mystery dinner train. Two agents comparing two lists find it in one pass.",
+     "That is the shape of the personal agent year. Small agents, each holding one person tastes and limits, comparing notes and bringing back a plan for approval."
+    ]
+   },
+   {
+    "heading": "Start with one watched chore",
+    "paragraphs": [
+     "Corey earns some trust by grading himself first. He scored his 21 predictions from last year at a B minus overall, including two outright misses, one of them picking a buyer for Perplexity that never arrived. Hold his 2027 list with the same honesty. Then steal the useful part.",
+     "Pick one recurring watch job this month. A price you want tracked, a renewal you want flagged, a report you rebuild every week. Give an agent the receipt, the file or the list, keep the approval step in your own hands, and see whether it catches something you would have missed. That first catch is how most people will meet the agent era."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "the-neuron",
+    "title": "The Neuron newsletter, January 1, 2027",
+    "url": "https://www.theneurondaily.com"
+   }
+  ],
+  "relatedServiceIds": [
+   "creative-direction-session",
+   "brand-spot",
+   "business-website"
+  ],
+  "cta": {
+   "currency": "USD",
+   "label": "Book a creative direction session",
+   "price": 1000,
+   "serviceId": "creative-direction-session"
+  },
+  "nextClick": {
+   "label": "See session pricing",
+   "url": "https://jamaaltreasures.com/prices"
+  }
+ },
+ {
   "slug": "level-up-2027-ai-flattery-systems",
   "title": "Level Up in 2027 Without Letting AI Flatten You",
   "excerpt": "Morning Brew closes 2026 with a level up guide. Deliberate practice, AI flattery that is getting worse, and why systems beat goals for the new year.",
