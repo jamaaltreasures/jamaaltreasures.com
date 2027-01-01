@@ -15058,5 +15058,59 @@
     "alt": "Galantis at Sagamore South Beach event flyer",
     "imageKey": "event-flyers/1555-galantis-at-sagamore-south-beach.jpg",
     "endDate": "2027-01-01"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Cedric Gervais at E11EVEN",
+    "date": "JANUARY 17, 2027, DOORS 8 PM",
+    "headliners": "Cedric Gervais",
+    "venue": "E11EVEN Miami, Miami",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.11miami.com/events/e11even-miami-sunday-night-2027-01-17",
+    "flyerUrl": "https://www.11miami.com/events/e11even-miami-sunday-night-2027-01-17",
+    "image": "/events/flyer/1556-cedric-gervais-at-e11even.jpg",
+    "alt": "Cedric Gervais at E11EVEN Miami event flyer for Sunday January 17 2027",
+    "imageKey": "event-flyers/1556-cedric-gervais-at-e11even.jpg",
+    "endDate": "2027-01-18"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "17th Annual Cutler Bay Chili Cook Off",
+    "date": "JANUARY 23, 2 PM TO 6 PM",
+    "headliners": "",
+    "venue": "Cutler Ridge Park, Cutler Bay",
+    "categories": [
+      "Food",
+      "Competition"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://www.cutlerbay-fl.gov/parksrec/page/chili-cook-17th-annual",
+    "flyerUrl": "https://www.cutlerbay-fl.gov/parksrec/page/chili-cook-17th-annual",
+    "image": "/events/flyer/1557-17th-annual-cutler-bay-chili-cook-off.jpg",
+    "alt": "17th Annual Cutler Bay Chili Cook Off flyer, Cutler Ridge Park, Cutler Bay",
+    "imageKey": "event-flyers/1557-17th-annual-cutler-bay-chili-cook-off.jpg",
+    "endDate": "2027-01-23"
+  },
+  {
+    "section": "NOVEMBER",
+    "title": "Art & Soul Weekend",
+    "date": "MARCH 25 TO 27, 2027",
+    "headliners": "",
+    "venue": "Tampa Bay, Tampa",
+    "categories": [
+      "Arts",
+      "Community"
+    ],
+    "detailsLabel": "Get Tickets",
+    "detailsUrl": "https://www.eventbrite.com/e/art-soul-weekend-tickets-2007872986152",
+    "flyerUrl": "https://www.eventbrite.com/e/art-soul-weekend-tickets-2007872986152",
+    "image": "/events/flyer/1558-art-soul-weekend.jpg",
+    "alt": "Art & Soul Weekend flyer for March 25 to 27 2027 in Tampa Bay presented by The Black Art Gallery Experience",
+    "imageKey": "event-flyers/1558-art-soul-weekend.jpg",
+    "endDate": "2027-03-27"
   }
 ]
