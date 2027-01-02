@@ -14987,5 +14987,23 @@
     "section": "NOVEMBER",
     "title": "Hippie Sabotage: High Off Revolution Tour, Fort Lauderdale",
     "venue": "Revolution Live, Fort Lauderdale"
+  },
+  {
+    "section": "MAJOR ANNUALS",
+    "title": "25th Annual Burrowing Owl Festival",
+    "date": "FEBRUARY 27, 10 AM TO 4 PM",
+    "headliners": "",
+    "venue": "Rotary Park Environmental Center, Cape Coral",
+    "categories": [
+      "Festival",
+      "Family"
+    ],
+    "detailsLabel": "Event Details",
+    "detailsUrl": "https://ccfriendsofwildlife.org/events/2027/25th-annual-burrowing-owl-festival/",
+    "flyerUrl": "https://ccfriendsofwildlife.org/events/2027/25th-annual-burrowing-owl-festival/",
+    "image": "/events/flyer/1569-burrowing-owl-festival.jpg",
+    "alt": "25th Annual Burrowing Owl Festival flyer for Saturday February 27 2027 at Rotary Park in Cape Coral",
+    "imageKey": "event-flyers/1569-burrowing-owl-festival.jpg",
+    "endDate": "2027-02-27"
   }
 ]
